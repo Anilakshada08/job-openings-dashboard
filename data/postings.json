@@ -731,9 +731,255 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "0 new in last 24h"
    }
+  },
+  {
+   "at": "2026-11-29T15:55+00:00",
+   "added": 9,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "1 new in last 24h",
+    "Himalayas": "12 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "0 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "7ee39bc7863a12a3",
+   "title": "IT Project Manager",
+   "company": "Vanderbilt University Medical Center",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-29T14:16+00:00",
+   "posted_day": "2026-11-29",
+   "summary": "Discover Vanderbilt Health : With eight hospitals and over 180 clinics, we are the region’s largest comprehensive academic health system. Vanderbilt Health has a long tradition of providing world-class care to the people of the Mid-South, living out our mission of moving medicine forward through preeminent programs in ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vanderbilt-university-medical-center/jobs/it-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "a1433a122763baa7",
+   "title": "Human Resources Project Manager",
+   "company": "WeVote",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Volunteer",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-29T11:49+00:00",
+   "posted_day": "2026-11-29",
+   "summary": "Role Overview: WeVote is seeking an organized, part-time Volunteer Project Manager, Human Resources (~5 hours/week, Remote) to help scale the volunteer movement behind our nonpartisan civic technologies. You will run weekly Agile meetings, oversee volunteer onboarding workflows, track team OKRs, and coordinate cross-fu",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/wevote/jobs/human-resources-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "accaa5ff10e6379a",
+   "title": "Software Engineer - Intermediate",
+   "company": "Lawelawe Defense Inc",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-29T03:27+00:00",
+   "posted_day": "2026-11-28",
+   "summary": "About Us Lawelawe is a Native Hawaiian Owned Small Disadvantaged Business (NHO SDB) that specializes in providing a range of services to federal government clients, including program management, digital solutions, human capital and training, and medical staffing. Lawelawe leverages our NHO status to secure federal cont",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/lawelawedefense/jobs/software-engineer-intermediate?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "a1b59e4511d0e8f5",
+   "title": "Principal Program Manager",
+   "company": "Foot Locker, Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 140,000–180,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-28T21:20+00:00",
+   "posted_day": "2026-11-28",
+   "summary": "Overview This role is 100% REMOTE At this time, Foot Locker will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (i.e. H1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN, or another type of work authorization. This role is accountable for product group init",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/foot-locker-inc/jobs/principal-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "194d836f83c0d588",
+   "title": "Project Manager for Serial Entrepreneur",
+   "company": "Trinity Broadcasting Network",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-28T21:10+00:00",
+   "posted_day": "2026-11-28",
+   "summary": "Awesome Opportunity: Project Manager Hey There! This a unique opportunity with unusual growth potential and the ability to work with some very interesting people. We are looking for a creative, self-driven and reliable Project Manager who will manage multiple projects for a successful serial entrepreneur. Projects vary",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/trinity-broadcasting-network/jobs/project-manager-for-serial-entrepreneur?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "43288a13ccaaea6a",
+   "title": "Lead Program Manager, Customer Portfolio",
+   "company": "Foot Locker, Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 145,000–165,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-28T20:19+00:00",
+   "posted_day": "2026-11-28",
+   "summary": "Overview Great brands reflect culture. The best ones help shape it. At Foot Locker, we’re rooted in sport, powered by style, and driven by the communities that move both. From Foot Locker and Kids Foot Locker to Champs Sports, WSS, and atmos, our brands sit at the intersection of sport, style, and self-expression. As p",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/foot-locker-inc/jobs/lead-program-manager-customer-portfolio?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "781392c336f85e9c",
+   "title": "Sr Software Engineer - Applied AI",
+   "company": "McGraw Hill",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 4,
+   "experience_estimated": false,
+   "salary": "USD 124,300–145,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-28T18:15+00:00",
+   "posted_day": "2026-11-28",
+   "summary": "Overview Impact the Moment Do you enjoy testing the limits of possibility? At McGraw Hill , our mission is to unlock the full potential of every learner. This role puts you at the center of that mission, applying AI to products used by millions of students and educators. We are seeking a Sr. Software Engineer – Applied",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/mcgraw-hill/jobs/sr-software-engineer-applied-ai?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "9b6d8e44d48a7f4d",
+   "title": "Salesforce Project Manager",
+   "company": "Saltbox Mgmt",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-28T17:22+00:00",
+   "posted_day": "2026-11-28",
+   "summary": "Salesforce Project Manager Saltbox Mgmt is hiring a Salesforce Project Manager who will lead Salesforce client engagements from initiation through successful delivery, ensuring projects are executed on time, within scope, and aligned to customer business objectives. At Saltbox Mgmt we help B2B companies use Salesforce ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/saltbox-mgmt/jobs/salesforce-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "19b0ff9a567a34a8",
+   "title": "Sr Software Engineer",
+   "company": "McGraw Hill",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 124,000–155,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-28T16:42+00:00",
+   "posted_day": "2026-11-28",
+   "summary": "Overview Build the Future At McGraw Hill , we are dedicated to delivering digital learning experiences that transform education for learners and educators. Our focus is on creating seamless, impactful products that truly benefit our users while supporting growth and collaboration across teams. We foster a culture that ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/mcgraw-hill/jobs/sr-software-engineer?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "7477a1e49d947c6a",
    "title": "Product Owner",
@@ -26793,5 +27039,5 @@
    "employment": "fulltime"
   }
  ],
- "updated": "2026-11-28T15:53+00:00"
+ "updated": "2026-11-29T15:55+00:00"
 }
