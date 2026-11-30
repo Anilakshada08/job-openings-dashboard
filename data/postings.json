@@ -743,9 +743,229 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "0 new in last 24h"
    }
+  },
+  {
+   "at": "2026-11-30T19:49+00:00",
+   "added": 8,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "2 new in last 24h",
+    "Himalayas": "10 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "8 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "6387b5679f0b25f6",
+   "title": "Technical Program Manager",
+   "company": "Surge AI",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-30T17:19+00:00",
+   "posted_day": "2026-11-30",
+   "summary": "About Us Our mission is to raise AGI with the richness of human intelligence — curious, witty, imaginative, and full of unexpected brilliance. Surge was founded by engineers and researchers who dreamed of building the next generation AI. We're building a platform that powers the most powerful models in the world in par",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/surge-ai/jobs/technical-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "22509d316eac6ac6",
+   "title": "Technical Project Manager - Application Modernization",
+   "company": "Adept Consulting Services, Inc.",
+   "location": "Harrisburg, Pennsylvania, United States",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "",
+   "workplace": "hybrid",
+   "employment": "fulltime",
+   "posted": "2026-11-30T14:16+00:00",
+   "posted_day": "2026-11-30",
+   "summary": "Work arrangement: Hybrid in Pennsylvania. Two days per week in a Pennsylvania office are required, including Wednesdays. Offices are available statewide, and the remaining three days may be worked remotely. Position Summary The Pennsylvania Public Utility Commission (PA PUC) is seeking a Technical Project Manager to le",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/usCwtZSv89LTE8k4LjME8W/hybrid-technical-project-manager---application-modernization-in-harrisburg-at-adept-consulting-services%2C-inc."
+    }
+   ]
+  },
+  {
+   "id": "ef65a61af395b726",
+   "title": "Project Manager",
+   "company": "GridUnity",
+   "location": "Remote (USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-30T10:52+00:00",
+   "posted_day": "2026-11-30",
+   "summary": "WHO WE ARE GridUnity is the industry leader in interconnection life cycle management, delivering cutting-edge software solutions that eliminate bottlenecks in the interconnection process and accelerate the transition to a more affordable, sustainable, and resilient energy future. Our Mission We unite all grid interconn",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/164939-project-manager-10"
+    }
+   ]
+  },
+  {
+   "id": "97200924aafc587d",
+   "title": "Senior Product Owner, APAC Identity (4068)",
+   "company": "GBG",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-11-30T10:38+00:00",
+   "posted_day": "2026-11-30",
+   "summary": "About GBG Enabling safe and rewarding digital lives for genuine people, everywhere We make it our mission to ensure more genuine people have digital access to opportunities, and businesses have access to more genuine people. Our technology draws on diverse and reliable data to create a single point of truth for identit",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/4KNA7Ec7b6G2i2oCuXNe9p/hybrid-senior-product-owner%2C-apac-identity-(4068)-in-kuala-lumpur-at-gbg"
+    }
+   ]
+  },
+  {
+   "id": "b45dbbfc51f5b9eb",
+   "title": "Senior IT Project Manager",
+   "company": "Panasonic Well",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 140,000–150,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-30T09:13+00:00",
+   "posted_day": "2026-11-30",
+   "summary": "Overview Every moment of every day, people all over the world turn to Panasonic to make their lives simpler, more enjoyable, more productive and more secure. Since our founding almost a century ago, we’ve been committed to improving peoples’ lives and making the world a better place–one customer, one business, one inno",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/panasonic/jobs/senior-it-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "def514faacbdcddf",
+   "title": "Senior Product Owner (PRSPO1126)-Client Services",
+   "company": "PRIORITY Quality Consultants",
+   "location": "Athens, Attica, Greece",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-11-30T08:55+00:00",
+   "posted_day": "2026-11-30",
+   "summary": "PRIORITY , on behalf of its client, an innovative technology company specializing in the development of advanced software solutions, is seeking a Senior Product Owner to join its growing team in Athens. About the Role We are looking for a hands-on, business-oriented and technically minded Senior Product Owner who will ",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/fWJsjvninCCt6R7ZWcSa1v/senior-product-owner-(prspo1126)-client-services-in-athens-at-priority-quality-consultants"
+    }
+   ]
+  },
+  {
+   "id": "83b12fc6ee456223",
+   "title": "Senior Project Manager - Grid Software",
+   "company": "GE Vernova",
+   "location": "Remote (Canada, United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 104,200–173,700",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-30T08:53+00:00",
+   "posted_day": "2026-11-30",
+   "summary": "Job Description Summary Want to help build the future of energy? At GE Vernova , our grid software helps keep the lights on and the world moving forward. As a Grid Software Project Manager, you'll lead the way, turning customer promises into powerful, real-world solutions that shape a more reliable, sustainable grid. T",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ge-vernova/jobs/senior-project-manager-grid-software?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f3e189f7f758aeda",
+   "title": "Full Stack Software Engineer (.NET / Angular / Azure)",
+   "company": "CSI",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-11-30T07:25+00:00",
+   "posted_day": "2026-11-30",
+   "summary": "Job Description: Are you afull stack developer who enjoys solving complex problems, modernizing applications, and building tools that make a real impact? CSI is seeking a Full Stack Software Engineer to join our NuPoint Flex Team, a highly collaborative group that supports key initiatives across Deposits, Loans, Conver",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/csi/jobs/full-stack-software-engineer-net-angular-azure?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "7ee39bc7863a12a3",
    "title": "IT Project Manager",
@@ -18120,7 +18340,7 @@
    "experience": "junior",
    "years_min": 2,
    "experience_estimated": false,
-   "salary": "",
+   "salary": "USD 110,000–130,000",
    "job_type": "Full Time",
    "workplace": "remote",
    "employment": "fulltime",
@@ -27039,5 +27259,5 @@
    "employment": "fulltime"
   }
  ],
- "updated": "2026-11-29T15:55+00:00"
+ "updated": "2026-11-30T19:49+00:00"
 }
