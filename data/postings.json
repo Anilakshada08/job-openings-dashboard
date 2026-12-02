@@ -755,9 +755,203 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "8 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-02T03:46+00:00",
+   "added": 7,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "0 new in last 24h",
+    "Himalayas": "11 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "11 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "7e50de2bb7ecd6a2",
+   "title": "HRIS Project Manager ITD II",
+   "company": "Cleveland Clinic",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-02T02:17+00:00",
+   "posted_day": "2026-12-01",
+   "summary": "At Cleveland Clinic Health System, we believe in a better future for healthcare. And each of us is responsible for honoring our commitment to excellence, pushing the boundaries and transforming the patient experience, every day. We all have the power to help, heal and change lives — beginning with our own. That’s the p",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/clevelandcliniclondon/jobs/hris-project-manager-itd-ii?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "032d0a2c5550cb9d",
+   "title": "Senior Full-Stack Software Engineer (Node.js)",
+   "company": "Spatial Front, Inc",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 105,000–160,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-01T22:50+00:00",
+   "posted_day": "2026-12-01",
+   "summary": "About the Role Spatial Front Inc. is seeking a fully remote, hands-on Senior Full Stack Software Engineer with strong front-end expertise in Angular and/or React and backend development experience building Node.js REST APIs . As a key member of the team, the engineer will lead or contribute to the architecture and desi",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/spatial-front-inc/jobs/senior-full-stack-software-engineer-node-js?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "af54998f4458eaa3",
+   "title": "Software Developer",
+   "company": "KPI Solutions",
+   "location": "Cincinnati, Ohio, United States",
+   "location_group": "other",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-01T19:46+00:00",
+   "posted_day": "2026-12-01",
+   "summary": "About Kuecker Pulse Integration (KPI) Created in July 2021 as a result of combination of Kuecker Logistics Group, PULSE Integration and QC Software by private equity firm Ares Management, Kuecker Pulse Integration (KPI) is a systems integrator that seeks out leading technologies within the areas of material handling eq",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/71F8MJWPcHGSAM3S97Wqb9/hybrid-software-developer-in-cincinnati-at-kpi-solutions"
+    }
+   ]
+  },
+  {
+   "id": "36cf26125b871dd0",
+   "title": "Salesforce Project Manager",
+   "company": "Attain Partners",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 150,000–165,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-01T17:06+00:00",
+   "posted_day": "2026-12-01",
+   "summary": "Attain Partners is an innovative consulting firm dedicated to disrupting the status quo to change the world and improve the lives of those we touch. From strategy to technology and everywhere in between, our experts use their unique skills to advance the important missions of education, nonprofit, healthcare, and state",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/attain-partners/jobs/salesforce-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "2c557026e26d98d9",
+   "title": "Program Manager, AI & Data",
+   "company": "phData",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-01T16:44+00:00",
+   "posted_day": "2026-12-01",
+   "summary": "Join phData , a remote-first data and AI consultancy company with employees across the United States, Latin America, and India. We partner with industry leaders, including Snowflake, AWS, Anthropic, Glean, and dbt, to solve the complex data and AI challenges that slow large enterprises. We're growing fast, and we give ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/phdata/jobs/program-manager-ai-data?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "e150262428383e98",
+   "title": "Software Engineer - Intermediate - MARFORRES",
+   "company": "Nemean Solutions",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-01T12:50+00:00",
+   "posted_day": "2026-12-01",
+   "summary": "Nemean Solutions , headquartered in Sierra Vista, AZ, is a certified SBA 8(a) Native Hawaiian Organization (NHO) and veteran-operated company providing advanced Military Intelligence, Enterprise and Cloud IT services, Cybersecurity, Special Operations Forces (SOF) Exercise and Training, and niche Program Support and Pr",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/nemean-solutions/jobs/software-engineer-intermediate-marforres?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "3a87f85504bc6d02",
+   "title": "Senior Front-End Engineer (Angular)",
+   "company": "One-Inc",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": 6,
+   "experience_estimated": false,
+   "salary": "USD 140,000–150,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-01T06:35+00:00",
+   "posted_day": "2026-12-01",
+   "summary": "Position Title: Senior Front-End Engineer (Angular) Department: Technology Reports To: Engineering Manager Location: US, remote One Inc does not offer visa sponsorship, including H1-B sponsorship. One Inc does not accept unsolicited candidate submissions from staffing agencies or recruiters. Overview: One Inc is seekin",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/one-inc/jobs/senior-front-end-engineer-angular?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "6387b5679f0b25f6",
    "title": "Technical Program Manager",
@@ -27259,5 +27453,5 @@
    "employment": "fulltime"
   }
  ],
- "updated": "2026-11-30T19:49+00:00"
+ "updated": "2026-12-02T03:46+00:00"
 }
