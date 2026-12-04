@@ -779,9 +779,463 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "5 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-04T15:31+00:00",
+   "added": 17,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "2 new in last 24h",
+    "Himalayas": "19 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "1 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "acedfb2dd2b32014",
+   "title": "Senior Project Manager, AI Healthcare",
+   "company": "IntelePeer",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T10:31+00:00",
+   "posted_day": "2026-12-04",
+   "summary": "About IntelePeer /Aqurio: IntelePeer /Aqurio is a healthcare-focused AI communications platform that powers AI voice agents and intelligent workflow automation for ambulatory care groups, all specialty healthcare verticals, health systems, and payers. Our AI Agent suite and SmartFlow platform are deployed at scale acro",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/intelepeer/jobs/senior-project-manager-ai-healthcare?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "aa67466cb47c706a",
+   "title": "Web Engineer",
+   "company": "SimX, Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 6,
+   "experience_estimated": false,
+   "salary": "USD 120,000–155,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T10:29+00:00",
+   "posted_day": "2026-12-04",
+   "summary": "OUR COMPANY SimX is the market-leading, comprehensive, and professional-grade VR medical simulation system, used by our customers to train physicians, nurses, paramedics, and other allied health professionals. Our customer base has grown dramatically year over year for several consecutive years, and we're in need of ne",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/simx-inc/jobs/web-engineer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "e6687192a17e1d51",
+   "title": "Full Stack Software Developer (Angular/.NET)",
+   "company": "Sword Services Greece S.A.",
+   "location": "Greece",
+   "location_group": "other",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Contract",
+   "workplace": "onsite",
+   "employment": "contract",
+   "posted": "2026-12-04T08:27+00:00",
+   "posted_day": "2026-12-04",
+   "summary": "About the Job... Sword Services Greece is an IT Services and Software Solutions provider, delivering innovative solutions to European public Organizations and leading private companies. As our portfolio continues to expand, we are growing our international teams with talented professionals who want to contribute to lar",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/4JzVWR3rByZESmxAqkdeqk/full-stack-software-developer-(angular%2F.net)-in-greece-at-sword-services-greece-s.a."
+    }
+   ]
+  },
+  {
+   "id": "7a9fc88162771c8b",
+   "title": "IT PMO Project Manager II",
+   "company": "Amentum",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 90,000–110,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T07:51+00:00",
+   "posted_day": "2026-12-04",
+   "summary": "Amentum is a global leader in advanced engineering and innovative technology solutions, trusted by the United States and its allies to address their most significant and complex challenges in science, security and sustainability. Headquartered in Chantilly, Virginia, we have approximately 50,000 employees in more than ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/amentum/jobs/it-pmo-project-manager-ii?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d16f5c40dccd2502",
+   "title": "Technical Project Manager II",
+   "company": "Cambium Learning Group",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T07:39+00:00",
+   "posted_day": "2026-12-04",
+   "summary": "Job Location: Remote, US. Must reside and work in the United States. Job Overview: The Technical Project Manager is a highly motivated individual with the ability to drive technology projects through their life-cycle, ensuring technical solutions are sound and aligned to business goals. They are responsible for the day",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/cambium-learning-group/jobs/technical-project-manager-ii?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "23c647a5a0a427dc",
+   "title": "Technical Product Owner",
+   "company": "CooperCompanies",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T07:16+00:00",
+   "posted_day": "2026-12-04",
+   "summary": "Scope : The CSI R&D SaaS team within CooperSurgical is dedicated to developing and maintaining cutting-edge SaaS software solutions for cryopreservation and inventory, storage, donations, and billing management for fertility clinics and patients worldwide. As a Technical Product Owner on the CSI SaaS team, you will be ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/coopercompanies/jobs/technical-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "38fe63750bf11b82",
+   "title": "Sr. Project Manager-Microsoft Services Consulting",
+   "company": "Cyclotron",
+   "location": "Remote (Canada, United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 8,
+   "experience_estimated": false,
+   "salary": "USD 120,000–150,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T06:02+00:00",
+   "posted_day": "2026-12-04",
+   "summary": "Job Type: FTE Level: Senior Department: Engagement Management Office (EMO) Location: Remote (US or Canada) Rate: $120,000-$150,000 USD (rates vary in Canada) Position Overview Cyclotron is seeking a senior-level Project Manager with a strong background in IT services consulting to join our Engagement Management Office ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/cyclotron/jobs/sr-project-manager-microsoft-services-consulting?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "0a2f4bfc62e892a5",
+   "title": "Senior Technical Program Manager, Partner Ecosystem",
+   "company": "Socure",
+   "location": "Remote (USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T05:33+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "Why Socure ? Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day. We hire peopl",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/166940-senior-technical-program-manager-partner-ecosystem"
+    }
+   ]
+  },
+  {
+   "id": "6da2e979597288fa",
+   "title": "Technical Program Manager (Remote, United States)",
+   "company": "TelyRx",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 104,000–104,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T03:41+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "Department: Technology Location: Remote (United States) Reports to: VP, Technology Employment Type: Full-Time The role As the Technical Program manager, you will keep delivery on schedule across squads and act as the connective tissue that makes the roadmap real. You will be responsible for cross-team delivery, depende",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/telyrx/jobs/technical-program-manager-remote-united-states?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c237df9e571dc932",
+   "title": "Sr. Product Owner, LTSS and Duals",
+   "company": "Centene Corporation",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 107,700–199,300",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T03:18+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "Position Purpose: Responsible for supporting the planning, development, and delivery of Care Management solutions within an assigned product or product area. Represents customer and business needs by translating product strategy into requirements, priorities, and actionable work. Analyze moderately complex business obj",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/centene-corporation/jobs/sr-product-owner-ltss-and-duals?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "862f928c9ac183a8",
+   "title": "Senior Developer (Azure/React/Angular)",
+   "company": "Leidos",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "junior",
+   "years_min": 1,
+   "experience_estimated": false,
+   "salary": "USD 87,100–157,450",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T03:17+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "Senior Developer to own the day-to-day operation, support and evolution of our Azure-hosted Systems Integration Platform including Kubernetes, Docker, Observability Stack, Managed File Transfer (MFT) and Unified Portal. This role will also be responsible for managing/maintaining DevOps pipelines and contributing to ful",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/leidos/jobs/senior-developer-azure-react-angular?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "9d8813370b354077",
+   "title": "Product Owner",
+   "company": "Interrahealth",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "USD 75,000–100,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T03:10+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "Who We Are: Interra Health is a fast-growing healthcare technology company transforming how providers and patients navigate the prescription journey. Formed through the merger of DoseSpot, Arrive Health, and pVerify, Interra Health delivers trusted eligibility, real-time coverage and pricing insights, prescribing tools",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/interrahealth/jobs/product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "52acb5aea3537a4c",
+   "title": "Front End Java & Angular Developer",
+   "company": "ICF",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 81,499–138,549",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T01:34+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "This position can be 100% remote anywhere in the US. As a Front End Developer at ICF you play the central role in driving innovation and using technology to drive connections through a multi-channel experience. If you have an incredible passion for innovative technology development and enjoy working with clients, ICF i",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/icf/jobs/front-end-java-angular-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "91bd354620b88445",
+   "title": "Senior Project Manager, Quality Assurance Testing",
+   "company": "Builders FirstSource",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 4,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T00:28+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "The Test Manager leads end-to-end test management for Project Elevate, a multi-year ERP transformation program, across Functional Unit Testing (FUT), System Integration Testing (SIT) and User Acceptance Testing (UAT). This role plans, coordinates and governs testing across workstreams and releases, and works directly w",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/builders-firstsource/jobs/senior-project-manager-quality-assurance-testing?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f7b7736a4b502df3",
+   "title": "Engineering Program Manager",
+   "company": "Ping Identity",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 150,000–170,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-04T00:05+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "About Ping Identity : At Ping Identity , we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's buil",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ping-identity/jobs/engineering-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "3ae27ff532052316",
+   "title": "Senior Front End Java & Angular Developer",
+   "company": "ICF",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 98,614–167,644",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-03T22:10+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "This position can be 100% remote anywhere in the US. As a Senior Front End Developer at ICF you play the central role in driving innovation and using technology to drive connections through a multi-channel experience. If you have an incredible passion for innovative technology development and enjoy working with clients",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/icf/jobs/senior-front-end-java-angular-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "97b7a82e0c1f2c5a",
+   "title": "Software Engineer IV",
+   "company": "OSC Global",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 109,102–168,971",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-03T21:57+00:00",
+   "posted_day": "2026-12-03",
+   "summary": "Position Overview OSC Technical Solutions is seeking an experienced Software Engineer IV to serve as a senior technical leader. This role is responsible for designing, developing, testing, deploying, maintaining, and modernizing enterprise applications and software systems that support business functions across the org",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/osc-global-com/jobs/software-engineer-iv-5470935988?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "91c8062dedd08a66",
    "title": "Sr. Full Stack Developer",
@@ -23213,1541 +23667,7 @@
      "url": "https://himalayas.app/companies/instacart/jobs/senior-design-program-manager-ii"
     }
    ]
-  },
-  {
-   "id": "25ad1b7eb19fd9c0",
-   "title": "Technical Program Manager and Data Product Delivery Lead",
-   "company": "OpenDataJobs",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 150,000–165,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-05T13:25+00:00",
-   "posted_day": "2026-10-05",
-   "summary": "About Peregrine Peregrine Advisors is a rapidly growing AI and data innovation hub helping government solve hard problems and deliver better outcomes. We work across the full lifecycle—from strategy and governance through architecture, engineering, analytics, AI, visualization, and training—for clients including the SE",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/opendatajobs/jobs/technical-program-manager-and-data-product-delivery-lead"
-    }
-   ]
-  },
-  {
-   "id": "cbb0c7b3a4878305",
-   "title": "Scrum Master",
-   "company": "Qode",
-   "location": "Ha Noi, Hà Nội, Vietnam",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-05T10:59+00:00",
-   "posted_day": "2026-10-05",
-   "summary": "About us CoderPush is a remote-first technology company that partners with startups and global businesses to build scalable, high-quality software products. We focus on long-term collaboration, clear communication, and delivering real impact through strong engineering and product thinking. Please find more at: https://",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/7VYV29TVShbrKVnhQygbkF/hybrid-scrum-master-in-ha-noi-at-qode"
-    }
-   ]
-  },
-  {
-   "id": "2de32853f1a216b6",
-   "title": "Fullstack Software Developer, Angular or ASP.NET (Expression of Interest)",
-   "company": "PolicyStreet",
-   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-   "location_group": "other",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-05T10:04+00:00",
-   "posted_day": "2026-10-05",
-   "summary": "ABOUT US: PolicyStreet Group is a full-stack insurance technology (insurtech) group of companies providing digital insurance solutions to businesses and consumers across Asia and Australia. The Group operates through multiple entities across its key markets and business lines, including its insurance distribution, embe",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/wcg9fCAFCmA7dFhwSUWqa6/hybrid-fullstack-software-developer%2C-angular-or-asp.net-(expression-of-interest)-in-kuala-lumpur-at-policystreet"
-    }
-   ]
-  },
-  {
-   "id": "ecde3786bc811eea",
-   "title": "Scrum Master",
-   "company": "Blue Cross Blue Shield of Michigan",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 82,800–217,100",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-05T02:56+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "The Scrum Master serves a vital role and is in the unique position to help coach, guide and facilitate an energetic and knowledgeable team. As the Scrum Master you will serve as a critical liaison between the product delivery team, product manager and senior management providing critical direction, communication and as",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/blue-cross-blue-shield-of-michigan/jobs/scrum-master"
-    }
-   ]
-  },
-  {
-   "id": "76e55b814c9d0138",
-   "title": "Scrum Master",
-   "company": "AF Group",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 82,800–217,100",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-05T02:49+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "The Scrum Master serves a vital role and is in the unique position to help coach, guide and facilitate an energetic and knowledgeable team. As the Scrum Master you will serve as a critical liaison between the product delivery team, product manager and senior management providing critical direction, communication and as",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/af-group/jobs/scrum-master"
-    }
-   ]
-  },
-  {
-   "id": "a5cfe186e03bf072",
-   "title": "Scrum Master - Guidewire (ClaimCenter)",
-   "company": "Blue Cross Blue Shield of Michigan",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 82,800–217,100",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-05T01:19+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "The Scrum Master serves a vital role and is in the unique position to help coach, guide and facilitate an energetic and knowledgeable team. As the Scrum Master you will serve as a critical liaison between the product delivery team, product manager and senior management providing critical direction, communication and as",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/blue-cross-blue-shield-of-michigan/jobs/scrum-master-guidewire-claimcenter"
-    }
-   ]
-  },
-  {
-   "id": "a1e89f870a367e8b",
-   "title": "Senior Project Manager",
-   "company": "Wipfli",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "USD 117,000–158,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-04T23:11+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Overview At Wipfli , people count. At Wipfli , our people are core to everything we do—the catalyst behind our ability to create exceptional impact and extraordinary results. We believe in flexibility. We focus on relationships. We encourage each individual to follow their own path. People truly matter and they feel it",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/wipfli/jobs/senior-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "4c011e79c3a4f1a8",
-   "title": "Scrum Master - Guidewire (ClaimCenter)",
-   "company": "AF Group",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 82,800–217,100",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-04T21:02+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "The Scrum Master serves a vital role and is in the unique position to help coach, guide and facilitate an energetic and knowledgeable team. As the Scrum Master you will serve as a critical liaison between the product delivery team, product manager and senior management providing critical direction, communication and as",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/af-group/jobs/scrum-master-guidewire-claimcenter"
-    }
-   ]
-  },
-  {
-   "id": "e9870a678987767f",
-   "title": "Front End and Digital Experience Engineer",
-   "company": "DecisionPoint Corporation",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-04T20:27+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Overview DecisionPoint seeks a Front End & Digital Experience Engineer to support the Military OneSource (MOS) website, WordPress development activities, accessibility initiatives, and broader digital experience modernization efforts across the MODES III Program. This role serves as a technical leader within the Digita",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/front-end-and-digital-experience-engineer"
-    }
-   ]
-  },
-  {
-   "id": "64bee5cfad67b76d",
-   "title": "Full Stack Software Engineer",
-   "company": "Crum & Forster",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 64,700–121,600",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-04T19:20+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Crum & Forster Company Overview Travel Insured International, a Crum & Forster company, is hiring Full Stack Engineers in our IT Team in Glastonbury, CT. Travel Insured International is a leading travel insurance provider with more than 30 years in business. As a key component of our Specialty Business Unit, within the",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/crum-forster/jobs/full-stack-software-engineer"
-    }
-   ]
-  },
-  {
-   "id": "63ff5aee71b2aacb",
-   "title": "Project Manager 3",
-   "company": "GP Strategies Corporation",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-04T17:26+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Deliver Learning That Develops People and Leaders Project Manager - Learning & Development (Automotive Industry) Location: Remote (Full-Time) Overview We are seeking an experienced Project Manager, Learning & Development to lead the design, development, and delivery of high-impact leadership, technical, and professiona",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/gp-strategies-corporation/jobs/project-manager-3"
-    }
-   ]
-  },
-  {
-   "id": "e91ef40717122afb",
-   "title": "Agile Coach",
-   "company": "Robert Half",
-   "location": "Marysville, Ohio",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 60.00 - 65.00 per hour",
-   "job_type": "Contract",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Dice",
-     "url": "https://www.dice.com/job-detail/492faaef-0731-48cc-a500-1986c151089c"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "contract"
-  },
-  {
-   "id": "c2bbc762d8395747",
-   "title": "Technical Project Manager (Agile, Scrum) III (Contractor)",
-   "company": "Not listed",
-   "location": "Remote or Philadelphia, Pennsylvania",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 53.00 - 58.00 per hour",
-   "job_type": "Contract",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Dice",
-     "url": "https://www.dice.com/job-detail/2a20f07f-0abf-42b8-abfa-88460e98cbb4"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "contract"
-  },
-  {
-   "id": "a2f6b24139b32209",
-   "title": "Technical Project Manager",
-   "company": "Not listed",
-   "location": "Mount Laurel Township, New Jersey",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 45.00 - 49.00 per hour",
-   "job_type": "Contract",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Dice",
-     "url": "https://www.dice.com/job-detail/41b76039-a151-4d96-8872-132287a9102e"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "contract"
-  },
-  {
-   "id": "5cdaa8f06a30b086",
-   "title": "Scrum Master",
-   "company": "Not listed",
-   "location": "Bayport, Minnesota",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 55.00 - 65.00 per hour",
-   "job_type": "Contract",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Dice",
-     "url": "https://www.dice.com/job-detail/51a0f84f-0f2c-46b4-8905-0607bdbfa7bf"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "contract"
-  },
-  {
-   "id": "1b45a6c8a4c86ceb",
-   "title": "ERP Digital Program Manager",
-   "company": "Not listed",
-   "location": "St. Louis Park, Minnesota",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 175,000.00 - 180,000.00 per year",
-   "job_type": "Full-time",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Dice",
-     "url": "https://www.dice.com/job-detail/205e3668-f064-4fed-8d8f-adc2bd240f74"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "fulltime"
-  },
-  {
-   "id": "5dccda3cb8d07c2f",
-   "title": "Technical Project Manager",
-   "company": "Sierra Select",
-   "location": "Remote",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "$120,000–$175,000 yearly",
-   "job_type": "Full-time",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Talent.com",
-     "url": "https://www.talent.com/view?id=640033348464610114"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "7f8d9b8a0020123c",
-   "title": "Senior/Staff Software Engineer",
-   "company": "Transparent Search Group",
-   "location": "New York, NY · Remote",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "$150K - $350K/yr",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Angular&location=Remote+(USA)&days=1#job-card-oZl3vSdx7ZSZUHOjVK_6Iw"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "d0766d278019154d",
-   "title": "Senior Software Engineer",
-   "company": "PLACE",
-   "location": "Bethesda, MD · On-site +1",
-   "location_group": "other",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "$125K - $150K/yr",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Angular&location=Remote+(USA)&days=1#job-card-erdtc4U6C_8A1bRZHcgPnA"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "fulltime"
-  },
-  {
-   "id": "5f85071f22fd42bc",
-   "title": "Senior Software Engineer, Compute (Temporal Cloud)",
-   "company": "Temporal Technologies",
-   "location": "Not specified",
-   "location_group": "other",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "$140K - $231K/yr",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Angular&location=Remote+(USA)&days=1#job-card-RxGMJ_TH7u9fnAhKnhDY1w"
-    }
-   ],
-   "workplace": "unknown",
-   "employment": "fulltime"
-  },
-  {
-   "id": "671a87550a8ed3a9",
-   "title": "Senior Manager, Software Engineering - Remote",
-   "company": "Optum",
-   "location": "Hartford, CT · On-site +1",
-   "location_group": "other",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "$112K - $193K/yr",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Angular&location=Remote+(USA)&days=1#job-card-Z3G2JQ2qnEJhXAJRqGr9Ww"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "fulltime"
-  },
-  {
-   "id": "fc27d20358cee653",
-   "title": "Product Owner with AI",
-   "company": "Lorven Technologies",
-   "location": "Not specified",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Product%20Owner&location=Remote+(USA)&days=1#job-card-QAOBsLdY8Qo2HFYdXW7A7A"
-    }
-   ],
-   "workplace": "unknown",
-   "employment": "fulltime"
-  },
-  {
-   "id": "832629eac9465825",
-   "title": "Sr IT Project Manager - Remote US",
-   "company": "McKesson",
-   "location": "Concord, NC · On-site +1",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "$122K - $122K/yr",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Technical%20Project%20Manager&location=Remote+(USA)&days=1#job-card-RIEJ9hbmlefa6o9lkGHJzQ"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "fulltime"
-  },
-  {
-   "id": "153caed9dd264cdd",
-   "title": "Enterprise Technology Project Manager",
-   "company": "Agilent Technologies",
-   "location": "Cedar Creek, TX · On-site +1",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Technical%20Project%20Manager&location=Remote+(USA)&days=1#job-card-dD9uiQcZNDtwtwZayR99Ow"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "fulltime"
-  },
-  {
-   "id": "fbde3afaa7e63f4b",
-   "title": "Technology Enablement Program Manager",
-   "company": "Humankind",
-   "location": "Not specified",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Agile%20Project%20Manager&location=Remote+(USA)&days=1#job-card-6kUe8oiROnwSG2hEWAx6Bg"
-    }
-   ],
-   "workplace": "unknown",
-   "employment": "fulltime"
-  },
-  {
-   "id": "d8544e3987ad264e",
-   "title": "Senior Program Manager - Law Enforcement",
-   "company": "GDIT",
-   "location": "WV · On-site +1",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "$165K - $224K/yr",
-   "job_type": "",
-   "posted": "2026-10-04T17:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "ZipRecruiter",
-     "url": "https://www.ziprecruiter.com/jobs-search?search=Technical%20Program%20Manager&location=Remote+(USA)&days=1#job-card-pQwmZGyDQSsG0Yu8fWT3AA"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "fulltime"
-  },
-  {
-   "id": "26c8138799a7b6ea",
-   "title": "Software Engineer 2, Platform",
-   "company": "CJ",
-   "location": "Chicago, IL (Hybrid)",
-   "location_group": "chicago",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:55+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4447196538/"
-    }
-   ],
-   "workplace": "hybrid",
-   "employment": "fulltime"
-  },
-  {
-   "id": "4dec0b13642c5604",
-   "title": "Web Developer",
-   "company": "RemoteHunter",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:54+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4474203937/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "861ed978e51d21f8",
-   "title": "Software Engineer",
-   "company": "Haystack",
-   "location": "Texas, United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:52+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4474206876/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "0f3d0c9b7138f505",
-   "title": "Senior Software Engineer, Backend",
-   "company": "Tilt",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:51+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4438887118/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "3488d4270294b622",
-   "title": "Principal Software Engineer, Product Security",
-   "company": "SentiLink",
-   "location": "San Francisco, CA (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:51+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4420664535/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "e6351d7878f13530",
-   "title": "Junior Software Engineer",
-   "company": "Haystack",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "junior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:50+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4474223175/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "f7e8e01b4c692ca6",
-   "title": "Senior Software Engineer, Java | Patching",
-   "company": "NinjaOne",
-   "location": "North Carolina, United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:46+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4457377826/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "1d796191f7a74d97",
-   "title": "Frontend Engineer",
-   "company": "Netrolynx AI",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4475377862/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "1717d50f06740206",
-   "title": "Urgent Need - JAVA/ANGULAR Developer with AMQ/JMS Messaging Implementation exp.",
-   "company": "Komplete Teleservices",
-   "location": "Remote",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Contract",
-   "posted": "2026-10-04T16:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Dice",
-     "url": "https://www.dice.com/job-detail/2e791b44-ffae-4078-b2c0-9887f7eb769c"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "contract"
-  },
-  {
-   "id": "c2f2159b0c1bdc13",
-   "title": "Senior IT Project Manager / Application Transition Lead",
-   "company": "Not listed",
-   "location": "Remote or Pittsburgh, Pennsylvania",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 62.10 - 70.00 per hour",
-   "job_type": "Full-time",
-   "posted": "2026-10-04T16:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Dice",
-     "url": "https://www.dice.com/job-detail/c254c6fd-99b6-4dc7-affc-fe8d53d8bb99"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "6900af28c3dc8934",
-   "title": "Product Owner",
-   "company": "Mutual of Omaha",
-   "location": "Remote",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "$100,000 - $118,000 a year",
-   "job_type": "Full-time",
-   "posted": "2026-10-04T16:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Indeed",
-     "url": "https://www.indeed.com/viewjob?jk=751339a4337fee93"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "9ae919a4148f55a0",
-   "title": "Group Manager, Software Engineering",
-   "company": "Concentrix",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:30+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4454689129/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "5cef23cedab435d7",
-   "title": "Principal Technical Program Manager, Datacenter End-to-End Build Delivery",
-   "company": "Microsoft",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T16:13+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4466499176/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "f1520f8f1692d486",
-   "title": "Technical Program Manager II",
-   "company": "Akamai Technologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 100,700–181,300",
-   "job_type": "Full Time",
-   "posted": "2026-10-04T16:06+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Do you relish the prospect of leading strategic cross-organization programs? Do you thrive on managing complexity and uncertainty? Join our Cloud Technology Group Strategy & Operations team Our Business Program Management team provides an CTG-wide approach to identify, prioritize, and successfully execute a portfolio o",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/akamai-technologies/jobs/technical-program-manager-ii"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "e5a2176020cae81a",
-   "title": "Software Engineer, Sr. Fullstack - Remote",
-   "company": "Torentify",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T15:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4475500419/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "fe71e66abe754984",
-   "title": "Senior / Staff Software Engineer, AI Platform",
-   "company": "Clear Street",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T15:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4437586430/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "7087251c13c03a97",
-   "title": "Product Owner Director– Underwriting & AI Innovation",
-   "company": "Majesco",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 110,000–170,000",
-   "job_type": "Full Time",
-   "posted": "2026-10-04T15:07+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Majesco isn’t just riding the AI wave – we’re leading it for the P&C, L&AH, and Pension & Retirement markets. Born in the cloud and built with an AI-native vision, we’ve reimagined the insurance and pension core as an intelligent platform that enables insurers and pension & retirement providers to move faster, see fart",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/majesco/jobs/product-owner-director-underwriting-ai-innovation"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "29efdf271b976f5d",
-   "title": "Technical Project Manager / Scrum Master",
-   "company": "BerryDunn",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 90,000–140,000",
-   "job_type": "Full Time",
-   "posted": "2026-10-04T14:42+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Overview BerryDunn ’s Healthcare Analytics Practice Group (HAPG), Data Management and Strategy (DMS) team is seeking a Technical Project Manager / Scrum Master to lead and deliver complex data management and system technology initiatives. This role requires a blend of strong project management leadership, technical exp",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/berrydunn/jobs/technical-project-manager-scrum-master"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "dd330ae990aea417",
-   "title": "Product Owner, Technical - AI Finance",
-   "company": "BJAK",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T14:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4475399304/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "6f6fd594789a230a",
-   "title": "Global Program Manager - Commercial Life Sciences",
-   "company": "Veeva Systems",
-   "location": "Boston, MA (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T14:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4429629811/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "ece56840619c17df",
-   "title": "Product Owner (Salesforce) - REMOTE",
-   "company": "Molina Healthcare",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "posted": "2026-10-04T14:08+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Job Description Job Summary Provides subject matter expertise in the delivery, execution and maintenance of products. Accountable for maximizing the value of assigned technical products that support enterprise operations. Owns the product vision, backlog, and delivery outcomes and serves as the primary bridge between b",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/molina-healthcare/jobs/product-owner-salesforce-remote"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "31517399a580233f",
-   "title": "Principal Technical Program Manager (AI) (Remote)",
-   "company": "Claritev",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T14:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4454695060/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "a0de78a3f14dce16",
-   "title": "Public Sector Program Manager",
-   "company": "AlphaGov",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T14:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4475398405/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "a5bd9652ab7b4f1a",
-   "title": "Oracle Health Consulting Technical Project Manager",
-   "company": "Oracle",
-   "location": "US",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "posted": "2026-10-04T14:01+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Talent.com",
-     "url": "https://www.talent.com/view?id=640032833141542639"
-    }
-   ],
-   "workplace": "onsite",
-   "employment": "fulltime"
-  },
-  {
-   "id": "2a333c723af56b02",
-   "title": "Angular Developer",
-   "company": "TaskVerse",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T13:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4475382800/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "5178e4d95d6daa8b",
-   "title": "Salesforce Technical Consultant and Project Manager (Salesforce Digital Transformation Center) - (Remote US)",
-   "company": "ICF International, Inc.",
-   "location": "Remote or Reston, Virginia",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 119,323 - 202,850 per year",
-   "job_type": "Full-time",
-   "posted": "2026-10-04T13:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "Dice",
-     "url": "https://www.dice.com/job-detail/e740deb6-f3db-4af0-bf8b-0c3108e71f48"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "f45a91205d901818",
-   "title": "Senior Technical Program Manager",
-   "company": "Akamai Technologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 119,600–215,400",
-   "job_type": "Full Time",
-   "posted": "2026-10-04T13:24+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Are you excited to lead high-impact technical programs from concept to market? Do you enjoy driving cross-functional collaboration to deliver complex software solutions? Join our Cloud Technology Program Management team Our Technical Program Managers lead programs and initiatives across the division from concept to mar",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-technical-program-manager-9294467743"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "694e35e40172fbe6",
-   "title": "Project Delivery Manager",
-   "company": "Internova Travel Group",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "posted": "2026-10-04T13:14+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "Overview At ALTOUR, we believe people are the driving force behind every meaningful connection - our clients’ and our own. With more than 1,000 team members and a presence in over 80 countries, we are a globally recognized leader in corporate travel management and a proud division of Internova Travel Group , the highes",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/internova-travel-group/jobs/project-delivery-manager"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "e784f57b38b45cf6",
-   "title": "Program Manager-Microsoft Services Consulting",
-   "company": "Cyclotron, Inc.",
-   "location": "Chicago, IL (Remote)",
-   "location_group": "chicago",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T12:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4437975050/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "9930930f0adda696",
-   "title": "Product Manager/Product Owner",
-   "company": "Great Value Hiring",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T11:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4465471613/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "60d3e6a43a09a381",
-   "title": "Product Owner [SK-20699]",
-   "company": "Skill",
-   "location": "New York, NY (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T11:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4473491061/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "88a115e71c7c717b",
-   "title": "Technical Program Manager (Firmware)",
-   "company": "UST",
-   "location": "San Francisco, CA (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T10:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4445565431/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
-  },
-  {
-   "id": "ba35fcb7a300e4ab",
-   "title": "Senior Principal Data Center Delivery Technical Program Manager",
-   "company": "Oracle",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "posted": "2026-10-04T10:40+00:00",
-   "posted_day": "2026-10-04",
-   "summary": "",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4417991197/"
-    }
-   ],
-   "workplace": "remote",
-   "employment": "fulltime"
   }
  ],
- "updated": "2026-12-03T08:28+00:00"
+ "updated": "2026-12-04T15:31+00:00"
 }
