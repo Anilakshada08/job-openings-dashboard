@@ -827,9 +827,255 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "1 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-08T19:12+00:00",
+   "added": 9,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "3 new in last 24h",
+    "Himalayas": "5 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "3 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "473f3400060a7284",
+   "title": "Senior Software Engineer",
+   "company": "ProShop ERP",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-08T10:28+00:00",
+   "posted_day": "2026-12-08",
+   "summary": "The ProShop Mission Statement: We empower manufacturers with software grounded in deep industry insight to unlock the full potential of their business and strengthen the communities they serve. Our Core Values: Win Together, Lead with Care, Embrace the Pace and Say It, Do It ProShop ERP is the system of execution built",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/proshop-erp/jobs/senior-software-engineer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "b92d13cfc7c60fc4",
+   "title": "Scrum Master",
+   "company": "EUROPEAN DYNAMICS",
+   "location": "Brussels, Brussels, Belgium",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-08T10:09+00:00",
+   "posted_day": "2026-12-08",
+   "summary": "We currently have a vacancy for a Scrum Master fluent in English, to offer his/her services as an expert who will be based in Belgium. The work will be carried out either in the company’s premises or on-site at customer premises. In the context of the first assignment, the successful candidate will be integrated with t",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/91ZQoZQz3mGvp7yeLMYcad/hybrid-scrum-master-in-brussels-at-european-dynamics"
+    }
+   ]
+  },
+  {
+   "id": "2303d209b406c9b7",
+   "title": "TMO - Product Owner MSME Digital Onboarding & Business Account Journey",
+   "company": "Qode",
+   "location": "Ho Chi Minh, Ho Chi Minh, Vietnam",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-08T08:29+00:00",
+   "posted_day": "2026-12-08",
+   "summary": "Mục tiêu vị trí Chịu trách nhiệm xây dựng và dẫn dắt phát triển sản phẩm số cho khách hàng Doanh nghiệp (MSME/SME), tập trung vào hành trình mở tài khoản doanh nghiệp, tài khoản số, quản trị người dùng/phân quyền (Role & User Management) và Digital Onboarding nhằm nâng cao trải nghiệm khách hàng và thúc đẩy tăng trưởng",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/gDYx3SvzNk84Cf4zDbiPdd/tmo---product-owner-msme-digital-onboarding-%26-business-account-journey-in-ho-chi-minh-at-qode"
+    }
+   ]
+  },
+  {
+   "id": "cbb0c7b3a4878305",
+   "title": "Scrum Master",
+   "company": "Qode",
+   "location": "Ho Chi Minh, Ho Chi Minh, Vietnam",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-08T08:23+00:00",
+   "posted_day": "2026-12-08",
+   "summary": "Scrum Master Manager Responsibilities: 1 - Coaching and Developing Self-Organizing Cross-Functional Teams Act as a coach for development teams, helping them understand and correctly apply Agile principles and practices (Scrum, Kanban, SAFe…). Organize internal training sessions and workshops on Agile mindset, Scrum tec",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/h6xef1H3pF78qRtPEnh1h1/scrum-master-in-ho-chi-minh-at-qode"
+    }
+   ]
+  },
+  {
+   "id": "41a63b55a7142aa3",
+   "title": "Software Developer",
+   "company": "Jefferson Capital",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 100,000–120,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-08T05:38+00:00",
+   "posted_day": "2026-12-07",
+   "summary": "Software Developer Application JOB SUMMARY & RESPONSIBILITIES Design, develop, and maintain applications using C#, .NET, ASP.NET Core, and related technologies Collaborate with cross-functional teams to define technical requirements and architecture Write clean, maintainable, and testable code following best practices ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/jefferson-capital/jobs/software-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "22527e8d127981f4",
+   "title": "Senior Technical Project Manager",
+   "company": "Obsidian Systems",
+   "location": "Remote (USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-08T03:18+00:00",
+   "posted_day": "2026-12-07",
+   "summary": "Obsidian Systems is a software engineering consultancy that builds production systems for capital markets and other regulated industries. Our clients include market infrastructure providers, national exchanges, and global financial institutions. Much of our work today centers on the Canton Network, the privacy-enabled ",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/167980-senior-technical-project-manager-3"
+    }
+   ]
+  },
+  {
+   "id": "01875c07bc5e5945",
+   "title": "Project Manager, Client Onboarding & Automation",
+   "company": "Stylitics",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 70,000–75,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-07T23:29+00:00",
+   "posted_day": "2026-12-07",
+   "summary": "About Stylitics Stylitics is a retail AI platform powering real-world, repeatable success for dozens of enterprise retailers. More than 100 million shoppers each month engage with our AI-driven outfitting, product discovery, and personalization experiences across e-commerce, apps, email, and stores. What sets us apart ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/stylitics/jobs/project-manager-client-onboarding-automation?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "8ab9461614860a6a",
+   "title": "Digital Program Manager",
+   "company": "ZincFive",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 200,000–220,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-07T22:51+00:00",
+   "posted_day": "2026-12-07",
+   "summary": "The Digital Program Manager works with cross-functional teams to establish, support, and continuously improve ZincFive 's company-wide planning, execution, and delivery management processes for digital products used withing the enterprise and in the Company’s products. This role is responsible for increasing project te",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/zincfive/jobs/digital-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "74bb35a331ee76ba",
+   "title": "Senior Technical Program Manager, Public Sector Security",
+   "company": "Docusign",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 8,
+   "experience_estimated": false,
+   "salary": "USD 122,500–235,375",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-07T22:44+00:00",
+   "posted_day": "2026-12-07",
+   "summary": "Company Overview Docusign brings agreements to life. More than 1.8 million customers and more than a billion people in over 180 countries use Docusign solutions to accelerate the process of doing business and simplify people’s lives. With intelligent agreement management, Docusign unleashes business-critical data that ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/docusign/jobs/senior-technical-program-manager-public-sector-security?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "399866cbdaa28d89",
    "title": "Senior Software Engineer",
@@ -23165,267 +23411,7 @@
      "url": "https://jobs.workable.com/view/bQQwX6GCNqnMga1zRx3Xgs/remote-scrum-master-in-washington-at-techop-solutions-international"
     }
    ]
-  },
-  {
-   "id": "dd2423f162c02c94",
-   "title": "(1115606) Product Owner - Dealer Website",
-   "company": "Diversified Services Network, Inc.",
-   "location": "Broomfield, Colorado, United States",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "hybrid",
-   "employment": "fulltime",
-   "posted": "2026-10-09T14:45+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Product Owner - Dealer Websites Chicago, IL | Hybrid | Full-Time Diversified Services Network, Inc. (DSN) is seeking a full-time Product Owner - Dealer Websites to join our team in Chicago, IL. We offer a hybrid work model, full benefits, PTO, 401k, and more! If you're looking to grow your career within an extremely re",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/1FSU8mrMrMhNX1JyFod6xv/hybrid-(1115606)-product-owner---dealer-website-in-broomfield-at-diversified-services-network%2C-inc."
-    }
-   ]
-  },
-  {
-   "id": "16b356e0e02e965e",
-   "title": "(1115606) Product Owner - Dealer Website",
-   "company": "Diversified Services Network, Inc.",
-   "location": "Chicago, Illinois, United States",
-   "location_group": "chicago",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "hybrid",
-   "employment": "fulltime",
-   "posted": "2026-10-09T14:45+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Product Owner - Dealer Websites Chicago, IL | Hybrid | Full-Time Diversified Services Network, Inc. (DSN) is seeking a full-time Product Owner - Dealer Websites to join our team in Chicago, IL. We offer a hybrid work model, full benefits, PTO, 401k, and more! If you're looking to grow your career within an extremely re",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/s5XPNt4BoBVUrTt6T8QhPH/hybrid-(1115606)-product-owner---dealer-website-in-chicago-at-diversified-services-network%2C-inc."
-    }
-   ]
-  },
-  {
-   "id": "5f7848d9d67489d4",
-   "title": "Senior Project Manager",
-   "company": "Everyday Dose Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 120,000–140,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-09T14:04+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "ABOUT EVERYDAY DOSE Everyday Dose is a functional coffee company on a mission to help people feel better, think clearer, and perform at their best, without the crash that comes with regular coffee. We’re a fast-growing, nine-figure omni-channel brand with a loyal, high-retention subscriber base, and we’re continuing to",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/everyday-dose-inc/jobs/senior-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "731098e33ec3e2c1",
-   "title": "Technical Project Manager (Digital Identity)",
-   "company": "Quality & Reliability S.A. (QnR)",
-   "location": "Luxembourg, Luxembourg, Luxembourg",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-09T11:29+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Are you a Technical Project Manager? Think bigger about your next move! Build your future with QnR Group. JOIN THE NEXT EUROPEAN TECHNOLOGY POWERHOUSE 🚀 Technical Project Manager | Quality & Reliability (QnR), the parent company of QnR Group Role overview We are looking for a Technical Project Manager to join Quality &",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/m9DJ6rQQCvLTjEUgtCoRQ7/hybrid-technical-project-manager-(digital-identity)-in-luxembourg-at-quality-%26-reliability-s.a.-(qnr)"
-    }
-   ]
-  },
-  {
-   "id": "568161fe2126ad21",
-   "title": "Project Manager",
-   "company": "DHD Consulting",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 6,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-09T06:15+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Location: 100% Remote Anywhere in the U.S. Job Type: Contract until 8/31/2026 (12 months) Job Description: The Project Manager will lead high-impact projects under limited supervision, applying independent judgment and initiative. This role requires expertise in managing enterprise content management solutions, coordin",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/dhd-consulting/jobs/project-manager"
-    }
-   ]
-  },
-  {
-   "id": "11d998b5aace162d",
-   "title": "Analista Dev Full Stack Java PL | Remote Work",
-   "company": "Novare RH",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "BRL 7,000–8,500",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-09T01:47+00:00",
-   "posted_day": "2026-10-08",
-   "summary": "Nosso Cliente : ﻿ A Evolui Tecnologia surgiu em 2003 ﻿com o desafio de melhorar os processos públicos. Ao longo de 13 anos construíram e aprimoraram soluções simples e criativas, visando otimizar e transformar o resultado dos seus clientes. Em 2015, evoluíram seu modelo de negócio e processos, cirando um novo posiciona",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/novare-rh/jobs/analista-dev-full-stack-java-pl-remote-work"
-    }
-   ]
-  },
-  {
-   "id": "46630e0bfeaf9e88",
-   "title": "Senior Technical Program Manager (Remote, US)",
-   "company": "Everyday Electric",
-   "location": "United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-08T23:12+00:00",
-   "posted_day": "2026-10-08",
-   "summary": "Who We Are Everyday Electric (formerly Renew Home) is on a mission to change how we power the world by making it easier for customers to save energy and money at home as part of the largest residential virtual power plant in North America. We partner with industry-leading brands to better manage residential energy for ",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/gXaRsRk9te6TiAuQsTn898/senior-technical-program-manager-(remote%2C-us)-in-united-states-at-everyday-electric"
-    }
-   ]
-  },
-  {
-   "id": "b94441ea8568b56e",
-   "title": "Product Owner I",
-   "company": "Liberty Mutual",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-08T21:37+00:00",
-   "posted_day": "2026-10-08",
-   "summary": "Description Product Owner I – Independent Agent Sales Experience, Distribution Home Quote & Issue Help shape the future of how independent agents sell Home insurance. We're looking for a Product Owner I to join our Distribution Independent Agent (IA) Sales Experience Portfolio and help build a best-in-class Quote and I",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/liberty-mutual/jobs/product-owner-i-6703881149"
-    }
-   ]
-  },
-  {
-   "id": "bc74154a36081052",
-   "title": "Full Stack Engineer (Senior)",
-   "company": "Parvana",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-08T21:15+00:00",
-   "posted_day": "2026-10-08",
-   "summary": "Location: South Africa | Work Type: Remote | Job ID: J107272 About our client: Our client develops and supports software and data solutions across a variety of industries. They want you to get ahead of the market and stay there. They offer a combination of plug and play products that can be integrated with existing sys",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/parvana/jobs/full-stack-engineer-senior"
-    }
-   ]
-  },
-  {
-   "id": "b7e456889c538ff5",
-   "title": "Senior, Backend Software Engineering - Tax Transformation",
-   "company": "Deloitte",
-   "location": "Arlington, VA, Atlanta, GA, Austin, TX, Baltimore, MD, Boise, ID, Boston, MA, Charlotte, NC, Chicago, IL, Costa Mesa, CA, Dallas, TX, Denver, CO, Detroit, MI, G",
-   "location_group": "chicago",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "",
-   "workplace": "hybrid",
-   "employment": "fulltime",
-   "posted": "2026-10-08T21:06+00:00",
-   "posted_day": "2026-10-08",
-   "summary": "Position Summary If you are a technology visionary with a passion for transforming global tax business with digital technology, consider working with the US Tax Transformation technology team. This is an exciting opportunity to support global execution of Deloitte's tax strategy as we shift from \"doing digital\" to \"bei",
-   "sources": [
-    {
-     "name": "The Muse",
-     "url": "https://www.themuse.com/jobs/deloitte/senior-backend-software-engineering-tax-transformation"
-    }
-   ]
   }
  ],
- "updated": "2026-12-07T20:21+00:00"
+ "updated": "2026-12-08T19:12+00:00"
 }
