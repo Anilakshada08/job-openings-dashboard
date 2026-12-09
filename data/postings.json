@@ -839,9 +839,359 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "3 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-09T21:53+00:00",
+   "added": 13,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "2 new in last 24h",
+    "Himalayas": "17 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "6 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "bb607cd2a4901448",
+   "title": "Sr. Full Stack Java Developer",
+   "company": "Edgewater Federal Solutions",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T16:57+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Overview Edgewater Federal Solutions is seeking a Sr. Full Stack Java Developer to support a major national laboratory. This is a remote position and US citizenship is required per contract. Responsibilities Resolves a wide range of issues in creative ways. Provides resolutions to a diverse range of complex problems wh",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/edgewater-federal-solutions/jobs/sr-full-stack-java-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "e0bc741896d335f6",
+   "title": "Technical Program Manager",
+   "company": "KRUSH Tech Inc",
+   "location": "Austin, Texas, United States",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-09T16:48+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Technical Program Manager Location: Austin, TX or Salt Lake City, UT Department: Engineering – Program Delivery Employment Type: Full-Time About KRUSH Tech KRUSH Tech is building the future of aerospace, defense, communications, and autonomous systems. We develop advanced technologies that transform innovative ideas in",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/n6MT7BwnxhimUS6VmKR64k/hybrid-technical-program-manager-in-austin-at-krush-tech-inc"
+    }
+   ]
+  },
+  {
+   "id": "f8b285c163b54682",
+   "title": "Senior Full Stack .NET Developer",
+   "company": "Team Velocity",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 125,000–130,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T16:46+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Senior Full Stack .NET Developer Remote | $125,000–$130,000 Annually We are seeking a highly skilled Senior Full Stack .NET Developer to join our growing engineering team. This role is ideal for a hands-on developer who thrives in a fast-paced, agile environment and enjoys solving complex technical challenges at scale.",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/team-velocity/jobs/senior-full-stack-net-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f5d70f295013d099",
+   "title": "(USA) Distinguished, Technical Program Manager",
+   "company": "Walmart - Internal",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 130,000–260,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T10:36+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Position Summary... Role summary: In this role, you’ll lead complex technical programs for our Core Services, Data Access and Collaboration team. You’ll partner with architects and engineering leaders to shape technical decisions and establish how teams allocate capacity, prioritize work, and commit to delivery scope a",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/walmart-com/jobs/usa-distinguished-technical-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "8643ee0c84e83971",
+   "title": "Delivery Manager, Product Planning remote (US, Atlanta , Virtual , United States",
+   "company": "BCD Travel",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 79,000–92,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T08:38+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Shape what's next with BCD Delivery Manager, Product Planning (Remote) Full time, Virtual, Atlanta Georgia As a member of the Engineering team, you will work on a range of complex (and fun!) problems and be responsible for the end-to-end delivery of new product features. You will work on a cross-functional team that in",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/bcd-travel/jobs/delivery-manager-product-planning-remote-us-atlanta-virtual-united-states?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "e2c7830e4510ea1d",
+   "title": "Senior Manager, CS Upgrade Technical Delivery Lead",
+   "company": "Duck Creek Technologies",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 6,
+   "experience_estimated": false,
+   "salary": "USD 100,800–179,600",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T07:03+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Helping careers take flight. Reshaping an industry. Enable your career to be Made on Duck Creek. WHO WE ARE: Duck Creek Technologies is the intelligent solutions provider defining the future of the property and casualty (P&C) and general insurance industry. We are the platform upon which modern insurance systems are bu",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/duck-creek-technologies/jobs/senior-manager-cs-upgrade-technical-delivery-lead?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "6855f4e267da0346",
+   "title": "Senior Technical Program Manager - GTM (GTS)",
+   "company": "ResMed",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 174,000–262,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T07:02+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Drive complex, cross-functional technology programs from intent to impact In Global Technology Solutions (GTS), you’ll join the Go-to-Market Technology team that partners with Resmed’s commercial and customer-facing businesses to turn business strategy into technology-enabled outcomes. The team connects Marketing, Sale",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/resmed/jobs/senior-technical-program-manager-gtm-gts?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "312ab10c50dfcf53",
+   "title": "Product Owner for Corporate Digital Platform",
+   "company": "Qode",
+   "location": "Ho Chi Minh, Ho Chi Minh, Vietnam",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-09T06:51+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "TMO - Product Owner for Corporate Digital Platform Mục tiêu công việc Chịu trách nhiệm nghiên cứu, xây dựng và dẫn dắt các sáng kiến đổi mới trên Digital Platform của Ngân hàng chuyên biệt cho mảng digital corporate banking , nhằm nâng cao trải nghiệm khách hàng, tạo ra các năng lực số mới và thúc đẩy tăng trưởng kinh ",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/5ToGJ82JNdsg7kiBQpAHuT/product-owner-for-corporate-digital-platform-in-ho-chi-minh-at-qode"
+    }
+   ]
+  },
+  {
+   "id": "b452530add2eb6e0",
+   "title": "Principal Software Engineer, Payments",
+   "company": "wex",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 200,600–250,400",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T06:45+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Principal Software Engineer, Payments About WEX At WEX, we simplify the business of running a business. Our technology powers innovative payment solutions that help organizations manage their financial operations, streamline transactions, and move money securely and efficiently. WEX Payments solutions reduce complexity",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/wex/jobs/principal-software-engineer-payments?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "4f0e33101129d638",
+   "title": "VDC Project Manager, M&P",
+   "company": "VIATechnik Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 90,000–110,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T03:34+00:00",
+   "posted_day": "2026-12-08",
+   "summary": "This role offers the flexibility to work remotely, hybrid, or in-office, depending on your location and project needs. We're actively hiring across all U.S. time zones. About VIATechnik VIATechnik is the global leader in Virtual Design and Construction. We have over 350 digital experts around the globe. The firm's serv",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/viatechnik-inc/jobs/vdc-project-manager-m-p?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d50a720b6216fac5",
+   "title": "Project Manager, Solution Implementation",
+   "company": "hc1",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T02:13+00:00",
+   "posted_day": "2026-12-08",
+   "summary": "The Project Manager, Technology Implementation owns healthcare technology implementations from kickoff through handoff, delivering them on time, on budget, and to agreed quality standards. You will lead multiple concurrent projects that build interfaces to and from health plans, hospitals, physician practices, and labo",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/hc1/jobs/project-manager-solution-implementation?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "6c47c4acab7380b6",
+   "title": "Technical Program Manager, Scheduler",
+   "company": "Fleet Data Centers",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 115,000–135,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-09T00:56+00:00",
+   "posted_day": "2026-12-08",
+   "summary": "Overview Fleet Data Centers designs, builds and operates mega-scale data center campuses. Fleet provides its customers flexibility and predictability to meet their upside demand forecasts, addressing a key need in the market as traditional leased models are struggling to keep pace with the demand for new Cloud and AI i",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/fleet-data-centers/jobs/technical-program-manager-scheduler?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "8f08daf744ba86df",
+   "title": "Software Developer II for Information Services",
+   "company": "Liberty University",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "USD 85,000–95,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-08T22:03+00:00",
+   "posted_day": "2026-12-08",
+   "summary": "A Software Developer is responsible for contributing to the design, development, and maintenance of high-quality software solutions. This role supports a range of diverse and technically challenging projects. Opportunities and responsibilities will expand over time, with increasing technical scope and ownership. Collab",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/liberty-university/jobs/software-developer-ii-for-information-services?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "473f3400060a7284",
    "title": "Senior Software Engineer",
@@ -13677,6 +14027,10 @@
     {
      "name": "Himalayas",
      "url": "https://himalayas.app/companies/nvidia/jobs/senior-customer-technical-program-manager-ai-datacenter?utm_source=api"
+    },
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/148312-senior-customer-technical-program-manager-ai-datacenter"
     }
    ]
   },
@@ -22969,449 +23323,7 @@
      "url": "https://himalayas.app/companies/arionkoder/jobs/project-manager"
     }
    ]
-  },
-  {
-   "id": "499b36995b30599f",
-   "title": "Entegral Sr. Software Engineer - Full-Stack",
-   "company": "Enterprise Mobility",
-   "location": "Flexible / Remote, Gunnison, CO",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T21:46+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Overview Entegral is seeking a motivated, adaptable, career-minded teammate who would like to utilize their skill set in a thriving agile-methodology environment. We offer competitive career advancement opportunities, a comprehensive benefits package and promote a work-life balance. We're in search of talented people w",
-   "sources": [
-    {
-     "name": "The Muse",
-     "url": "https://www.themuse.com/jobs/enterprisemobility/entegral-sr-software-engineer-fullstack-5710ef"
-    }
-   ]
-  },
-  {
-   "id": "8705dadcaedc3d19",
-   "title": "Staff Technical Program Manager, Infrastructure",
-   "company": "Reddit",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 194,600–272,400",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T20:59+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily a",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/reddit/jobs/staff-technical-program-manager-infrastructure"
-    }
-   ]
-  },
-  {
-   "id": "7468e885711a9c56",
-   "title": "Senior Web Program Manager",
-   "company": "Samsara Inc.",
-   "location": "Flexible / Remote",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T19:05+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficie",
-   "sources": [
-    {
-     "name": "The Muse",
-     "url": "https://www.themuse.com/jobs/samsarainc/senior-web-program-manager-0a0845"
-    }
-   ]
-  },
-  {
-   "id": "1f21da2ffdae9fbb",
-   "title": "Ketryx Implementation Project Manager",
-   "company": "Workiy Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T07:03+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "This is a remote position. Job Description: We are seeking an experienced Ketryx Implementation Project Manager to lead the planning, coordination, and delivery of Ketryx implementation initiatives within a regulated product development environment. The successful candidate will manage the full implementation lifecycle",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/workiy-inc/jobs/ketryx-implementation-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "a7816f24d11db2f0",
-   "title": "Fractional Business Analyst/Project Manager",
-   "company": "Tsource",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Part Time",
-   "workplace": "remote",
-   "employment": "parttime",
-   "posted": "2026-10-10T05:57+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "This is a remote position. Opportunity Provide Project Management and leadership to support IT Organization Improvements. Work with the customer leadership and IT organization to implement an organizational structure and implement best practices to ensure system changes are well tested, communicated, and adopted. This ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/tsource/jobs/fractional-business-analyst-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "f3e95ffe68eafa86",
-   "title": "Full Stack Developer — Global Health & AI (REMOTE ROLE)",
-   "company": "ICF",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "USD 81,499–138,549",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T05:20+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Full Stack Developer — Global Health & AI ICF ’s Global Health and Development (GHD) line of business, part of the Health, People, and Human Services (HPHS) Group, is seeking a Full Stack Developer to build applications that apply AI across global health and survey programs. You will develop applications, APIs, and dat",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/icf/jobs/full-stack-developer-global-health-ai-remote-role"
-    }
-   ]
-  },
-  {
-   "id": "d57e2d2968bcc661",
-   "title": "Technical Project Manager",
-   "company": "Rapinno Tech",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-10T05:19+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Job Title: Technical Project Manager Location: Central (100% remote work) Duration: 06+ Months Contract Job Description: 10 + years progressive Technical Project Management experience with experience leading agile scrum team in a fast-paced environment. Work closely with the client/product team for clarification of req",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/rapinno-tech/jobs/technical-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "cb62cfc5edb50350",
-   "title": "Full Stack Developer (Mid-Level)",
-   "company": "VivSoft Technologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-10T04:25+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Job Title: Full Stack Developer (Mid-Level) Location: Remote - USA Clearance: Active Secret clearance required Type: Full-time, W2 About VivSoft: VivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/vivsoft-technologies/jobs/full-stack-developer-mid-level"
-    }
-   ]
-  },
-  {
-   "id": "47f23e3af7ab436b",
-   "title": "AWS Project Manager",
-   "company": "NeuraFlash",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "USD 87,400–266,300",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T03:09+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Why NeuraFlash , Part of Accenture: At NeuraFlash , Part of Accenture, we are redefining the future of business through the power of AI and groundbreaking technologies like Agentforce. As a trusted leader in AI, AWS, and Salesforce innovation, we craft intelligent solutions—integrating Salesforce Einstein, Service Clou",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/neuraflash/jobs/aws-project-manager-9223982078"
-    }
-   ]
-  },
-  {
-   "id": "4de854767731cf31",
-   "title": "Senior Program Manager, iQueue for Inpatient Flow",
-   "company": "LeanTaaS",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 120,000–150,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T02:00+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "We are a growth stage company that creates software solutions combining lean principles, predictive and prescriptive analytics, and machine learning to transform hospital and infusion center operations. More than 190 health systems and over 1,200 hospitals and centers across 49 states rely on our award-winning products",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/leantaas/jobs/senior-program-manager-iqueue-for-inpatient-flow"
-    }
-   ]
-  },
-  {
-   "id": "cdb0b00fc720f5fb",
-   "title": "Salesforce Project Manager",
-   "company": "NeuraFlash",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 87,400–266,300",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T00:48+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Why NeuraFlash , Part of Accenture: At NeuraFlash , Part of Accenture, we are redefining the future of business through the power of AI and groundbreaking technologies like Agentforce. As a trusted leader in AI, AWS, and Salesforce innovation, we craft intelligent solutions—integrating Salesforce Einstein, Service Clou",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/neuraflash/jobs/salesforce-project-manager-4729817942"
-    }
-   ]
-  },
-  {
-   "id": "e2af435b504219b7",
-   "title": "Project Manager Level 3",
-   "company": "Rapinno Tech",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T00:29+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Project Manager Level 3 Duration : 12 Months Note to Vendors Remote candidates ok. Candidate must be willing to travel (0-25% depending on the project assignment). Job Description We are looking for a senior project manager to lead and deliver capabilities within our Vendor SSO Program and the Enterprise Maintenance (M",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/rapinno-tech/jobs/project-manager-level-3"
-    }
-   ]
-  },
-  {
-   "id": "0b9443b3ad8cb7b7",
-   "title": "ServiceNow CMDB Manager / Product Owner",
-   "company": "The Hartford",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 132,000–198,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T00:28+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Manager, Infrastructure Engineer - IEB07AE We’re determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every opportunity to achieve your goals – and to help others accomplish theirs, too. Join our team as we help shape the future",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/the-hartford/jobs/servicenow-cmdb-manager-product-owner"
-    }
-   ]
-  },
-  {
-   "id": "85ded152967b8dc4",
-   "title": "Senior Technical Program Manager (Remote, US)",
-   "company": "OhmConnect",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "USD 185,000–225,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T00:23+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Who We Are Everyday Electric (formerly Renew Home) is on a mission to change how we power the world by making it easier for customers to save energy and money at home as part of the largest residential virtual power plant in North America. We partner with industry-leading brands to better manage residential energy for ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/ohmconnect/jobs/senior-technical-program-manager-remote-us"
-    }
-   ]
-  },
-  {
-   "id": "50dcec7c9e25f169",
-   "title": "AI Program Manager",
-   "company": "CareSource",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 113,000–197,700",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-09T22:37+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Job Summary: The EES Program Manager is responsible for leading and governing enterprise-level programs within Enterprise Engineering Solutions (EES), ensuring alignment to strategic objectives and successful delivery of complex, cross-functional initiatives. This role drives program execution, stakeholder alignment, a",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/caresource/jobs/ai-program-manager"
-    }
-   ]
-  },
-  {
-   "id": "38e52ce0e4342cc8",
-   "title": "Project Manager",
-   "company": "Ultimus Fund Solutions",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-09T21:21+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "Position Summary The Project Manager will own the end-to-end delivery lifecycle of enterprise AI initiatives—from technical scoping through deployment. The role will partner with engineering, data science, and business leaders to coordinate resources, mitigate project risks, and ensure AI investments are successfully i",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/ultimus-fund-solutions/jobs/project-manager"
-    }
-   ]
-  },
-  {
-   "id": "62b5c98d8ca5cd90",
-   "title": "Scrum Master",
-   "company": "TechOp Solutions International",
-   "location": "Washington, District of Columbia, United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-09T19:22+00:00",
-   "posted_day": "2026-10-09",
-   "summary": "TechOp Solutions International is looking for a Scrum Master to support the planning, coordination, and execution of technology pilot initiatives, including Digital Twin, DICOS Image Tagging, and a potential large language model (LLM) pilot. This individual will facilitate Agile delivery, coordinate stakeholder engagem",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/bQQwX6GCNqnMga1zRx3Xgs/remote-scrum-master-in-washington-at-techop-solutions-international"
-    }
-   ]
   }
  ],
- "updated": "2026-12-08T19:12+00:00"
+ "updated": "2026-12-09T21:53+00:00"
 }
