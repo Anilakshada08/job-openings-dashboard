@@ -851,9 +851,541 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "6 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-10T23:39+00:00",
+   "added": 20,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "1 new in last 24h",
+    "Himalayas": "22 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "3 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "cc11fba75e766eaa",
+   "title": "Senior Project Manager - TAX (CONTRACT) REMOTE",
+   "company": "Broadridge",
+   "location": "Remote (Canada, United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 110–130",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-10T20:36+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "At Broadridge , we've built a culture where the highest goal is to empower others to accomplish more. If you’re passionate about developing your career, while helping others along the way, come join the Broadridge team. Broadridge is seeking a tenacious & proactive Senior Project Manager to join our growing North Ameri",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/broadridge/jobs/senior-project-manager-tax-contract-remote?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c6d79af6678aec04",
+   "title": "Senior Project Manager - EPW Strategic Initiatives",
+   "company": "Empower",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 107,800–152,275",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T20:02+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Our vision for the future is based on the idea that transforming financial lives starts by giving our people the freedom to transform their own. We have a flexible work environment, and fluid career paths. We not only encourage but celebrate internal mobility. We also recognize the importance of purpose, well-being, an",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/empower-com/jobs/senior-project-manager-epw-strategic-initiatives?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "6946c948ff9f5194",
+   "title": "Senior Scrum Master - Managed Services",
+   "company": "CDW",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 87,725–122,745",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T19:22+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "As a Senior Scrum Master at CDW , you will lead agile delivery for infrastructure-focused teams in Managed Services. You bring deep knowledge of the Scrum framework, its events, artifacts and techniques, and you apply it pragmatically in an environment where planned engineering work runs alongside incidents, requests a",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/cdw/jobs/senior-scrum-master-managed-services?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "3d20511f388b44b3",
+   "title": "Principal, Technical Program Manager",
+   "company": "Power Technology",
+   "location": "Columbia, Maryland, United States",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-10T17:07+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "About Power Technology Data centers, AI, electrification, and manufacturing reshoring are driving a major expansion of U.S. power infrastructure. Electricity demand is rising at a pace the country hasn’t seen in decades. Many of the companies building and delivering that infrastructure are growing faster than their sys",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/pJ79Tnh6b2ukPkij7wyB1x/hybrid-principal%2C-technical-program-manager-in-columbia-at-power-technology"
+    }
+   ]
+  },
+  {
+   "id": "fc7b19b862804444",
+   "title": "Project Manager",
+   "company": "Transaction Network Services",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 135,000–165,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T16:16+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "An extraordinarily talented group of individuals work together every day to drive TNS' success, from both professional and personal perspectives.Come join the excellence! Overview The Project Manager independently leads multiple complex initiatives concurrently from concept through production. This role connects produc",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/transaction-network-services/jobs/project-manager-7754933344?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "846dfbfd55ca88e1",
+   "title": "Sr. Scrum Master/ Project Manager",
+   "company": "General Dynamics Information Technology",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 119,000–161,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T15:12+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public Trust/Other Required: Other Job Family: Software Engineering Job Qualifications: Skills: Agile Methodology, Atlassian Confluence, Atlassian JIRA, Scaled Agile Framework (SAFe), Scrum Certificati",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/sr-scrum-master-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "cd008029783da7a7",
+   "title": "Director, Medical Device (SaMD) Project Manager",
+   "company": "Otsuka Pharmaceutical",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "USD 186,489–278,875",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T14:52+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Position Summary Lead the design and development of a Software as a Medical Device (SaMD) product, owning both product management and technical/design control leadership responsibilities. This successful incumbent acts as the bridge between commercial, clinical/medical, regulatory, safety quality, privacy & cyber secur",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/otsuka-pharmaceutical/jobs/director-medical-device-samd-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d5f96edc9a10e2a5",
+   "title": "Staff Technical Program Manager (AI Native)",
+   "company": "Life360",
+   "location": "Remote (Canada, United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 112,500–209,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T14:18+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "About Life360 Life360 ’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash de",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/life360/jobs/staff-technical-program-manager-ai-native?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "ba247ecd696acfcf",
+   "title": "Senior Front End Application Developer - Javascript / React / Angular",
+   "company": "Digital Forge Cyber Assurance Group",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T13:56+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Job Description Front End development in HTML, CSS, JAVASCRIPT. Required to create or choose an approach or procedure from a variety of complex options for addressing a work task. Works independently to develop, configure, code and test programs. Presents all work in design review and code review sessions to team membe",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/digital-forge-cyber-assurance-group/jobs/senior-front-end-application-developer-javascript-react-angular?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "098667c3508855f6",
+   "title": "Task Order Project Manager",
+   "company": "VivSoft Technologies",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 140,000–150,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T11:13+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Title: Task Order Project Manager Location: Remote Type: Full-time Clearance: DoD Secret Salary: $140K to $150K Job Summary: The Task Order Project Manager is responsible for overseeing all aspects of the OneStream Functional Integrator support contract. This role manages scope, schedule, resources, and communications ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vivsoft-technologies/jobs/task-order-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "962825df3dd9a750",
+   "title": "Project Manager - LATAM",
+   "company": "Alpaca",
+   "location": "Remote (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, ",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T08:48+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. Amongst our subsidiaries, Alpaca is a licensed financial services company, serving hundreds of financial institutions across 40 countries with our inst",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/alpaca/jobs/project-manager-latam?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "061ce3a4dbae1be6",
+   "title": "Sr. Software Engineer",
+   "company": "ASCENDING",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-10T06:38+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "2+ years contract to hire, conversion timeline is within 12 - 18 months Fully remote within the US W2 or 1099 only Primary responsibilities Develop and maintain enterprise applications using C#, ASP.NET Core, .NET Core and SQL Server. Architect scalable, secure microservices. Develop REST APIs and system integrations. ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ascending/jobs/sr-software-engineer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "0d89189569cf6346",
+   "title": "Sr. Technical Product Owner – SAP Order to Cash & Commerce Cloud – Strategy & Ma",
+   "company": "The Cigna Group",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 130,200–217,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T06:24+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "CuraScript SD, a wholly owned subsidiary of Evernorth, a Cigna company, is a wholesale pharmaceutical distributor. We provide customized business solutions and access to specialty medications for community physicians, specialty pharmacies, and health systems. We are seeking an experienced Senior Technical Product Owner",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/the-cigna-group/jobs/sr-technical-product-owner-sap-order-to-cash-commerce-cloud-strategy-ma?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "fe05ec7982305b11",
+   "title": "Program Manager",
+   "company": "Revamp Engineering, Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T05:22+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "As a Program Manager on the Innovation and Process Automation (IPA) team, you will run the delivery engine for Revamp's internal automation and software team. The IPA team builds tools that make our engineering and business workflows faster and more reliable, freeing our people to spend more of their time on the utilit",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/revamp-engineering-inc/jobs/program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "7d98e3354c85989d",
+   "title": "Fullstack Software Engineer - Core",
+   "company": "Dataiku",
+   "location": "Remote (France, Germany, Netherlands, Spain, UK)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T03:09+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require. Sitting above data platforms, cloud in",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/152707-fullstack-software-engineer-core"
+    }
+   ]
+  },
+  {
+   "id": "c042d3e4080d1f89",
+   "title": "EverCommerce - Senior Project Manager (Remote, US)",
+   "company": "EverCommerce",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 6,
+   "experience_estimated": false,
+   "salary": "USD 100,000–115,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T02:57+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "EverCommerce (Nasdaq: EVCM) is a leading service commerce platform, providing vertically-tailored, integrated SaaS solutions that help more than 745,000 global service-based businesses accelerate growth, streamline operations, and increase retention. Its modern digital and mobile applications create predictable, inform",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/evercommerce/jobs/evercommerce-senior-project-manager-remote-us?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "0624927779e52262",
+   "title": "Technical Program Manager",
+   "company": "General Dynamics Information Technology",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 153,000–207,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T02:39+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public Trust/Other Required: MBI (T2) Job Family: Software Engineering Job Qualifications: Skills: Application Development, Cloud Migrations, Information Technology Project Management Certifications: N",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/technical-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "383fbae653a42d87",
+   "title": "Staff Software Engineer",
+   "company": "WellSky",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": 8,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T01:28+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "The Staff Software Engineer is responsible for all stages of the software development lifecycle using a variety of technologies and tools to build impactful software solutions. The scope of this job includes building and optimizing comprehensive solutions that prioritize end-user efficiency and experience. Key Responsi",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/wellsky/jobs/staff-software-engineer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "322085468ceb5184",
+   "title": "Senior Software Developer / Technical Subject Matter Expert (SME)",
+   "company": "Initiate Government Solutions, LLC.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T00:48+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "Founded in 2007, Initiate Government Solutions (IGS) is a Woman-Owned Small Business and a fully remote IT services provider supporting federal partners nationwide. We deliver innovative Enterprise IT and Health Services solutions with a strong focus on data analytics, health informatics, cloud migration, AI, and the m",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/initiate-government-solutions-llc/jobs/senior-software-developer-technical-subject-matter-expert-sme?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "edad4d9a4f6b9aff",
+   "title": "Senior Project Manager, Partner & Direct Delivery",
+   "company": "Omilia",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-10T00:00+00:00",
+   "posted_day": "2026-12-09",
+   "summary": "About the company Omilia is a leader in Conversational AI. Our cloud platform powers natural, human-like customer conversations over voice and chat for some of the largest enterprises in banking, insurance, telecommunications and hospitality, handling hundreds of millions of interactions a year. We build our own deep t",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/omilia/jobs/senior-project-manager-partner-direct-delivery?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "bb607cd2a4901448",
    "title": "Sr. Full Stack Java Developer",
@@ -22855,475 +23387,7 @@
      "url": "https://himalayas.app/companies/antit/jobs/scrum-master"
     }
    ]
-  },
-  {
-   "id": "b84f9455fe4c00b8",
-   "title": "Data Product Owner",
-   "company": "Inizio Partners Corp",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T22:21+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Responsibilities: Strong understanding of data architecture, modeling, and the ability to work closely with data engineers to oversee the development of data solutions. Expertise in identifying business needs and translating them into technical requirements for data processing and analytics. Proficiency in managing com",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/inizio-partners-corp/jobs/data-product-owner"
-    }
-   ]
-  },
-  {
-   "id": "b36d82ffec3cb115",
-   "title": "Software Engineer",
-   "company": "CAMP Systems",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T21:46+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Category: IT Services Location: Design, build, and maintainGraphQL graph types, queries, mutations, and resolvers that expose Quantum ERPdata (work orders, purchase orders, GL/AP/AR, companies, inventory) accuratelyand safely. Extend the Entity FrameworkCore data layer and Oracle package wrappers and repositories, writ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/camp-systems/jobs/software-engineer"
-    }
-   ]
-  },
-  {
-   "id": "c61af2d90677440c",
-   "title": "IT Project Manager / Agiloft Administrator",
-   "company": "Vestis",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T21:17+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Meet Vestis ®: For the People Who Make It All Work At Vestis ®, we provide uniforms, workplace supplies, and professional cleaning that help businesses simplify their workday and keep their teams safe, confident, and focused on what matters most. More than a provider, we are a partner in productivity, trusted to keep y",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/vestis/jobs/it-project-manager-agiloft-administrator"
-    }
-   ]
-  },
-  {
-   "id": "49329eced20f7426",
-   "title": "Data Product Owner - Remote (required travel to NJ)",
-   "company": "Info Resume Edge",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T21:10+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Partner with business stakeholders to gather and refine requirements, focusing on data features that drive strategic outcomes. Define and communicate the data product vision, aligning it with business goals Develop detailed use cases, prioritize product roadmaps, identify relevant data sources, and document functional ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/info-resume-edge/jobs/data-product-owner-remote-required-travel-to-nj"
-    }
-   ]
-  },
-  {
-   "id": "12dcd74fa9a22ba2",
-   "title": "MSSP Project Manager",
-   "company": "SentinelOne",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 108,000–149,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T04:34+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Our Purpose At SentinelOne , we are driven by a clear purpose: to give the advantage to those who secure our future. As AI reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever. When you join SentinelOne , your work helps protect global enterprises, ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/sentinelone/jobs/mssp-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "1bea65a82c7c738a",
-   "title": "Project Manager USA",
-   "company": "Quantum Strides LLC",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T04:21+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Title: Project Manager USA Location: USA (Remote) Quantum Strides LLC is a leader in Integrated Workplace Management Solutions (IWMS) space specializing in solutions for Real Estate and Asset management, Capital Projects, Space & Move management, Operations & Maintenance and Sustainability Solutions. Headquartered in t",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/project-manager-usa"
-    }
-   ]
-  },
-  {
-   "id": "e3b67b3b0dcde911",
-   "title": "Product Owner, AI Internal Systems",
-   "company": "Bjak",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T03:35+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "About ActAI There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errands, organising and wo",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/bjak/jobs/product-owner-ai-internal-systems-7341365176"
-    }
-   ]
-  },
-  {
-   "id": "557790da817017e8",
-   "title": "Remote Software Engineers.",
-   "company": "Quantum Strides LLC",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 80,000–105,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T03:30+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Title: Remote Software Engineer Location: Maryland, USA (Remote) Quantum Strides LLC is a leader in Integrated Workplace Management Solutions (IWMS) space specializing in solutions for Real Estate and Asset management, Capital Projects, Space & Move management, Operations & Maintenance and Sustainability Solutions. Hea",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/remote-software-engineers"
-    }
-   ]
-  },
-  {
-   "id": "73ab82626b3cb82c",
-   "title": "IT Product Owner Lead - ServiceNow",
-   "company": "The Mosaic Company",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T02:59+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "The ServiceNow Product Owner is accountable for the product vision, roadmap, backlog, and value realization of Mosaic's ServiceNow platform and digital workflow capabilities. This role represents business and user priorities, translates demand into clear outcomes and actionable work, and partners with process owners, p",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/the-mosaic-company/jobs/it-product-owner-lead-servicenow"
-    }
-   ]
-  },
-  {
-   "id": "706a34b1491a29ce",
-   "title": "Principal Software Engineer — Broker Applications",
-   "company": "insightsoftware",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 124,000–156,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T02:30+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "About Us: insightsoftware is a global provider of reporting, analytics, and performance management solutions that unlock the potential of business data and transform the way finance and data teams operate. We empower leaders from over 32,000 organizations to make timely and intelligent decisions. Our comprehensive solu",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/insightsoftware/jobs/principal-software-engineer-broker-applications"
-    }
-   ]
-  },
-  {
-   "id": "40ada582ee298b4d",
-   "title": "Full Stack Engineer (Java/React)",
-   "company": "OPENLANE",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 90,000–125,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T02:26+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Who We Are: At OPENLANE we make wholesale easy so our customers can be more successful. We’re a technology company building the world’s most advanced—and uncomplicated—digital marketplace for used vehicles. We’re a data company helping customers buy and sell smarter with clear, actionable insights they can understand a",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/openlane/jobs/full-stack-engineer-java-react"
-    }
-   ]
-  },
-  {
-   "id": "f98b5c4f9ddeaaf2",
-   "title": "Software Engineer",
-   "company": "OPENLANE",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 90,000–125,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T01:42+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Who We Are: At OPENLANE we make wholesale easy so our customers can be more successful. We’re a technology company building the world’s most advanced—and uncomplicated—digital marketplace for used vehicles. We’re a data company helping customers buy and sell smarter with clear, actionable insights they can understand a",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/openlane/jobs/software-engineer"
-    }
-   ]
-  },
-  {
-   "id": "79e0453c7a78c460",
-   "title": "Principal Project Manager",
-   "company": "5 Star Global Recruitment Partners",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 15,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T01:38+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "The Principal Project Manager is a hands-on position responsible for the overall direction, coordination, implementation, execution, control, and completion of multiple complex program level efforts ensuring consistency with company vision, strategy, commitments, and goals. The Principal Project Manager applies profess",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/5-star-global-recruitment-partners/jobs/principal-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "4805cf83721f336b",
-   "title": "Project Manager (US)",
-   "company": "Quantum Strides LLC",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-11T00:57+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Title: Project Manager (TRIRIGA/AWS) Location: USA (Remote) Quantum Strides LLC is a leader in Integrated Workplace Management Solutions (IWMS) space specializing in solutions for Real Estate and Asset management, Capital Projects, Space & Move management, Operations & Maintenance and Sustainability Solutions. Headquar",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/project-manager-us"
-    }
-   ]
-  },
-  {
-   "id": "ffa0b5812a4849e9",
-   "title": "Project Manager",
-   "company": "Dynamis, Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "USD 145,000–165,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T23:46+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Dynamis, Inc. is seeking a Contract Project Manager (PM) to serve as the single point of accountability for delivery of all HSIN Program and Stakeholder Engagement support services. The PM manages the full contract team, oversees scope, schedule, and cost, performs quality assurance across all deliverables, and serves ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/dynamis-inc/jobs/project-manager"
-    }
-   ]
-  },
-  {
-   "id": "c1eab5178d4969a1",
-   "title": "Remote IT Project Manager",
-   "company": "Global Channel Management, Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T23:21+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "Remote IT Project Manager needs 5-7 years of project management experience Remote IT Project Manager requires: Experience with distribution intelligence platforms such as SalesPage, Broadridge SalesVision, SS&C SalesConnect, or similar PMP,RTE, CAPM, CSM, or similar certification Experience in the financial services/ a",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/global-channel-management-inc/jobs/remote-it-project-manager-3052664629"
-    }
-   ]
-  },
-  {
-   "id": "2dbd92bfc97ebe47",
-   "title": "Product Owner (Informatica MDM)",
-   "company": "Wesco",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T23:13+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "We are seeking an experienced Product Owner to lead the delivery and evolution of our enterprise Customer Master Data Management (MDM) platform. This role will partner closely with business stakeholders, data governance teams and development teams to define product strategy, manage the product backlog, and maximize bus",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/wesco/jobs/product-owner-informatica-mdm"
-    }
-   ]
-  },
-  {
-   "id": "61c9ab9a86035d22",
-   "title": "Project Manager",
-   "company": "Arionkoder",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-10T22:32+00:00",
-   "posted_day": "2026-10-10",
-   "summary": "We are looking for a Project Manager to join our team! The Project Manager (Scrum master) reports to the Technical Implementation Manager and works with teams to deliver the sprint work, create all reporting, and manage all traditional Scrum master ceremonies and artifacts. In this role, you are responsible for ensurin",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/arionkoder/jobs/project-manager"
-    }
-   ]
   }
  ],
- "updated": "2026-12-09T21:53+00:00"
+ "updated": "2026-12-10T23:39+00:00"
 }
