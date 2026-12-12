@@ -863,9 +863,489 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "3 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-12T00:00+00:00",
+   "added": 18,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "5 new in last 24h",
+    "Himalayas": "23 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "2 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "f68e602cc1d35953",
+   "title": "Frontend Engineer",
+   "company": "micro1",
+   "location": "Remote (Anywhere)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "junior",
+   "years_min": 1,
+   "experience_estimated": false,
+   "salary": "USD 65–120",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T18:32+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "Job Title: Frontend Engineer Job Type: Contract Location: Remote micro1 is engaging skilled Frontend Engineers to support a customer's innovative AI research project. In this role, you'll apply your technical expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "ff9f8fad7fdc6c22",
+   "title": "Full Stack Developer",
+   "company": "micro1",
+   "location": "Remote (Anywhere)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "junior",
+   "years_min": 1,
+   "experience_estimated": false,
+   "salary": "USD 65–120",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T18:32+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "Job Title: Full Stack Developer Job Type: Contractor Location: Remote micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project. In this role, you'll apply your end-to-end development expertise to help train next-generation AI systems. Your work will shape how models learn,",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "37f9c3db8c31d828",
+   "title": "Digital Project Manager",
+   "company": "Vantage Risk Companies",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 4,
+   "experience_estimated": false,
+   "salary": "USD 125,000–160,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T17:44+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "About the role: At Vantage, the Digital Project Manager will be part of an agile product team collaborating with the technology delivery manager (TDM), digital product managers (DPM), and other product team members to plan, coordinate and deliver digital initiatives that solve real business problems across the organiza",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vantage-risk-companies/jobs/digital-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d3fde9582a28414d",
+   "title": "Software Engineer III",
+   "company": "Renaissance",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 99,500–136,800",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T16:54+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "About Renaissance When you join Renaissance ®, you join a global leader in pre-K–12 education technology! Renaissance ’s solutions help educators analyze, customize, and plan personalized learning paths for students, allowing time for what matters—creating energizing learning experiences in the classroom. Our fiercely ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/renaissance/jobs/software-engineer-iii-8873711253?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "1a1df642114dce46",
+   "title": "Senior PLM Project Manager",
+   "company": "ArcherGrey",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T16:28+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "About Us ArcherGrey is a digital transformation firm specializing in Product Lifecycle Management (PLM). Since 2002, we’ve built a strong reputation for delivering successful PLM implementations through strategic consulting and technology services. With a customer-first mindset, we optimize both the people and process ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/archergrey/jobs/senior-plm-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "2a4147c6ff516682",
+   "title": "AI Product Owner",
+   "company": "Astrica",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 8,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T15:11+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "Position Summary Astrica is seeking an AI Product Owner to join a dedicated delivery pod embedded with a client’s ServiceNow platform team. You’ll own the AI backlog, decide what gets built next and why, and prove that what ships is delivering value. Astrica AI Product Owners sit between business stakeholders, platform",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/astrica/jobs/ai-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f6d58dda7f0ecd15",
+   "title": "Senior Integration Project Manager",
+   "company": "Aledade",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 6,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T13:50+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "In this role you are a subject matter expert in HL7, 837, and CCDA interfaces who will manage the delivery of interface projects aiming to obtain Claims, Scheduling, and Clinical data from a wide variety of vendors to enable our partner practices to use key functionality in Aledade ’s population health platform. The Pr",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/aledade/jobs/senior-integration-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "cb4233604facc04c",
+   "title": "Full Stack Platform Engineer",
+   "company": "General Dynamics Information Technology",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 112,200–151,800",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T13:23+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public Trust/Other Required: NACLC (T3) Job Family: Software Engineering Job Qualifications: Skills: Amazon Web Services (AWS), Git, Microservices Architecture, Software Development, TypeScript Certifi",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/full-stack-platform-engineer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "7c1fb11523d1901b",
+   "title": "Technical Program Manager, Data",
+   "company": "Omada Health",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 136,000–195,500",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T12:30+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "Omada Health is on a mission to bend the curve of chronic disease. Job overview: The Technical Program Manager, Data is an individual contributor who enables Omada’s Data organization to deliver complex, cross-functional technical initiatives with rigor, clarity, and momentum. You will work closely with leaders and ind",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/omada-health/jobs/technical-program-manager-data?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d006b1ec73e5ad7b",
+   "title": "Agile Technical Program Manager II",
+   "company": "Nextpower",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T09:17+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "Job Description: About Nextpower Nextpower is a global leader in intelligent solar tracker and software solutions, optimizing solar power plant performance worldwide. Our Robotics and Autonomy team develops and deploys robotic inspection systems for live and under-construction solar sites. Construction environments can",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/nextpower/jobs/agile-technical-program-manager-ii?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "59fba09550a52e6a",
+   "title": "Senior IT Project Manager",
+   "company": "Planet Technologies",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 125,000–165,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T08:03+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "Planet Technologies , the Nation’s leading Microsoft services provider to the public sector, is looking for a highly motivated individual to join our growing team as Senior IT Project Manager . In this role, you will be supporting impactful projects that make a difference for our country. The Senior IT Project Manager ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/planet-technologies/jobs/senior-it-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "5a029b8857e87919",
+   "title": "Scrum Master 4",
+   "company": "Abt Global",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 84,000–119,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T05:43+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "The Opportunity The Scrum Master IV will facilitate Agile software development and delivery activities supporting the Department of Veterans Affairs (VA). This role will help cross-functional teams plan, coordinate, and deliver application modernization, system integration, and enhancement initiatives while promoting A",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/abt-global/jobs/scrum-master-4?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "1aba79c052363972",
+   "title": "Project Manager, Human Resources 1",
+   "company": "WeVote",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Volunteer",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T04:30+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Strengthening Democracy Through People & Process: Volunteer HR Project Manager at WeVote Looking to put your project management and people-ops skills toward a high-impact civic mission? WeVote —a nonpartisan, get-out-the-vote nonprofit startup and Fast Forward nonprofit technology grantee—is looking for a Project Manag",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/wevote/jobs/project-manager-human-resources-1?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "fb7e36b5d4a3b30a",
+   "title": "Senior Project Manager - ServiceNow",
+   "company": "AHEAD",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 140,000–160,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T03:26+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD , we prioritize creating a culture of belonging, where all perspectives and voices are repres",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ahead/jobs/senior-project-manager-servicenow?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d6cb80621f4094c9",
+   "title": "Public Cloud Project Manager",
+   "company": "Canonical",
+   "location": "Remote (LATAM, Canada, USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T03:24+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leadi",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/161107-public-cloud-project-manager"
+    }
+   ]
+  },
+  {
+   "id": "4b8b661b012b2d95",
+   "title": "Associate Builder, Product Owner 2",
+   "company": "Humana",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 86,300–118,700",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T02:57+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "Become a part of our caring community Join Humana ’s Communication Delivery and Execution team as an Associate, Builder AXP , where you’ll support the configuration and deployment of Next Best Action (NBA) journeys using Adobe Experience Platform (AEP), Adobe Journey Optimizer (AJO), and HTML-based communications. This",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/humana/jobs/associate-builder-product-owner-2?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "8912519809299166",
+   "title": "Scrum Master",
+   "company": "Solventum",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 14,
+   "experience_estimated": false,
+   "salary": "USD 143,200–196,900",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T01:06+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "At Solventum , we improve lives by helping healthcare professionals do their best work. Join a team using innovation and insight to make a real impact on the future of healthcare. All roles listed are with Solventum , and we’re committed to protecting your personal information—learn more in our Privacy Policy Job Descr",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/solventum/jobs/scrum-master?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "28a9768542d7b0bb",
+   "title": "Product Owner",
+   "company": "OneSource Virtual",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-11T00:14+00:00",
+   "posted_day": "2026-12-10",
+   "summary": "OneSource Virtual (OSV) has worked exclusively with Workday customers since 2008 to deliver compliant, in-tenant technology and expert services to automate the administrative, transactional tasks of payroll, taxes, earned wage access, accounts payable, and benefits. With over 1,600 customers and $250+ billion in treasu",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/onesource-virtual/jobs/product-owner?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "cc11fba75e766eaa",
    "title": "Senior Project Manager - TAX (CONTRACT) REMOTE",
@@ -22503,891 +22983,7 @@
      "url": "https://himalayas.app/companies/eddymens/jobs/stripe-payment-integration-freelance-php-angular"
     }
    ]
-  },
-  {
-   "id": "9f91963daddf2524",
-   "title": "IT Project Manager",
-   "company": "Everglade Works",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 40–65",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T23:41+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Remote IT Project Manager Location: Remote (USA Only) Pay: $40 - $65 per hour Why Join Everglade Works ? We don't just offer jobs we offer careers with growth, flexibility, and incredible benefits . Here's why you'll love working with us: Competitive Pay: $40 - $65 per hour, paid bi-weekly. Fully Remote: Work from anyw",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/everglade-works/jobs/it-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "2af92d9a8eb1b35c",
-   "title": "Software Engineer",
-   "company": "Everglade Works",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 60–80",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T23:25+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Remote Software Engineer (USA Only) | $60 - $80 per hour Are you a software engineer who thrives in remote environments, enjoys solving complex problems, and wants to work on cutting-edge technology? If you're looking for a high-impact role where your skills make a difference, we want to hear from you! About the Role W",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/everglade-works/jobs/software-engineer"
-    }
-   ]
-  },
-  {
-   "id": "552b5643fa180826",
-   "title": "Jr. Project Manager",
-   "company": "Shyft6",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 1,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T19:34+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "This is a remote position. Jr. Project Manager We are seeking a Junior Project Manager to support the delivery of AI-driven applications, data platforms, and client-facing technology solutions. This role will assist in coordinating projects across environments leveraging AWS, Azure, Tableau, Power BI, and DealCloud CRM",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/shyft6/jobs/jr-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "8f794135e7b54770",
-   "title": "Tier 2 Product Owner - Oracle SCM & Fleet Management",
-   "company": "Apex IT",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T19:30+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Apex IT is a global consulting firm that provides award-winning services to transform the customer, employee, and student experiences. Since 1997, Apex IT our Salesforce and Oracle experts have provided a full range of enterprise solutions including CRM and related applications that support sales, marketing, and servic",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/apex-it/jobs/tier-2-product-owner-oracle-scm-fleet-management"
-    }
-   ]
-  },
-  {
-   "id": "54f2b8f55931ff7e",
-   "title": "Sr. Project Manager",
-   "company": "Shyft6",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T18:38+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "This is a remote position. Sr. Project Manager We are seeking a Senior Project Manager to lead the delivery of AI-driven applications, data platforms, and client-facing technology solutions. This role will be responsible for managing end-to-end project execution , ensuring successful delivery across environments levera",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/shyft6/jobs/sr-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "b7f6b2fc8f9c4323",
-   "title": "Senior Project Manager (GPUaaS & AI Infrastructure)",
-   "company": "Radian Arc",
-   "location": "Remote (Anywhere)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T18:31+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Location & work modality: Remote Start: Asap Type of Contract: Freelance or Permanent About Radian Arc . Radian Arc delivers AI infrastructure and GPU-as-a-Service (GPUaaS) solutions that enable enterprises, telecommunications operators, governments, and AI organizations to deploy, operate, and scale high-performance G",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/radian-arc/jobs/senior-project-manager-gpuaas-ai-infrastructure"
-    }
-   ]
-  },
-  {
-   "id": "806da369ea9b5016",
-   "title": "Data Architect Lead/Agile Program Manager- REMOTE",
-   "company": "Remote Core Solutions",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T17:56+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Remote Core Solutions provides outsourcing solutions. Our client companies range from small businesses to large corporations, and we pride ourselves on matching candidates with roles where they can thrive and make a significant impact. About the role: We are seeking a highly skilled and motivated Data Architect Lead fo",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/remote-core-solutions/jobs/data-architect-lead-agile-program-manager-remote"
-    }
-   ]
-  },
-  {
-   "id": "2c149c5aed31f9a3",
-   "title": "Scrum Master",
-   "company": "Shuru Technologies Private Limited",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T16:50+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Category: IT Services Location: Shuru is a self-managed technology team specializing in accelerating visions through product, technology, and AI leadership. With a focus on bespoke execution, we deliver impactful solutions that are scalable and designed for success. At Shuru, we deliver mobile solutions that meet and e",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/shuru-technologies-private-limited/jobs/scrum-master"
-    }
-   ]
-  },
-  {
-   "id": "7ce3077afac86036",
-   "title": "Product Owner",
-   "company": "Antit",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T15:13+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "This is a remote position. TheProduct Owneris a member of the Team responsible for defining features, maintaining and prioritizing the Product Backlog to streamline the execution of product priorities as defined by the business and the Market facing product team, while maintaining the conceptual and technical integrity",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/antit/jobs/product-owner"
-    }
-   ]
-  },
-  {
-   "id": "6f07fd107a1e84ac",
-   "title": "Oracle HCM Product Owner",
-   "company": "Apex IT",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T15:07+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Apex IT is a global consulting firm that provides award-winning services to transform the customer, employee, and student experiences. Since 1997, Apex IT our Salesforce and Oracle experts have provided a full range of enterprise solutions including CRM and related applications that support sales, marketing, and servic",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/apex-it/jobs/oracle-hcm-product-owner"
-    }
-   ]
-  },
-  {
-   "id": "66e638ed0f5100ad",
-   "title": "AI Product Owner",
-   "company": "Apex IT",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T14:57+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Apex IT is a global consulting firm that provides award-winning services to transform the customer, employee, and student experiences. Since 1997, Apex IT our Salesforce and Oracle experts have provided a full range of enterprise solutions including CRM and related applications that support sales, marketing, and servic",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/apex-it/jobs/ai-product-owner"
-    }
-   ]
-  },
-  {
-   "id": "2b381e71d5241b0c",
-   "title": "Program Manager (Customer Success)",
-   "company": "OpenZeppelin",
-   "location": "Remote (Anywhere)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T14:45+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "About us OpenZeppelin is the security standard onchain finance is built on. Founded in 2015, our mission is to accelerate the world's transition to an open financial system, built on open standards and secured by rigorous research. Our open-source Contract Libraries have facilitated over $35 trillion in onchain value a",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/openzeppelin/jobs/program-manager-customer-success"
-    }
-   ]
-  },
-  {
-   "id": "73b7b77f46e9bb1a",
-   "title": "Product Owner - US Payments",
-   "company": "Form3",
-   "location": "Remote (Canada, United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 140,000–200,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T14:34+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "THE ROLE 📝 This is an exciting opportunity for a Product Owner to join the US Product team within Form3 . This role will act as a product expert for both internal teams and external stakeholders, driving continuous improvement and providing clarity on Form3 ’s full US Payments product suite. With previous experience wo",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/form3/jobs/product-owner-us-payments"
-    }
-   ]
-  },
-  {
-   "id": "535abacea00fbe39",
-   "title": "Technical Product Owner",
-   "company": "Deed",
-   "location": "Remote (Anywhere)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T14:15+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "1. JOB PURPOSE – WHAT WILL YOU DO: The Technical Product Owner will play a pivotal role in defining, prioritizing, and delivering cutting-edge technical solutions for the company’s platform and services. This role requires a balance of technical expertise, business acumen, and strong leadership to drive product strateg",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/deed/jobs/technical-product-owner"
-    }
-   ]
-  },
-  {
-   "id": "5f7b600f2ffe18b9",
-   "title": "Product Delivery Manager - Remote UK",
-   "company": "SchoolGrid",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T13:53+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "This is a remote position. We're looking for a driven, organised and delivery focused Product Delivery Manager to make sure our product roadmap actually gets shipped, at pace and to a high standard. This role is all about ownership: once a feature or change is scoped, you make it move, through user stories, development",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/schoolgrid/jobs/product-delivery-manager-remote-uk"
-    }
-   ]
-  },
-  {
-   "id": "c92349c35c50714e",
-   "title": "IT PMO Project Manager",
-   "company": "Axiom Path",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 6,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-12T13:21+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "This is a remote position. Be Part Of A Dynamic Team Join a growing organization strengthening how technology initiatives are planned, governed, and delivered across the enterprise. The technology organization is building a more structured Project Management Office designed to improve project visibility, accountability",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/axiom-path/jobs/it-pmo-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "065e7f216b2f3ef6",
-   "title": "Senior Angular Developer in Athens or Thessaloniki",
-   "company": "Accenture Greece",
-   "location": "Athens, Central Athens, Greece",
-   "location_group": "other",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-12T08:31+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "ARE YOU READY to step up to the New and take your technology expertise to the next level? Through unmatched industry experience, leading technologies from our ecosystem partners and startups, and the largest delivery network in the world, we provide a powerful range of capabilities that can be tailored to our client’s ",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/i5MpJpLAePDw4i8sPs8VnJ/senior-angular-developer-in-athens-or-thessaloniki-in-athens-at-accenture-greece"
-    }
-   ]
-  },
-  {
-   "id": "73012f6d209d9747",
-   "title": "Junior Project Manager (Keet P2P) (100% remote)",
-   "company": "Tether Operations Limited",
-   "location": "Remote (Anywhere)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 1,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T08:21+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By ha",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/tether-operations-limited/jobs/junior-project-manager-keet-p2p-100-remote"
-    }
-   ]
-  },
-  {
-   "id": "ee4e929e50b4c8eb",
-   "title": "Senior Fullstack Developer (.NET / Angular)",
-   "company": "InventYOU AB",
-   "location": "Stockholm, Stockholm County, Sweden",
-   "location_group": "other",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-12T08:05+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "We are looking for a Senior Full-Stack Developer (.NET / Angular) to join a team responsible for developing and maintaining a business-critical digital platform. You will work across both back-end and front-end development, building new features, improving existing functionality, and ensuring the stability and performa",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/fjaCQeT5RQpXbN4d8NRaQG/hybrid-senior-fullstack-developer-(.net-%2F-angular)-in-stockholm-at-inventyou-ab"
-    }
-   ]
-  },
-  {
-   "id": "399e854d96801394",
-   "title": "Project Manager",
-   "company": "Starlims Corporation",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T06:46+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Manage and coordinate R&D projects at the division or cross-division level, working under the direction of the Program Manager. Your goal is to deliver projects on time, within scope and within budget, despite limited resources and changing priorities. You will lead cross-functional teams of business analysts, develope",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/starlims-corporation/jobs/project-manager"
-    }
-   ]
-  },
-  {
-   "id": "9044650824adcd82",
-   "title": "Project Manager",
-   "company": "Apex IT",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T05:14+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Apex IT is a global consulting firm that provides award-winning services to transform the customer, employee, and student experiences. Since 1997, Apex IT our Salesforce and Oracle experts have provided a full range of enterprise solutions including CRM and related applications that support sales, marketing, and servic",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/apex-it/jobs/project-manager"
-    }
-   ]
-  },
-  {
-   "id": "4d3a7a4f95839841",
-   "title": "Sr. Software Engineer (.NET core, Angular)",
-   "company": "Cority",
-   "location": "Remote (Canada, United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T05:03+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "About Cority Cority helps customers see and prevent risks across their operations in real time. Our EHS+ platform converges people, data, and AI agents to provide a clear view of information people can trust, automate workflows that make people more impactful, and deliver personalized insights and expertise to improve ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/cority/jobs/sr-software-engineer-net-core-angular"
-    }
-   ]
-  },
-  {
-   "id": "b7f3d790d2fe322b",
-   "title": "Staff Software Engineer (1-year contract)",
-   "company": "Cority",
-   "location": "Remote (Anywhere)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-12T04:47+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "About Cority Cority helps customers see and prevent risks across their operations in real time. Our EHS+ platform converges people, data, and AI agents to provide a clear view of information people can trust, automate workflows that make people more impactful, and deliver personalized insights and expertise to improve ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/cority/jobs/staff-software-engineer-1-year-contract"
-    }
-   ]
-  },
-  {
-   "id": "d86ee4252fcbd924",
-   "title": "Lead Technical Program Manager, Robotaxi",
-   "company": "Waabi",
-   "location": "Remote (Canada, United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "USD 235,000–270,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T04:33+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Waabi , founded by AI visionary Raquel Urtasun, is the leader in Physical AI. With a world-class team, we're unlocking the next era of autonomous transportation with technology that's powering commercial autonomous trucks and robotaxis. Waabi is backed by and partners with world leaders in AI, automotive, logistics, an",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/waabi/jobs/lead-technical-program-manager-robotaxi"
-    }
-   ]
-  },
-  {
-   "id": "c0df5c3cb6bccd77",
-   "title": "Senior .NET Full Stack Developer",
-   "company": "Bright Vision Technologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 100,000–150,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-12T04:02+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Senior .NET Full Stack Developer - Remote Bright Vision Technologies is a technology consulting and software development company delivering cloud, AI, data, and enterprise solutions across the United States. This is a fantastic opportunity to join an established and well-respected organization offering tremendous caree",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/bright-vision-technologies/jobs/senior-net-full-stack-developer-3040775355"
-    }
-   ]
-  },
-  {
-   "id": "7a2964f31ee5c53c",
-   "title": "AI-Directed Software Engineer",
-   "company": "EnvisionWare",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T04:01+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Job Summary: Job Summary: The AI-Directed Software Engineer designs and delivers software across the full Envisionware stack (backend, frontend, native clients, and the AWS infrastructure that runs them) by directing AI systems to do the bulk of the implementation work. You'll move ideas from concept to demo to product",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/envisionware/jobs/ai-directed-software-engineer"
-    }
-   ]
-  },
-  {
-   "id": "17ba5686c749a2cd",
-   "title": "ServiceNow Technology Delivery Lead Manager",
-   "company": "Accenture",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 87,400–266,300",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T03:50+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "We Are: A global professional services organization, which includes being a vital services partner to the world’s major cloud providers — ServiceNow, AWS, Azure, Google, and others. Choose Accenture and make delivering innovative work part of your extraordinary career! The Accenture ServiceNow Business Group’s platform",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/accenture/jobs/servicenow-technology-delivery-lead-manager"
-    }
-   ]
-  },
-  {
-   "id": "5743515a16383647",
-   "title": "Project Manager",
-   "company": "Pyramid Global Technologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T03:40+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Must have telecom and digital experience The Project Manager is responsible for leading a cross functional team within IT Domains (Architects, System Analysts, Developers, Testers, Build & Release Engineers etc.) to deliver Projects on time and on budget. This role also involves working with regional & offshore teams. ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/pyramid-global-technologies/jobs/project-manager"
-    }
-   ]
-  },
-  {
-   "id": "9da95eddd90c756f",
-   "title": "Product owner Role",
-   "company": "BEEU Infotech Limited",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T03:32+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "This is a remote position. Product Owner: Experience: 5-7 Years​ Responsibilities: Product Strategy & Roadmap: Assist in defining and championing the product vision, strategy, and roadmap for our billing platform, in alignment with company objectives. Conduct market research, competitive analysis, and customer feedback",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/beeu-infotech-limited/jobs/product-owner-role"
-    }
-   ]
-  },
-  {
-   "id": "7eba85c38bda24bc",
-   "title": "Project Manager",
-   "company": "Antit",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T02:36+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "This is a remote position. As a Project Manager, you will be responsible for the day-to-day management of one or more exciting projects. This is a great opportunity for someone with administrative experience and strong organizational skills to be part of a fast-paced team. There is no minimum education nor experience r",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/antit/jobs/project-manager"
-    }
-   ]
-  },
-  {
-   "id": "d9b6a1a74fc0414a",
-   "title": "Full stack (Angular + Node.js)",
-   "company": "Hivex",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T01:21+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Hivex is seeking an experienced Full Stack Developer with expertise in Node.js and Angular to help design, develop, and maintain web applications. The ideal candidate will have a strong background in both front-end and back-end development, with a proven track record of delivering high-quality software solutions. Requi",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hivex/jobs/full-stack-angular-node-js-852729079"
-    }
-   ]
-  },
-  {
-   "id": "02a5f44c0295c654",
-   "title": "Project Manager",
-   "company": "CDW",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 4,
-   "experience_estimated": false,
-   "salary": "USD 77,725–108,265",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T00:14+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "Job Summary: The CDW Project Manager is a trusted consultant, providing project management expertise across multiple technology stacks and services. Projects are typically of low to medium complexity and incorporate mainstream, legacy and emerging technologies. The Project Manager may independently manage projects, or ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/cdw/jobs/project-manager-1987533134"
-    }
-   ]
-  },
-  {
-   "id": "6d0b64aee2009980",
-   "title": "Technical Program Manager - Embedded Software",
-   "company": "EnCharge AI",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 200,000–250,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T00:09+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "EnCharge AI is building a new generation of AI compute systems designed to deliver dramatically higher energy efficiency for AI inference. Our technology combines innovative compute architectures with a full-stack software platform spanning silicon, firmware, drivers, compilers, runtimes, and AI model enablement. We ar",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/encharge-ai/jobs/technical-program-manager-embedded-software"
-    }
-   ]
-  },
-  {
-   "id": "b9f9cfd3214603d7",
-   "title": "Scrum Master",
-   "company": "Antit",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-12T00:04+00:00",
-   "posted_day": "2026-10-11",
-   "summary": "This is a remote position. The ideal candidate will thrive in a high-profile position and fast paced work environment that requires strong problem-solving skills and independent self-direction, coupled with an aptitude for team collaboration and open communication.​ Requirements Requisitos Drive the Agile execution of ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/antit/jobs/scrum-master"
-    }
-   ]
   }
  ],
- "updated": "2026-12-10T23:39+00:00"
+ "updated": "2026-12-12T00:00+00:00"
 }
