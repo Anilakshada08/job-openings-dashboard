@@ -875,9 +875,437 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "2 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-12T22:50+00:00",
+   "added": 16,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "5 new in last 24h",
+    "Himalayas": "20 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "0 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "3ecfdaace03c9686",
+   "title": "IT Project Manager",
+   "company": "Comagine Health",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 4,
+   "experience_estimated": false,
+   "salary": "USD 105,000–125,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T20:09+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "IT Project Manager Fully remote | West Coast core hours (Pacific Time) Comagine Health is hiring an IT Project Manager to lead planning and coordination for Information Technology Services initiatives from kickoff through closeout. You’ll work with Product & Technology teams, business stakeholders, and external vendors",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/comagine-health/jobs/it-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "177f27c8afe47d7f",
+   "title": "Program Manager",
+   "company": "BDR Solutions, LLC",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 110,000–185,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T19:58+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Description BDR Solutions, LLC (BDR) supports the U.S. Federal Government in successfully achieving its mission and goals. Our service and solution delivery starts with understanding each client's end-state, and then seamlessly integrating within each Agency's organization to improve and enhance business and technical ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/bdr-solutions-llc/jobs/program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f4ee646bcc8db131",
+   "title": "Implementation Project Manager",
+   "company": "Shipwell",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 95,000–125,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T19:07+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "About Shipwell At Shipwell , we empower supply chain efficiency and service effectiveness at scale. The Shipwell platform includes capabilities previously out of most shippers' technical reach and affordability today. Our solution combines everything shippers need, from transportation management and visibility to procu",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/shipwell/jobs/implementation-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "90c520982682518a",
+   "title": "Consumer Technology Program Manager",
+   "company": "Aurora Healthcare",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 59–88",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T16:02+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Department: 12313 Enterprise Corporate - Consumer Technology Status: Full time Benefits Eligible: Yes Hours Per Week: 40 Schedule Details/Additional Information: We are seeking an experienced Program Manager for strategic, AI-powered consumer and patient outreach initiatives that improve access to care, personalize eng",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/aurora-healthcare/jobs/consumer-technology-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "36a516f1258abbc5",
+   "title": "Agentic Product Owner",
+   "company": "AmerisourceBergen",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T15:34+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Our team members are at the heart of everything we do. At Cencora, we are united in our responsibility to create healthier futures, and every person here is essential to us being able to deliver on that purpose. If you want to make a difference at the center of health, come join our innovative company and help us impro",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/amerisourcebergen/jobs/agentic-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "9c7461a30546a24e",
+   "title": "Project Manager, Advanced Analytics & AI",
+   "company": "RTX",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 107,500–204,500",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T14:12+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Date Posted: 2026-12-10 Country: United States of America Location: US-CT-REMOTE Position Role Type: Remote U.S. Citizen, U.S. Person, or Immigration Status Requirements: Must be authorized to work in the U.S. without the company’s immigration sponsorship now or in the future. The company will not offer immigration spo",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/rtx/jobs/project-manager-advanced-analytics-ai?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "2c3201bc1cfb3817",
+   "title": "Sr. Staff Technical Program Manager, Infrastructure",
+   "company": "Pinterest",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 163,639–336,903",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T12:41+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "About Pinterest : Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest , we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the pro",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pinterestcareers/jobs/sr-staff-technical-program-manager-infrastructure?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "e0a747180dc7855b",
+   "title": "Scrum Master IV",
+   "company": "Abt Global",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 84,000–119,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T11:43+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "The Opportunity The Scrum Master IV will facilitate Agile software development and delivery activities supporting the Department of Veterans Affairs (VA). This role will help cross-functional teams plan, coordinate, and deliver application modernization, system integration, and enhancement initiatives while promoting A",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/abt-global/jobs/scrum-master-iv?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "ab6b6b4d37754675",
+   "title": "Technical Program Manager, Federal EHR Interoperability",
+   "company": "BCG X",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 98–98",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-12T11:35+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Title: Technical Program Manager, Federal EHR Interoperability Function: Program Management / FEHRM Interoperability Workstream, Optimization and Engagement / Workforce 3.0 Location: Remote, with ability to attend meetings in Washington, D.C., and Rosslyn, Virginia, as required Reports to: BCG Program Lead / Federal El",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/bcg-x/jobs/technical-program-manager-federal-ehr-interoperability?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "24bc2f7dc9c3e472",
+   "title": "Product Owner",
+   "company": "Novara",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 100,000–110,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T10:40+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Novara provides safety, operational risk management, and sustainability software that empowers organizations to identify and resolve issues before they become incidents. Through the Flex and Risk Management Center platforms, Novara helps organizations manage operational risk proactively with a system they can configure",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/novara/jobs/product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "0f6c6db495331770",
+   "title": "Product Owner (SME – Software Product Management Lead)",
+   "company": "DecisionPoint Corporation",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T10:30+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Overview DecisionPoint Corporation is seeking a highly experienced Product Owner (SME – Software Product Management Lead) to oversee product strategy, Agile development leadership, and stakeholder engagement for the modernization and sustainment of the Defense Casualty Information Processing System (DCIPS) Future. This",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/product-owner-sme-software-product-management-lead?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "895304d0382a3c9d",
+   "title": "Full Stack Developer - Java & React (f/m/d)",
+   "company": "ecosio",
+   "location": "Remote (Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T09:28+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4"
+    }
+   ]
+  },
+  {
+   "id": "7705cd286b1f8b80",
+   "title": "Technical Project Manager",
+   "company": "Acuity, Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 100,000–135,000",
+   "job_type": "Other",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T09:19+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "Overview Acuity is seeking a Technical Project Manager to support an upcoming Department of State program focused on enterprise systems engineering, IT modernization, DevSecOps, and technology innovation supporting mission-critical consular systems worldwide. The ideal candidate is a technically savvy project manager w",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/acuity-inc/jobs/technical-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "b53806804d49b821",
+   "title": "Technical Project Manager",
+   "company": "Group O",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 90,000–120,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T06:46+00:00",
+   "posted_day": "2026-12-12",
+   "summary": "We are looking for a Technical Project Manager with a strong understanding of Pega Customer Decision Hub (CDH) for one of our clients. In this role, you will work with business stakeholders and technology teams to deliver solutions that help customers receive relevant offers across multiple channels. You will manage pr",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/group-o/jobs/technical-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c36e416c8e18d111",
+   "title": "Digital Program Manager (DPM)",
+   "company": "Glide",
+   "location": "Remote (USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T03:47+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "👋 Welcome to Glide ! At Glide we’re reimagining the banking experience for the modern world . Our embedded fintech platform empowers legacy financial institutions, like community banks and credit unions, to pioneer novel digital experiences for their customers. You’ll be joining an all-star team with engineering, produ",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/161328-digital-program-manager-dpm"
+    }
+   ]
+  },
+  {
+   "id": "2dbe625ef387abb7",
+   "title": "Project Manager",
+   "company": "Acxiom",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-12T03:21+00:00",
+   "posted_day": "2026-12-11",
+   "summary": "The Project Manager is responsible for planning, coordinating, and executing initiatives in subject areas such as Marketing Operations, Marketing Campaign Management, and/or Offer Oversight. The PM works across multiple teams and stakeholders to drive successful delivery of projects and programs by managing schedules, ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/acxiom/jobs/project-manager?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "f68e602cc1d35953",
    "title": "Frontend Engineer",
@@ -22723,267 +23151,7 @@
      "url": "https://himalayas.app/companies/3cloud/jobs/delivery-manager-project-delivery"
     }
    ]
-  },
-  {
-   "id": "b79e4acbeab8d0d7",
-   "title": "Software Engineer",
-   "company": "Love Mobile",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-13T22:50+00:00",
-   "posted_day": "2026-10-13",
-   "summary": "About Love Mobile Love Mobile is a community‑focused mobile telecommunications company on a mission to give back. Launched in beta in Tulsa, OK, we blend modern network services with meaningful social impact, investing a portion of every customer’s spend back into local schools, shelters, and skill‑building initiatives",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/love-mobile/jobs/software-engineer"
-    }
-   ]
-  },
-  {
-   "id": "d7406af8afc8e505",
-   "title": "Scrum Master",
-   "company": "Xablu",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-13T22:50+00:00",
-   "posted_day": "2026-10-13",
-   "summary": "What is the position? As a Scrum Master, you love contributing to the in-depth growth of development teams brought together for our clients. You will focus on the agile process of the team, support this process by making it more efficient and improving collaboration. In a nutshell, your most important task is to facili",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/xablu/jobs/scrum-master-3001209512"
-    }
-   ]
-  },
-  {
-   "id": "c9effe18121d272b",
-   "title": "Technical Delivery Manager",
-   "company": "Attain Partners",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 140,000–180,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-13T22:43+00:00",
-   "posted_day": "2026-10-13",
-   "summary": "Attain Partners is an innovative consulting firm dedicated to disrupting the status quo to change the world and improve the lives of those we touch. From strategy to technology and everywhere in between, our experts use their unique skills to advance the important missions of education, nonprofit, healthcare, and state",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/attain-partners/jobs/technical-delivery-manager"
-    }
-   ]
-  },
-  {
-   "id": "4bb7a3e8c9583bdf",
-   "title": "Senior Technical Program Manager",
-   "company": "Backblaze",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 130,000–150,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-13T21:21+00:00",
-   "posted_day": "2026-10-13",
-   "summary": "About Backblaze Backblaze is the object storage leader in the open cloud movement, fueling customer success with cloud storage built purposefully to unlock budgets, unburden administrators, and unleash innovators. Together with our partners, we’re helping customers break free from the restrictive, overpriced legacy sol",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/backblaze/jobs/senior-technical-program-manager"
-    }
-   ]
-  },
-  {
-   "id": "40c13b709fc20aec",
-   "title": "Senior Scrum Master - Sector Financiero/Bancario",
-   "company": "Devsu",
-   "location": "Quito, Pichincha, Ecuador",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Contract",
-   "workplace": "onsite",
-   "employment": "contract",
-   "posted": "2026-10-13T19:05+00:00",
-   "posted_day": "2026-10-13",
-   "summary": "Buscamos un Scrum Master con sólida experiencia liderando equipos de desarrollo de software dentro de entornos financieros de alta exigencia, incluyendo banca, banca digital y fintech. La persona será responsable de facilitar la ejecución efectiva del delivery, impulsar la adopción de prácticas ágiles, gestionar impedi",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/mjvMLNh7D2sEp9wB4aqtBj/senior-scrum-master---sector-financiero%2Fbancario-in-quito-at-devsu"
-    }
-   ]
-  },
-  {
-   "id": "479b20a3e3e236bc",
-   "title": "Sr. Program Manager (MANTL)",
-   "company": "Alkami Technology, Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 112,000–120,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-13T17:37+00:00",
-   "posted_day": "2026-10-13",
-   "summary": "Alkami is the digital sales and service platform provider for U.S. banks and credit unions. Our unified Platform integrates onboarding, digital banking, and data and marketing—each solution can stand alone, but together they deliver more—to help institutions onboard, engage, and grow relationships. As the future shifts",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/alkami-technology-inc/jobs/sr-program-manager-mantl"
-    }
-   ]
-  },
-  {
-   "id": "d9e31b214cb2af5f",
-   "title": "Product Owner of AI Internal Systems, Artificial Intelligence (AI) Required, Wor",
-   "company": "Parallel Partners",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 130,000–175,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-13T17:22+00:00",
-   "posted_day": "2026-10-13",
-   "summary": "Product Owner of AI Internal Systems, Artificial Intelligence (AI) Required, Work From Home We are currently looking for a Product Owner of AI Internal Systems. We are building AI-powered internal systems to transform how the company operates. You will be responsible for identifying opportunities across areas such as P",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/parallel-partners/jobs/product-owner-of-ai-internal-systems-artificial-intelligence-ai-required-wor"
-    }
-   ]
-  },
-  {
-   "id": "c96fbde143a18607",
-   "title": "Senior Program Manager",
-   "company": "Fluxon",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 150,000–190,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-13T16:28+00:00",
-   "posted_day": "2026-10-13",
-   "summary": "Who we are We are Fluxon , a product development team founded by ex-Googlers and startup founders. We offer full-cycle software development from ideation and design to build and go-to-market. We partner with visionary companies, ranging from fast-growing startups to tech leaders like Google and Stripe, to turn bold ide",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/fluxon/jobs/senior-program-manager"
-    }
-   ]
-  },
-  {
-   "id": "1a4575a7579e5f35",
-   "title": "Staff Software Engineer",
-   "company": "Computrition, Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 131,400–160,600",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-13T02:47+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Staff Software Engineer Location: Jacksonville (Preferred) or Remote Overview: Dark Matter Technologies seeks a Staff Software Engineer to develop new features and functionality as part of a team working on a serverless based, distributed, cloud-native application. Dark Matter utilizes AWS for hosting applications and ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/computrition-inc/jobs/staff-software-engineer"
-    }
-   ]
-  },
-  {
-   "id": "2a5b58c5dedb01b7",
-   "title": "Stripe Payment Integration Freelance | PHP | Angular",
-   "company": "Eddymens",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-13T00:37+00:00",
-   "posted_day": "2026-10-12",
-   "summary": "Introduction We are looking to move away from our current payment provider over to Stripe and need a developer to help us achieve this under a freelance contract. The platform in question helps consultants bill their clients and track payments. It currently has over 500 consultants using it for invoice processing. Tech",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/eddymens/jobs/stripe-payment-integration-freelance-php-angular"
-    }
-   ]
   }
  ],
- "updated": "2026-12-12T00:00+00:00"
+ "updated": "2026-12-12T22:50+00:00"
 }
