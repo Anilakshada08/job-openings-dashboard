@@ -899,9 +899,125 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "2 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-15T02:59+00:00",
+   "added": 4,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "1 new in last 24h",
+    "Himalayas": "4 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "3 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "c8db7f94f7f1e5ec",
+   "title": "Technical Project Manager",
+   "company": "Toyota Tsusho Systems",
+   "location": "Plano, Texas, United States",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-15T00:53+00:00",
+   "posted_day": "2026-12-14",
+   "summary": "About TTS-US: Founded in 2011, Toyota Tsusho Systems US, Inc. (TTS-US) is a Toyota group company that develops IT solutions wherever global businesses operate. Transforming into a technology and mobility company, TTS-US with its 8 TTS affiliates worldwide is establishing a secure and resilient Toyota global value chain",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/1Vb9yPeWFs8SVkTsJRnN3c/technical-project-manager-in-plano-at-toyota-tsusho-systems"
+    }
+   ]
+  },
+  {
+   "id": "71eded5a5854921e",
+   "title": "Senior IT Program Manager, Wholesale/Channel Marketplace - Remote US Only",
+   "company": "Blue Mantis",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 160,000–210,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-14T19:25+00:00",
+   "posted_day": "2026-12-14",
+   "summary": "Blue Mantis is a security-first IT solutions and services provider with more than 30 years of history helping mid-market and enterprise organizations modernize through managed services, cybersecurity and cloud. We are headquartered in Portsmouth, New Hampshire, and have teams in the United States, Canada and India. Our",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/blue-mantis/jobs/senior-it-program-manager-wholesale-channel-marketplace-remote-us-only?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "6b3adf91b5c37310",
+   "title": "Senior Digital Program Manager - LATAM",
+   "company": "Superformula",
+   "location": "Remote (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, ",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-14T18:25+00:00",
+   "posted_day": "2026-12-14",
+   "summary": "About Superformula Superformula is a fully remote digital consultancy. Our product managers, designers, and engineers work alongside client teams to build and modernize the software their businesses run on. About the role As Senior Digital Program Manager at Superformula , you’ll partner directly with executive sponsor",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/superformula/jobs/senior-digital-program-manager-latam?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c586f281257e8865",
+   "title": "Product Owner - SAFe",
+   "company": "RSM",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 1,
+   "experience_estimated": false,
+   "salary": "USD 111,200–190,300",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-14T09:36+00:00",
+   "posted_day": "2026-12-14",
+   "summary": "We are the leading provider of professional services to the middle market globally, our purpose is to instill confidence in a world of change, empowering our clients and people to realize their full potential. Our exceptional people are the key to our unrivaled, culture and talent experience and our ability to be compe",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/rsm/jobs/product-owner-safe?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "810c9facb956bdbc",
    "title": "Scrum Master",
@@ -22353,687 +22469,7 @@
      "url": "https://himalayas.app/companies/aver/jobs/senior-full-stack-engineer"
     }
    ]
-  },
-  {
-   "id": "0290890df478a737",
-   "title": "Project Manager – Cloud Infrastructure, AI & Governance Delivery",
-   "company": "Latent Bridge",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-16T02:51+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "This is a remote position. About the Role We are looking for an experienced Project Manager to coordinate end-to-end delivery execution, unblock client dependencies, manage delivery milestones, and ensure formal stakeholder approvals across both phases of the engagement. The ideal candidate will have strong experience ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/latent-bridge/jobs/project-manager-cloud-infrastructure-ai-governance-delivery"
-    }
-   ]
-  },
-  {
-   "id": "69e49639a9085ee1",
-   "title": "Senior .NET Full-Stack Developer / LATAM",
-   "company": "VELAIO",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-16T02:50+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "This is a remote position. We are looking for a Senior .NET Full-Stack Developer / English level B2 +, with 5–10 years of experience developing, maintaining, and supporting business-critical applications. The role requires strong experience with .NET 8+, C#, ASP.NET Core, MVC, RESTful APIs, SQL Server, IIS, JavaScript,",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/velaio/jobs/senior-net-full-stack-developer-latam"
-    }
-   ]
-  },
-  {
-   "id": "aec8812593f255a5",
-   "title": "Senior Software Developer (Fully Remote in SoCal)",
-   "company": "HdL Companies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "USD 48–55",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-16T02:50+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Company Overview The HdL Companies help cities, counties and special districts maximize revenues through research and discovery efforts, financial and economic analysis, and provision of software that supports local government operations in a variety of important ways. We are regarded as a leader, occupying a specific ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hdl-companies/jobs/senior-software-developer-fully-remote-in-socal"
-    }
-   ]
-  },
-  {
-   "id": "c76a2edd17799715",
-   "title": "Senior Technical Project Manager",
-   "company": "iRhythm",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 4,
-   "experience_estimated": false,
-   "salary": "USD 138,000–180,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-16T02:48+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Career-defining. Life-changing. At iRhythm , you’ll have the opportunity to grow your skills and your career while impacting the lives of people around the world. iRhythm is shaping a future where everyone, everywhere can access the best possible cardiac health solutions. Every day, we collaborate, create, and constant",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/irhythm/jobs/senior-technical-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "04f7a3cd8310ee80",
-   "title": "IT Project Manager (PMP), School-Based Services EHR Implementation",
-   "company": "Dhaka Technologies Limited Company",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 70–70",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-16T02:47+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Job Title: IT Project Manager (PMP), School-Based Services EHR Implementation Work Arrangement: Fully remote within the United States; full time, Monday to Friday, 7:45 AM to 4:30 PM Eastern Time (client working days only; no client holidays) Location: Remote, United States (Eastern Time schedule) Employment Type: W-2,",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/dhaka-technologies-limited-company/jobs/it-project-manager-pmp-school-based-services-ehr-implementation"
-    }
-   ]
-  },
-  {
-   "id": "e7520e8bdc5cf406",
-   "title": "Technical Project Manager - TW",
-   "company": "OnLogic",
-   "location": "Taipei, New Taipei City, Taiwan",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-16T02:43+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "As a Technical Project Manager at OnLogic, you will manage the development of new industrial and rugged computers, edge systems, and servers. You will be responsible for driving cross-functional teams, managing budgets, and ensuring on time delivery of our innovative products. You will oversee all development stages, d",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/gwY48qajiGgdMuKrh9685Q/technical-project-manager---tw-in-taipei-at-onlogic"
-    }
-   ]
-  },
-  {
-   "id": "649cb373e11f83e7",
-   "title": "Program Delivery Manager",
-   "company": "Fiserv",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "USD 136,000–225,600",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-16T01:59+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Calling all innovators - find your future at Fiserv . We're Fiserv , a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants and consumers to one another millions of times a day - quickly, reliably, and securely",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/fiserv/jobs/program-delivery-manager"
-    }
-   ]
-  },
-  {
-   "id": "48ce39f1b59f24af",
-   "title": "Delivery Manager",
-   "company": "Oddball",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 90,000–115,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-16T01:53+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning, growth, and the ability to make a big impact at a small company. We believe that by bringing quality software to the federal space, we can make big changes happen and improve the dail",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/oddball/jobs/delivery-manager"
-    },
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/155569-delivery-manager-2"
-    }
-   ]
-  },
-  {
-   "id": "a4232b60e3d93fb3",
-   "title": "Associate Product Owner",
-   "company": "AppMySite",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-16T00:55+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "This is a remote position. Job Role: We are seeking a dedicated and detail-oriented Associate Product Owner to join our team. This role requires a balance of technical understanding, organizational skills, and the ability to collaborate effectively with cross-functional teams. The ideal candidate will support the deliv",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/appmysite/jobs/associate-product-owner"
-    }
-   ]
-  },
-  {
-   "id": "c693c14010301fdc",
-   "title": "Product Owner",
-   "company": "Muse Group",
-   "location": "Remote (Anywhere)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-16T00:54+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Description Audacity is the world's most popular free, open-source audio editor — a 25+ year legacy product with a massive global user base, now going through its most ambitious transformation ever: from audio editor to a full DAW. We're looking for a Product Owner to lead this transformation. What is in it for you? Ow",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/muse-group/jobs/product-owner-3831452339"
-    }
-   ]
-  },
-  {
-   "id": "695361c69c498d6c",
-   "title": "Senior Project Manager",
-   "company": "Modea",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "USD 99,000–170,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T22:42+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "The Senior Project Manager / Delivery Lead operates as a trusted, high-impact leader responsible for driving Modea ’s most complex enterprise engagements, specifically focusing on multi-phase Enterprise Web Modernization initiatives. This role demands an advanced balance of deep agile product development expertise, pro",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/modea/jobs/senior-project-manager"
-    }
-   ]
-  },
-  {
-   "id": "d8c49e0998994ef1",
-   "title": "Senior Technical Project Manager - DevOps",
-   "company": "iRhythm",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 138,000–180,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T21:20+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Career-defining. Life-changing. At iRhythm , you’ll have the opportunity to grow your skills and your career while impacting the lives of people around the world. iRhythm is shaping a future where everyone, everywhere can access the best possible cardiac health solutions. Every day, we collaborate, create, and constant",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/irhythm/jobs/senior-technical-project-manager-devops"
-    }
-   ]
-  },
-  {
-   "id": "c2d6bf2fa7e6765f",
-   "title": "Digital Solutions Project Manager - Fidelity Workplace Consulting",
-   "company": "Fidelity Investments",
-   "location": "Chicago, IL",
-   "location_group": "chicago",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-15T19:58+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Fidelity will not provide immigration sponsorship for this position. Job Description: Fidelity is well known for its outstanding investment management and benefits outsourcing services. We also offer extensive benefits consulting services consisting of design, financing, delivery, and communication of all employee bene",
-   "sources": [
-    {
-     "name": "The Muse",
-     "url": "https://www.themuse.com/jobs/fidelityinvestments/digital-solutions-project-manager-fidelity-workplace-consulting-3af84c"
-    }
-   ]
-  },
-  {
-   "id": "ed2ca782e63511e1",
-   "title": "1780 - Scrum Master/Site Lead",
-   "company": "Sigma Defense",
-   "location": "San Diego, California, United States",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-15T16:55+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Sigma Defense is seeking a Scrum Master/Site Lead to join our team in San Diego, CA. This position serves as a key connection between team members, technical leadership, program management, and the customer, helping ensure priorities remain aligned, obstacles are addressed quickly, and the team can consistently deliver",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/7RataPTTpeQcDxYc6HikDE/1780---scrum-master%2Fsite-lead-in-san-diego-at-sigma-defense"
-    }
-   ]
-  },
-  {
-   "id": "df15a4eb66a2d489",
-   "title": "Technical Project Manager",
-   "company": "OnLogic",
-   "location": "Cary, North Carolina, United States",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-15T14:12+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "As a Technical Project Manager at OnLogic, you will manage the development of new industrial and rugged computers, edge systems, and servers. You will be responsible for driving cross-functional teams, managing budgets, and ensuring on time delivery of our innovative products. You will oversee all development stages, d",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/ahyv3yKrQJCuLxrTx2tm2v/technical-project-manager-in-cary-at-onlogic"
-    }
-   ]
-  },
-  {
-   "id": "31c324176f8d5a82",
-   "title": "Technical Program Manager",
-   "company": "Techconnect.id",
-   "location": "DKI Jakarta, Jawa, Indonesia",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-15T13:08+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Own end-to-end planning and delivery of technical programs, defining scope, milestones, timelines, and success criteria with stakeholders. Coordinate work across Engineering, Product, Data, Design, and QA teams, and drive alignment on priorities and trade-offs. Identify, track, and manage cross-team dependencies, risks",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/u5iokHgUSAoQgs6BiD9xnS/hybrid-technical-program-manager-in-dki-jakarta-at-techconnect.id"
-    }
-   ]
-  },
-  {
-   "id": "b82de42cb1508679",
-   "title": "Angular Developer",
-   "company": "SYNTAX IT Group",
-   "location": "Attica, Greece",
-   "location_group": "other",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 4,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-15T09:10+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "SYNTAX IT Group is seeking an experienced Angular Developer to join our team. The role involves developing high-quality Angular-based web applications, including web, mobile, and conversational user interfaces across nine touchpoints in Greece and Cyprus, as part of a project delivered through one of our key partnershi",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/aTcXknhSi17qrHakFYkD1i/angular-developer-in-attica-at-syntax-it-group"
-    }
-   ]
-  },
-  {
-   "id": "cb20f6bbedf88712",
-   "title": "Full Stack Solutions Developer – Java",
-   "company": "Bright Vision Technologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 120,000–145,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-15T06:51+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Bright Vision Technologies is a technology consulting and software development company delivering cloud, AI, data, and enterprise solutions across the United States. This is a fantastic opportunity to join an established and well-respected organization offering tremendous career growth potential. Job Title: Full Stack ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/bright-vision-technologies/jobs/full-stack-solutions-developer-java"
-    }
-   ]
-  },
-  {
-   "id": "1809e9ef286870f5",
-   "title": "Senior Technical Project Manager (Compliance & Certifications)",
-   "company": "Partnerize",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T06:16+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Who We Are At Partnerize , we're on a mission to transform the way businesses grow. We've built the leading partnership automation platform that empowers brands to discover, engage, and convert their audiences at scale. From affiliate marketing to influencer collaborations, we help our clients build and manage profitab",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/partnerize/jobs/senior-technical-project-manager-compliance-certifications-8504022289"
-    }
-   ]
-  },
-  {
-   "id": "98a2dbaf1d64d878",
-   "title": "Remote Program Manager",
-   "company": "Global Channel Management, Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 1,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T05:43+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Remote Program Manager needs 5 years project and program management experience Remote Program Manager requires: 5 years Business process development and management experience. 1 years experience and or knowledge of the following: SQL, PMP, AMP, CBAP Analytical, critical thinking and problem-solving skills Leadership sk",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/global-channel-management-inc/jobs/remote-program-manager"
-    }
-   ]
-  },
-  {
-   "id": "5a9fb95aa0055014",
-   "title": "Full Stack Software Engineer – .NET",
-   "company": "Bright Vision Technologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 6,
-   "experience_estimated": false,
-   "salary": "USD 100,000–150,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-15T05:26+00:00",
-   "posted_day": "2026-10-15",
-   "summary": "Bright Vision Technologies is a technology consulting and software development company delivering cloud, AI, data, and enterprise solutions across the United States. This is a fantastic opportunity to join an established and well-respected organization offering tremendous career growth potential. Job Title: Full Stack ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/bright-vision-technologies/jobs/full-stack-software-engineer-net"
-    }
-   ]
-  },
-  {
-   "id": "5d032e714e9019cf",
-   "title": "Full Stack Software Engineer",
-   "company": "TruTechnologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "USD 150,000–150,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T04:52+00:00",
-   "posted_day": "2026-10-14",
-   "summary": "Position Overview: TruTechnologies is seeking a senior-level frontend/full-stack engineer to join our small, but growing team. You must have extensive experience with modern frontend development frameworks, tools, and full-stack integration. The ideal candidate is a technical leader who thrives in unstructured environm",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/trutechnologies/jobs/full-stack-software-engineer"
-    }
-   ]
-  },
-  {
-   "id": "dac2d29670d51942",
-   "title": "Product Owner, Supply Chain & Procurement",
-   "company": "Versant Media",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 110,000–130,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T03:16+00:00",
-   "posted_day": "2026-10-14",
-   "summary": "As a Product Owner, Supply Chain & Procurement (Business Solutions – Corporate Core Finance) , you will own the vision, roadmap, and prioritized backlog for SAP S/4HANA capabilities that support procurement, inventory, and related finance processes. You will work closely with business stakeholders, SAP functional teams",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/versant-media/jobs/product-owner-supply-chain-procurement"
-    }
-   ]
-  },
-  {
-   "id": "a058e54ab8af74e0",
-   "title": "Technical Delivery Manager",
-   "company": "Vurke Inc",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T01:13+00:00",
-   "posted_day": "2026-10-14",
-   "summary": "Technical Delivery Manager Job Title: Technical Delivery Manager Location: Remote, USA Job Type: Full-Time Experience Required: 5 to 8 years Eligibility: Male/Female both can apply Role Description We are looking for a Technical Delivery Manager to oversee the execution of complex technical initiatives and ensure that ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/vurke-inc/jobs/technical-delivery-manager"
-    }
-   ]
-  },
-  {
-   "id": "5a8b19b0b8ba6621",
-   "title": "Program Manager III (Radiology)",
-   "company": "Intelerad",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 110,000–141,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T00:26+00:00",
-   "posted_day": "2026-10-14",
-   "summary": "Role Overview The Program Manager III is a principal-level delivery leader responsible for the governance, execution, and strategic oversight of large-scale, complex programs within Intelerad 's Professional Services organization. Operating at the enterprise tier, this role partners directly with C-suite client stakeho",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/intelerad/jobs/program-manager-iii-radiology-4080608683"
-    }
-   ]
-  },
-  {
-   "id": "f29027fc83dfc81d",
-   "title": "Technical Project Manager",
-   "company": "Deploy",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-15T00:02+00:00",
-   "posted_day": "2026-10-14",
-   "summary": "Technical Project Manager Location: Remote Multiple clients. Moving parts. You keep it all connected. We're looking for a Technical Project Manager who can manage multiple client-facing projects simultaneously, keep technical teams aligned, and give clients confidence that their projects are in good hands. You're comfo",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/deploy/jobs/technical-project-manager"
-    }
-   ]
   }
  ],
- "updated": "2026-12-13T22:25+00:00"
+ "updated": "2026-12-15T02:59+00:00"
 }
