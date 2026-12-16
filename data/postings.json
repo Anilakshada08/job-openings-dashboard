@@ -923,9 +923,463 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "13 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-16T17:40+00:00",
+   "added": 17,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "0 new in last 24h",
+    "Himalayas": "28 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "5 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "5a4e1f6c169785ea",
+   "title": "Sr. Product Owner",
+   "company": "American College of Education",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "USD 100,000–100,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T16:43+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "Who is American College of Education Founded in 2005, American College of Education continues to be a leader in professional development through our online programs. The mission of ACE is to deliver high-quality, affordable, and accessible online programs grounded in evidence-based content, real-world experience and re",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/american-college-of-education/jobs/sr-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "3e8d5ff33865b7d2",
+   "title": "Senior Technical Program Manager, Emergency Cash [Limited-term Maternity Cover]",
+   "company": "GiveDirectly",
+   "location": "Remote (Kenya, United Kingdom, United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 83,060–120,750",
+   "job_type": "Temporary",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T13:22+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "About GiveDirectly What if the most effective way to fight poverty was also the simplest: give people money and trust them to decide what they need? Since 2011, GiveDirectly has proven that idea at scale. We’ve delivered more than $1B in cash directly to 2+ million people living in poverty and crisis across 15 countrie",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/givedirectly/jobs/senior-technical-program-manager-emergency-cash-limited-term-maternity-cover?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "4272cf7f56c7d012",
+   "title": "Senior Full Stack Developer ( .Net / Angular )",
+   "company": "BlackStone eIT",
+   "location": "Nasr City, Al Manteqah Al Oula, Egypt",
+   "location_group": "other",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-16T13:09+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "We are seeking a talented and experienced Senior Full Stack Developer (.NET) to join our growing team. The ideal candidate will have strong expertise in building scalable web applications using modern .NET technologies and frontend frameworks, with a solid understanding of software architecture principles, design patte",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/5ivrAeaZDSeAjJgBoPAgyc/senior-full-stack-developer-(-.net-%2F-angular-)-in-nasr-city-at-blackstone-eit"
+    }
+   ]
+  },
+  {
+   "id": "9e70f17e6b20544e",
+   "title": "Associate Product Owner",
+   "company": "Lee Enterprises",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T12:46+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "Lee Enterprises is seeking a motivated and detail-oriented Associate Product Owner to join our team and help drive the delivery of high-impact solutions. The Associate Product Owner will serve as the primary liaison between stakeholders and the development team, ensuring the product backlog is well-defined, prioritized",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/lee-enterprises/jobs/associate-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "213ca4c66b9cf2d5",
+   "title": "Technical Program Manager IV - AI Platforms",
+   "company": "Indeed",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 155,000–323,000",
+   "job_type": "Other",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T12:08+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "Your job Be a trusted advisor and strategic partner to the leadership teams and functional counterparts involved in your programs. Bring accountability, rigor and objectivity to drive focus on delivering business outcomes. You help drive the prioritization, planning and execution engine within your program and portfoli",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/indeed-jobs/jobs/technical-program-manager-iv-ai-platforms?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f528566da1249b83",
+   "title": "Program Manager",
+   "company": "McGraw Hill",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 72,000–115,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T10:55+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "Overview Build the Future At McGraw Hill , we are dedicated to delivering digital learning experiences that transform education for learners and educators. Our focus is on creating seamless, impactful products that truly benefit our users while supporting growth and collaboration across teams. We foster a culture that ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/mcgraw-hill/jobs/program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c8d038fe7a834877",
+   "title": "Chief Product Owner International CDI Engage One",
+   "company": "Solventum",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 125,600–172,700",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T10:19+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "By applying to this position, you acknowledge that Solventum recently publicly announced its intention to divest its Health Information Systems Business. No decision has been made regarding the ultimate structure or timing of any potential transaction, and there can be no assurance that a separation will occur. Any tra",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/solventum/jobs/chief-product-owner-international-cdi-engage-one?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f28a3ddd6d835694",
+   "title": "Scrum Master",
+   "company": "American Bureau of Shipping",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T10:09+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "The Scrum Master will be responsible for guiding and managing the enrolled cohort of startups and/or scaleups within the ABS Accelerator program. Part of a cross-functional and agile Open Innovation team, this position will be responsible for ensuring timely and successful delivery of digital solutions incrementally an",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/eagle/jobs/scrum-master?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "713b85741ab8fd98",
+   "title": "Senior Product Owner (m/w/d)",
+   "company": "A2MAC1",
+   "location": "Vienna, Vienna, Austria",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-16T09:44+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "Tset Software, part of the A2MAC1 Group, is changing how the manufacturing industry approaches cost and sustainability. Our software Tset Studio helps engineers and purchasers make cheaper and greener decisions, from development through procurement. We serve global clients and keep growing across Europe, North America ",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/nZ5nQzL3cF7w88Ha59TX3y/hybrid-senior-product-owner-(m%2Fw%2Fd)-in-vienna-at-a2mac1"
+    }
+   ]
+  },
+  {
+   "id": "df253386848711fe",
+   "title": "Sr Technical Program Manager",
+   "company": "Aledade",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T09:42+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "Aledade exists to help independent primary care practices survive and thrive — and to bend the healthcare cost curve by reducing the most suffering and saving the most lives. That mission runs on trust: trust that patient data is protected, that financial controls hold, that the systems clinicians and patients depend o",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/aledade/jobs/sr-technical-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d112320dcd38707e",
+   "title": "Angular Software Engineer",
+   "company": "EY Greece",
+   "location": "Thessaloniki, Thessaloniki, Greece",
+   "location_group": "other",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "",
+   "workplace": "hybrid",
+   "employment": "fulltime",
+   "posted": "2026-12-16T09:21+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Being part of EY in Greece means being part of a continuously growing team, which has been announced as Top Employer for the fourth consec",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/4BFmsaBrHdHes7VXBqFL34/angular-software-engineer-in-thessaloniki-at-ey-greece"
+    }
+   ]
+  },
+  {
+   "id": "37770f16ddff9989",
+   "title": "Remote Scrum Master (VA ESOM)",
+   "company": "Kentro",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 135,000–145,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T08:10+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "Overview Thank you for considering IT Concepts dba Kentro , where innovation drives opportunity and collaboration leads to success. Our dynamic community of experts is fully committed to advancing our customers' missions, fostering professional growth, and making a positive impact on our communities. By joining our sup",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/kentro/jobs/remote-scrum-master-va-esom?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "913ff4e17df5537c",
+   "title": "Technical Project Manager, AI Agency Platform",
+   "company": "EVERSANA",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 90,000–131,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T07:44+00:00",
+   "posted_day": "2026-12-16",
+   "summary": "ABOUT EVERSANA AI AGENCY EVERSANA INTOUCH® is a global healthcare commercialization network driving next-generation marketing and communication solutions across the life sciences industry. The AI Agency combines generative AI, medical and regulatory expertise, and human creativity in a single platform. The AI Agency Pl",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/eversana/jobs/technical-project-manager-ai-agency-platform?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "a7c6eef9d9ff1676",
+   "title": "Senior Web Developer",
+   "company": "ManTech",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 4,
+   "experience_estimated": false,
+   "salary": "USD 94,800–157,200",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T05:17+00:00",
+   "posted_day": "2026-12-15",
+   "summary": "Elevate your career with MANTECH International Corporation! Join a dynamic team dedicated to national security through cutting-edge technology. Since 1968, MANTECH has led in delivering advanced solutions to government intelligence, the Department of Defense, and Federal Civilian sectors. Dive into innovation in Digita",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/mantech/jobs/senior-web-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "ee3d915818b97ce4",
+   "title": "Product Owner, Integrations",
+   "company": "Agiloft",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T04:52+00:00",
+   "posted_day": "2026-12-15",
+   "summary": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers qui",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/agiloft/jobs/product-owner-integrations?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "1cd51275f40a1767",
+   "title": "Product Owner, CRM & Business Systems",
+   "company": "FEDlogic, LLC",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "USD 70,000–90,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T04:25+00:00",
+   "posted_day": "2026-12-15",
+   "summary": "FEDlogic: FEDlogic is a people-first benefits navigation company dedicated to helping individuals and families navigate the complex landscape of federal and state benefits. As the only vendor in the country providing unbiased education and advocacy on all federal and state benefits, FEDlogic stands out in its mission t",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/fedlogic-llc/jobs/product-owner-crm-business-systems?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d07466b51d271985",
+   "title": "IT Software Engineer",
+   "company": "Vermeer Corporation",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-16T00:34+00:00",
+   "posted_day": "2026-12-15",
+   "summary": "Who We Are Vermeer equips customers doing important work around the world. We are global, driven by innovation and growing. The equipment we make manages natural resources, connects people and feeds and fuels communities. We live out a caring culture, we demonstrate agility, we keep a focus on customers and are steward",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vermeer-corporation/jobs/it-software-engineer?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "b89731cd8f1f8c95",
    "title": "Technical Delivery Manager",
@@ -6482,8 +6936,8 @@
     "apmpo"
    ],
    "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
+   "years_min": 4,
+   "experience_estimated": false,
    "salary": "USD 63,100–90,000",
    "job_type": "Temporary",
    "workplace": "remote",
@@ -21935,189 +22389,7 @@
      "url": "https://himalayas.app/companies/exavalu/jobs/senior-project-manager"
     }
    ]
-  },
-  {
-   "id": "151db5662ae6c30d",
-   "title": "Project Manager II",
-   "company": "Jamf",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "USD 90,000–130,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-17T16:42+00:00",
-   "posted_day": "2026-10-17",
-   "summary": "At Jamf , we believe in an open, flexible culture based on respect and trust. Our track record and thriving work environment all stem from the freedom we grant ourselves to get the job done right. We take pride in helping tens of thousands of customers around the globe succeed with Apple. The secret to our success lies",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/jamf/jobs/project-manager-ii"
-    }
-   ]
-  },
-  {
-   "id": "226316b52d2f6772",
-   "title": "Program Manager",
-   "company": "Oddball",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-17T07:48+00:00",
-   "posted_day": "2026-10-17",
-   "summary": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/155577-program-manager-2"
-    }
-   ]
-  },
-  {
-   "id": "c4eea01507c27a71",
-   "title": "Technical Project Manager II",
-   "company": "Akamai Technologies",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 100,700–181,300",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-17T07:18+00:00",
-   "posted_day": "2026-10-17",
-   "summary": "Do you relish the prospect of providing end to end support across multiple product suites? Would you like the opportunity to work in a high-impact role responsible for building customer loyalty? Join our prestigious Professional Services team Our Team provides managed services and proactive and reactive support to our ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/akamai-technologies/jobs/technical-project-manager-ii-1433158972"
-    }
-   ]
-  },
-  {
-   "id": "9071bfb16eb7ff7e",
-   "title": "Senior Full-Stack .NET Web Developer (Contract)",
-   "company": "Hillsborough County",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "USD 100–120",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-17T06:48+00:00",
-   "posted_day": "2026-10-17",
-   "summary": "Senior Full-Stack .NET Web Developer Location: Remote Employment Type: Contract Experience Level: Senior (10+ years) Salary: $100-$120/hr. About the Role We are seeking a highly skilled Senior Full Stack .NET Web Developer with deep expertise across the full web stack — from server-side C#/.NET services to modern JavaS",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hillsboroughcounty/jobs/senior-full-stack-net-web-developer-contract"
-    }
-   ]
-  },
-  {
-   "id": "1095881d4b79c54a",
-   "title": "Technical Program Manager, Extensibility Platform",
-   "company": "Stripe",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-17T06:02+00:00",
-   "posted_day": "2026-10-17",
-   "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/stripe/jobs/technical-program-manager-extensibility-platform"
-    }
-   ]
-  },
-  {
-   "id": "6c8675a13429f5f1",
-   "title": "Technical Delivery Manager",
-   "company": "Innodata",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 145,000–165,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-17T05:52+00:00",
-   "posted_day": "2026-10-17",
-   "summary": "Innodata (Nasdaq: INOD) is a global data engineering company. We believe that data and Artificial Intelligence (AI) are inextricably linked. Our mission is to enable the responsible advancement of artificial intelligence by providing the data, evaluation frameworks, and human expertise required to build AI systems that",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/innodata/jobs/technical-delivery-manager"
-    }
-   ]
-  },
-  {
-   "id": "d47287663de07e5d",
-   "title": "Manager, Salesforce Product Owner",
-   "company": "Alliant Insurance Services, Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 180,000–200,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-17T03:00+00:00",
-   "posted_day": "2026-10-16",
-   "summary": "Alliant Insurance Services is one of the nation’s largest and fastest-growing insurance brokerage and consulting firms. We operate through a network of specialized national platforms and local offices to offer our clients a comprehensive portfolio of solutions built on innovative thinking and personal service. Alliant ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/alliant-insurance-services-inc/jobs/manager-salesforce-product-owner"
-    }
-   ]
   }
  ],
- "updated": "2026-12-16T02:43+00:00"
+ "updated": "2026-12-16T17:40+00:00"
 }
