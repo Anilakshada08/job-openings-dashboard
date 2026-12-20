@@ -971,9 +971,515 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "2 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-20T12:57+00:00",
+   "added": 19,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "unavailable (HTTPError)",
+    "Himalayas": "27 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "0 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "e0b21a28bd97cfca",
+   "title": "Senior Project Manager",
+   "company": "Nava",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 135,000–155,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T11:27+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "About Nava Nava is a consultancy and public benefit corporation working to make government services simple and effective. Since 2015, federal, state, and local agencies have trusted Nava to help solve highly scrutinized technology modernization challenges. As a client services company, we guide agencies constrained by ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/nava/jobs/senior-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "04a299dfbc8bb250",
+   "title": "Scrum Master",
+   "company": "LTS Corporation",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 90,000–110,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T10:57+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "Clearance: Ability to obtain a Public Trust Work Authorization: Must be a U.S. Citizen or Permanent Resident Salary Range: 90K - 110K LTS is seeking an experienced Scrum Master to support a large-scale digital modernization initiative with the U.S. Department of Veterans Affairs (VA). In this role, you will help drive ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/lts-corporation/jobs/scrum-master?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "cbe9139ae0da8d9d",
+   "title": "Sr Program Manager, Implementation (MANTL)",
+   "company": "Alkami Technology, Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 96,000–120,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T09:09+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "Alkami is the digital sales and service platform provider for U.S. banks and credit unions. Our unified Platform integrates onboarding, digital banking, and data and marketing—each solution can stand alone, but together they deliver more—to help institutions onboard, engage, and grow relationships. As the future shifts",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/alkami-technology-inc/jobs/sr-program-manager-implementation-mantl?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "1c8ab960448562be",
+   "title": "Business Analyst/Scrum Master",
+   "company": "MKS2 Technologies",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Temporary",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-20T09:07+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "MKS2 Technologies , LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our commitment to exce",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/mks2-technologies/jobs/business-analyst-scrum-master?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "5cdcfe5d4d789780",
+   "title": "Technical Delivery Manager",
+   "company": "Inspired Solutions, Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 145,000–160,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-20T08:35+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "Inspired Solutions, Inc. is recruiting for a proposed federal ServiceNow project. Employment is contingent on contract award. We are interviewing now for an anticipated January 13, 2027 start, subject to award and government access approvals. Lead an enterprise ServiceNow team through the handover, development and laun",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/inspired-solutions-inc/jobs/technical-delivery-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "69ba7c153b01c839",
+   "title": "Senior Project Manager at Social Impact-Focused Design Agency",
+   "company": "Radish Lab",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 4,
+   "experience_estimated": false,
+   "salary": "USD 80,000–90,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T07:47+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "We know applying takes time. A real person reads every application and runs every interview. Applications close Sunday, January 10, 2027 at 11:59 PM ET. Radish Lab closes two weeks for winter break, so we’ll respond to questions when we’re back January 4. Who We Are Radish Lab is a purpose-driven creative agency shapin",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/radish-lab/jobs/senior-project-manager-at-social-impact-focused-design-agency?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "cc60952666b2dfef",
+   "title": "EMS SCADA OT-CS Product Owner",
+   "company": "Nextpower",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T07:30+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "Job Description: Job Summary The Product Owner, EMS SCADA/OT-CS is the voice of the customer for the EMS SCADA and OT Cybersecurity (OT-CS) scope of Battery Energy Storage System (BESS) projects delivered by NextPower Energy Storage (formerly Prevalon Energy). This role works with customers, Project Engineering leaders",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/nextpower/jobs/ems-scada-ot-cs-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "5d2bdbd58ccd0c1d",
+   "title": "Senior Project Manager",
+   "company": "Veracity Consulting, Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T05:53+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "Senior Project Manager Veracity Consulting is seeking an experienced Senior Project Manager to join our growing team. This individual will work closely with clients, business stakeholders, technology partners, and internal delivery teams to successfully manage and deliver enterprise technology implementations, includin",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/veracity-consulting-inc/jobs/senior-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "7b8277176ad8d91a",
+   "title": "Technical Project Manager - Engineering",
+   "company": "Prointegrate",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T05:38+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "we are engaging Technical Project Manager – Engineerings to contribute to a customer’s project focused on advancing engineering solutions and project delivery. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-qual",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/prointegrate/jobs/technical-project-manager-engineering?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "37ef650b757e8c15",
+   "title": "Senior Implementations Project Manager - 1st Shift - Travel (Remote, OK, US, 999",
+   "company": "GXO Logistics",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T05:10+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "Logistics at full potential. At GXO, we’re constantly looking for talented individuals at all levels who can deliver the caliber of service our company requires. You know that a positive work environment creates happy employees, which boosts productivity and dedication. On our team, you’ll have the support to excel at ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/gxo-logistics/jobs/senior-implementations-project-manager-1st-shift-travel-remote-ok-us-999?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "7e73e06ed7edd308",
+   "title": "Data & AI Product Owner",
+   "company": "Salas O'Brien",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 160,000–200,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T04:38+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "Data & AI Product Owner At Salas O’Brien we tell our clients that we’re engineered for impact. This passion for making a difference applies just as much to our team as it does to our projects. That’s why we’re committed to living our values every day: inspiring, achieving, and connecting as shared owners of our success",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/salas-o-x27-brien/jobs/data-ai-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "9954f84b17320680",
+   "title": "Security TPM",
+   "company": "Alpaca",
+   "location": "Remote (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman I",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-19T19:51+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. Amongst our subsidiaries, Alpaca is a licensed financial services company, serving hundreds of financial institutions across 40 countries with our inst",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/alpaca/jobs/security-tpm?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "685b601b49aa0085",
+   "title": "Senior Technical Program Manager, Agentic AI",
+   "company": "Zillow",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 144,100–242,300",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-19T18:46+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "About the team At Zillow , our mission is to give people the power to unlock life's next chapter. Zillow 's AI Org plays an important part in delivering unique AI-powered experiences for the hundreds of millions of customers who visit Zillow websites each month. The Transaction AI (TAI) team brings agentic AI products ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/zillow/jobs/senior-technical-program-manager-agentic-ai?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "1962a89c715a1555",
+   "title": "Scrum Master (CMS)",
+   "company": "General Dynamics Information Technology",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 98,495–133,259",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-19T18:43+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "Type of Requisition: Pipeline Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public Trust/Other Required: Other Job Family: Software Engineering Job Qualifications: Skills: Agile Methodology, Agile Tools, Backlogs, Scrum Development Process Certifications: None Experience: 5 +",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/scrum-master-cms?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "1c2b106995543289",
+   "title": "Project Manager II (GOV), Tempus Technologies",
+   "company": "PNC",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "USD 63,750–127,500",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-19T16:52+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "Overview Founded in 1987, Tempus Technologies is the expert leader of secure payments at the point of interaction. We're committed to developing exceptional point-of-sale payment integration technology and software solutions to meet the growing needs of our customers' business requirements. As a leader in the industry,",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pnc/jobs/project-manager-ii-gov-tempus-technologies?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "bf3c429b6210c673",
+   "title": "Product Owner",
+   "company": "equivant",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-19T16:44+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "Job Summary: The Product Owner owns the requirements for a product area from idea to release. You will turn the direction set by the Product Portfolio Manager into clear, testable specifications, and carry them through build, QA, and release so that what ships is what our court customers need. This role reflects how eq",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/equivant/jobs/product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "6c8f0d0d67a86be7",
+   "title": "Product Owner, Awareness to Revenue Value Stream",
+   "company": "Blackbaud",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 101,900–132,800",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-19T15:55+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "About the role: We are seeking a strategic, business-oriented Product Owner to support the Awareness to Revenue value stream, partnering across Sales, Marketing, and Finance. The Product Owner will serve as the primary connection between business stakeholders and Agile delivery teams, translating business strategy, cus",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/blackbaud/jobs/product-owner-awareness-to-revenue-value-stream?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "35d853199bf73cdf",
+   "title": "Senior Principal Product Owner – Field Service Automation",
+   "company": "GE Vernova",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 152,400–254,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-19T15:48+00:00",
+   "posted_day": "2026-12-19",
+   "summary": "Job Description Summary The Senior Principal Product Owner – Field Service Automation is a senior technical product role responsible for shaping and directing GE Vernova ’s automation strategy for our global fleet of fielded equipment. Serving as an end-to-end product owner, this role bridges the gap between field serv",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ge-vernova/jobs/senior-principal-product-owner-field-service-automation?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c75c93f361bdbd8f",
+   "title": "Sr. Principal Agile Product Owner",
+   "company": "Northrop Grumman",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 4,
+   "experience_estimated": false,
+   "salary": "USD 134,000–201,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-19T15:47+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "RELOCATION ASSISTANCE: No relocation assistance available CLEARANCE REQUIRED FOR START: No CLEARANCE TYPE: None TRAVEL: Yes, 10% of the Time Description At Northrop Grumman , our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generatio",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/northrop-grumman/jobs/sr-principal-agile-product-owner-2192311760?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "59b87c415f0251cc",
    "title": "Full Stack Developer II",
@@ -21489,293 +21995,7 @@
      "url": "https://himalayas.app/companies/humana/jobs/sr-technical-security-product-owner-devsecops-engineering?utm_source=api"
     }
    ]
-  },
-  {
-   "id": "24b28e03c4250b01",
-   "title": "Senior Scrum Master - Digital Product Development",
-   "company": "InventYOU AB",
-   "location": "Södertälje, Stockholm County, Sweden",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-21T07:21+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "We are looking for an experienced Senior Scrum Master to support and drive agile ways of working in a cross-functional team developing user-centric digital services for route planning. The assignment starts in November 2026, with 50% on-site work in Södertälje and 50% remote. You will facilitate the team’s agile delive",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/bDZXNEsko43FEZfoAxkTdH/hybrid-senior-scrum-master---digital-product-development-in-s%C3%B6dert%C3%A4lje-at-inventyou-ab"
-    }
-   ]
-  },
-  {
-   "id": "a10f7e5643d53392",
-   "title": "Senior Technical Program Manager - Security",
-   "company": "OpenAI",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-21T03:10+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "About the Team OpenAI builds powerful AI systems like ChatGPT, the OpenAI API, and enterprise products that serve millions of users across the globe. As we scale, securing our infrastructure, protecting sensitive data, and meeting global compliance standards are essential to our success and societal impact. Security at",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/151221-senior-technical-program-manager-security"
-    }
-   ]
-  },
-  {
-   "id": "0e8f56de3df3e067",
-   "title": "Sr. Product Owner",
-   "company": "Fortive",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 4,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-21T02:59+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "The Sr Product Owner plays a critical role in ensuring that a product or feature is developed with a focus on delivering value to the customer and the business. They act as a voice for the customer and are responsible for making key product-related decisions throughout the development process, including identifying opp",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/147085-sr-product-owner"
-    }
-   ]
-  },
-  {
-   "id": "9cf0b24be1c99356",
-   "title": "Senior Full Stack Developer (Angular + PHP/Laravel)",
-   "company": "m2TALENTS",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "EUR 80,000–80,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-21T00:54+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "Senior Full Stack Developer (Angular + PHP/Laravel) - Remote in Germany Senior Full Stack Developer (Angular + PHP/Laravel) Remote in Deutschland | Produktteam im SaaS-Umfeld |80,000 Ein wachsendes deutsches Softwareteam sucht Verstärkung im Bereich Full Stack Development . Wir entwickeln moderne, modulare SaaS-Lösunge",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/m2talents/jobs/senior-full-stack-developer-angular-php-laravel?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "a564582442957673",
-   "title": "Technical Program Manager",
-   "company": "PrePass",
-   "location": "Arizona, United States (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-20T21:45+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "About PrePass PrePass® is North America's most trusted weigh station bypass and toll management platform. We’re transforming how the transportation industry operates—creating solutions that keep trucks moving safely, efficiently, and compliantly. This means making bold decisions and building systems that support not on",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/oVNebEg7hyAcYUC7eiRKwb/remote-technical-program-manager-in-arizona-at-prepass"
-    }
-   ]
-  },
-  {
-   "id": "7e078eca511b26c4",
-   "title": "IT Project Manager (PMP), Rural Health Transformation Program",
-   "company": "Dhaka Technologies Limited Company",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 70–70",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-20T19:34+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "This is a remote position. Job Title: IT Project Manager (PMP), Rural Health Transformation Program Work Arrangement: Fully remote within the United States; full time, Monday to Friday, 7:45 AM to 4:30 PM Eastern Time (client working days only; no client holidays) Location: Remote, United States (Eastern Time schedule)",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/dhaka-technologies-limited-company/jobs/it-project-manager-pmp-rural-health-transformation-program?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "5efb5e11f8f0bc38",
-   "title": "Salesforce Scrum Master",
-   "company": "Cherokee Federal",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 175,000–190,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-20T19:05+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "Job Title: Salesforce Scrum Master Location: Remote Reports to: Program Manager FLSA Status: Exempt Supervisory: No supervisory/management authority Prepared Date: 10/19/2026 A government contract requires that this position be restricted to U.S. citizens or legal permanent residents. You must provide documentation tha",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/cherokeefederal/jobs/salesforce-scrum-master?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "647e39085c62ed1f",
-   "title": "Project Manager",
-   "company": "Shift Boolean",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-20T16:21+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "This is a remote position. We are seeking an experienced Project Manager to oversee the planning, execution, and delivery of our various technology projects. The successful candidate will have a blend of project management skills and technical knowledge, ready to lead and inspire cross-functional teams. If you are pass",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/shift-boolean/jobs/project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "091cdaef6321da01",
-   "title": "Technical Product Owner",
-   "company": "CareCentrix",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "USD 90,000–115,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-20T15:56+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "Overview As a Technical Product Owner, you will be working in a fast-paced, Agile environment. You will be the conduit between Business and Technology at CareCentrix , and responsible for leading new go-to-market products, core system enhancements, client implementations, and strategic product development. You will par",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/carecentrix/jobs/technical-product-owner?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "fd0c9d6b7b12ef85",
-   "title": "Senior FullStack Engineer",
-   "company": "thinkbridge",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 4,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-20T14:20+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "This is a remote position. About think bridge think bridge builds the business systems growing companies run on: ERP replacements, connected systems, AI agents inside real workflows and modernized legacy software.We have built custom software for growing companies for more than 12 years. Today we deliver every system w",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/thinkbridge/jobs/senior-fullstack-engineer?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "0e4b8ec26edf40a1",
-   "title": "Sr. Product Owner",
-   "company": "NASCO",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Other",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-20T13:51+00:00",
-   "posted_day": "2026-10-20",
-   "summary": "Overview NASCO is looking for a skilled Sr. Product Owner to join the Product Management team to partner across multiple product portfolios, driving the discovery and delivery of AI-enabled solutions that accelerate modernization, improve business outcomes, and create customer value. The Product Owner assists the Produ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/nasco/jobs/sr-product-owner?utm_source=api"
-    }
-   ]
   }
  ],
- "updated": "2026-12-19T12:52+00:00"
+ "updated": "2026-12-20T12:57+00:00"
 }
