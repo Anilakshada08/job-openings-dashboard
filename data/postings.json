@@ -983,9 +983,151 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "0 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-21T16:27+00:00",
+   "added": 5,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "0 new in last 24h",
+    "Himalayas": "7 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "0 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "91f175813c15f2bf",
+   "title": "Staff Technical Program Manager, IT & Employee Experience",
+   "company": "IonQ",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 112,800–141,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-21T03:14+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "About IonQ : IonQ , Inc. [NYSE: IONQ] is the world’s leading quantum platform and merchant supplier - delivering integrated quantum solutions across computing, networking, sensing, and security. IonQ ’s newest generation of quantum computers, the IonQ Tempo, is the latest in a line of cutting-edge systems that have bee",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ionq-com/jobs/staff-technical-program-manager-it-employee-experience?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d9e31b214cb2af5f",
+   "title": "Product Owner of AI Internal Systems, Artificial Intelligence (AI) Required, Wor",
+   "company": "Parallel Partners",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 130,000–175,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-21T01:04+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "Product Owner of AI Internal Systems, Artificial Intelligence (AI) Required, Work From Home We are currently looking for a Product Owner of AI Internal Systems. We are building AI-powered internal systems to transform how the company operates. You will be responsible for identifying opportunities across areas such as P",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/parallel-partners/jobs/product-owner-of-ai-internal-systems-artificial-intelligence-ai-required-wor-4563881457?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c322fb74190e4588",
+   "title": "Technical Product Owner (US)",
+   "company": "Calero",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 80,000–93,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-21T00:19+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "Technical Product Owner Reports to: SVP, Technical Product Management About the Role We are seeking a Senior Product Owner to own and evolve Calero 's SaaS Management Platform, a data-intensive product where success depends on usage and financial data being accurate and driving real business decisions. You will use dat",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/calero/jobs/technical-product-owner-us?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "198e915917687289",
+   "title": "Senior Technical Program Manager (Data and AI Platforms)",
+   "company": "Symmetrio",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Temporary",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-20T16:30+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "Symmetrio is recruiting a Senior Technical Program Manager (Data and AI Platforms) on behalf of our customer, a Fortune 500 enterprise operating thousands of locations across North America, serving millions of customers every day, and investing heavily in data, AI, and retail technology. This consultant will lead compl",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "207827781e28cd22",
+   "title": "Senior Lead Product Owner (Remote, US)",
+   "company": "CenturyLink",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 8,
+   "experience_estimated": false,
+   "salary": "USD 129,639–170,137",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-20T16:28+00:00",
+   "posted_day": "2026-12-20",
+   "summary": "Lumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem. We enable secure, high‑performance connectivity across cloud, edge, and AI workloads for enterprises, governments, and communities. At Lumen, you’ll work on infra",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/centurylink/jobs/senior-lead-product-owner-remote-us?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "e0b21a28bd97cfca",
    "title": "Senior Project Manager",
@@ -21449,553 +21591,7 @@
      "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/deputy-program-manager-pmo-lead-senior?utm_source=api"
     }
    ]
-  },
-  {
-   "id": "929568b41ed0efcc",
-   "title": "Sr Software Engineer",
-   "company": "Partners Federal Credit Union",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 6,
-   "experience_estimated": false,
-   "salary": "USD 104,720–177,480",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T10:42+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Love What You Do. We are a mission-driven credit union dedicated to strengthening the financial well-being of our members—and that work begins with our people. Through our relationship with The Walt Disney Company, employees have access to world-class benefits, programs, and unique experiences that enhance both work an",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/partners-federal-credit-union/jobs/sr-software-engineer?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "d4375b9efaf9502b",
-   "title": "Software Engineer II, Engineering",
-   "company": "Ellevation Education",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 125,000–145,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T10:03+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "As a Software Engineer II on an engineering squad at Ellevation, you'll build and operate features that directly shape how educators manage English Learner programs across thousands of school districts. You'll work across a full-stack environment — React on the frontend, C#/.NET Core or Python on the backend — and you'",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/ellevation-education/jobs/software-engineer-ii-engineering?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "744b193d209713fd",
-   "title": "Senior Technical Project Manager, Data Center & Network Delivery",
-   "company": "Vultr",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T09:30+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexib",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/156340-senior-technical-project-manager-data-center-network-delivery"
-    }
-   ]
-  },
-  {
-   "id": "d106c0e480f2a7c3",
-   "title": "Sr. Technical Program Manager, Data Center & Network Delivery",
-   "company": "Vultr",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T09:30+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexib",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/156343-sr-technical-program-manager-data-center-network-delivery"
-    }
-   ]
-  },
-  {
-   "id": "c4faa188cef16c22",
-   "title": "Technical Program Manager - Data Center Infrastructure Delivery",
-   "company": "Lambda",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T09:21+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Lambda , The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/156291-technical-program-manager-data-center-infrastructure-delivery"
-    }
-   ]
-  },
-  {
-   "id": "4898fd2978827011",
-   "title": "Technical Project Manager",
-   "company": "CARMA",
-   "location": "Santa Venera, Southern Region, Malta",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-22T07:37+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "CARMA is a globally-trusted media intelligence leader with decades of experience helping PR and communications professionals monitor what matters, measure what’s meaningful, and demonstrate the value of their work. We combine cutting-edge technology, including AI-enabled media monitoring across print, online, broadcast",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/vStK9x2zKxKC571nVJmoXj/technical-project-manager-in-santa-venera-at-carma"
-    }
-   ]
-  },
-  {
-   "id": "9505b8fe17f07683",
-   "title": "Technical Deputy Program Manager",
-   "company": "Lawelawe Technology Services",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T06:53+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Who We Are Lawelawe is a Native Hawaiian Owned Small Disadvantaged Business that provides professional and mission-support services to federal Government customers. We are committed to delivering dependable solutions, supporting our employees, and advancing our mission to uplift economically disadvantaged Native Hawaii",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/lawelawe-technology-services/jobs/technical-deputy-program-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "195fde6f3489fa30",
-   "title": "Program Manager, Implementation (Launch)",
-   "company": "Aledade",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 6,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T06:17+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "The Program Manager (Launch)is responsible for leading the program workstreams that guide partner practices through Aledade 's onboarding journey to achieve sustained success in value-based care. Operating with a high degree of autonomy, this role structures, executes, and monitors assigned launch initiatives, establis",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/aledade/jobs/program-manager-implementation-launch?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "e53e3f2b521f0e38",
-   "title": "Technical Delivery Manager",
-   "company": "Distro",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "USD 140,000–160,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T05:53+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "The Technical Delivery Manager will lead and coordinate the end-to-end delivery lifecycle across multiple technology streams within the KPMG US program. The role demands strong execution leadership, exceptional client engagement, and the ability to drive cross-functional delivery across engineering, QA, DevOps, and bus",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/distro/jobs/technical-delivery-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "0392be674fdabf0c",
-   "title": "Technical Program Manager - MCA Asia",
-   "company": "GoTymeX",
-   "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-   "location_group": "other",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "onsite",
-   "employment": "fulltime",
-   "posted": "2026-10-22T05:33+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Job Objective Reporting into the Head of Operational Enablement Systems within the Technology division, this role is accountable for translating MCA Asia’s business strategy into measurable technology delivery outcomes. The Technical Program Manager will drive partner integrations, market launch readiness, and operatio",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/qrHpjK7Tm8mmH9hSU193rF/hybrid-technical-program-manager---mca-asia-in-ho-chi-minh-city-at-gotymex"
-    }
-   ]
-  },
-  {
-   "id": "b08ab80a2f629214",
-   "title": "Staff Software Engineer",
-   "company": "HungerRush",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T04:13+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "Who We Are HungerRush is a leading provider of integrated restaurant technology solutions. Menufy by HungerRush is a leading online ordering system for restaurants with transparent pricing, supporting more than 16,000 independently owned restaurants and small chains in more than 3,000 cities across the United States. F",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hungerrush/jobs/staff-software-engineer?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "13fa0ff991f866e6",
-   "title": "Delivery Manager",
-   "company": "Robots & Pencils",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 130,000–165,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T04:13+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "Delivery Manager Location: Remote in US or Canada | Travel: Regular Company Overview Robots & Pencils is an applied AI engineering firm building the next frontier of business architecture. We design and ship AI co-workers that integrate into enterprise operations and deliver measurable results for our clients. We're al",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/robots-pencils/jobs/delivery-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "c40fbeb8d2eaf4be",
-   "title": "Product Owner / Senior Product Owner - Engineering Tools",
-   "company": "ai2io",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 78,750–98,438",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T03:37+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "AI2IO helps organizations navigate the complex landscape of technology solutions, from foundational IT services and system support to advanced software integration, automation, and cutting-edge AI implementations. Our expertise spans IT infrastructure management, custom software development, seamless system integration",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/ai2io/jobs/product-owner-senior-product-owner-engineering-tools?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "2ad56f3fa232003c",
-   "title": "Senior Manager, Technical Product Ownership",
-   "company": "AmerisourceBergen",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T03:08+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "Our team members are at the heart of everything we do. At Cencora, we are united in our responsibility to create healthier futures, and every person here is essential to us being able to deliver on that purpose. If you want to make a difference at the center of health, come join our innovative company and help us impro",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/amerisourcebergen/jobs/senior-manager-technical-product-ownership?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "cf90c9fe8a0566dd",
-   "title": "Python & Java Full Stack Developer (AI-Assisted)",
-   "company": "Jabil",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "USD 100,100–180,200",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T03:05+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "At Jabil (NYSE: JBL), we are proud to be a trusted partner for the world's top brands, offering comprehensive engineering, supply chain, and manufacturing solutions. With 60 years of experience across industries and a vast network of over 100 sites worldwide, Jabil combines global reach with local expertise to deliver ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/jabil/jobs/python-java-full-stack-developer-ai-assisted?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "278e6c390f3956a2",
-   "title": "Senior Professional Services Project Manager",
-   "company": "Zscaler",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 143,500–205,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T02:45+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 2",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/zscaler/jobs/senior-professional-services-project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "6accdab05b47fcab",
-   "title": "Technical Program Manager, Network",
-   "company": "AHEAD",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 180,000–230,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T00:33+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD , we prioritize creating a culture of belonging, where all perspectives and voices are repres",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/ahead/jobs/technical-program-manager-network?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "b5b712e4a0ce1c73",
-   "title": "Staff IT Project Manager",
-   "company": "Purpose Brands, LLC",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 210,000–210,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T00:25+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "Purpose Brands, the parent company of Orangetheory, Anytime Fitness, Waxing the City, and The Bar Method, is seeking a Staff IT Project Manager to join its team. This is a great position for someone who is looking to expand their career, and join a company with a fun, fast-paced and inspirational culture. The Staff IT ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/purpose-brands-llc/jobs/staff-it-project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "e51af23c769a994e",
-   "title": "Technical Product Owner, AI-Directed Development",
-   "company": "CBT Nuggets",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 100,000–100,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-21T23:27+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "Why CBT Nuggets is a great place to work: Work from anywhere. While we have an office in Eugene, Oregon, the majority of our team works remotely throughout the United States. We take work-life balance seriously. You’ll work hard at CBT Nuggets , but you’ll also have plenty of time to relax and recharge. We recognize th",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/cbt-nuggets/jobs/technical-product-owner-ai-directed-development?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "88dfaae62b396a66",
-   "title": "Online Adjunct Faculty - Computer Science- Full Stack Application Development",
-   "company": "Southern New Hampshire University",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 4,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Part Time",
-   "workplace": "remote",
-   "employment": "parttime",
-   "posted": "2026-10-21T22:52+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us — and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made possible by talented pe",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/southern-new-hampshire-university/jobs/online-adjunct-faculty-computer-science-full-stack-application-development?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "ca529c2b39aae161",
-   "title": "Sr Technical Security Product Owner (DevSecOps Engineering)",
-   "company": "Humana",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 94,900–130,500",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-21T20:42+00:00",
-   "posted_day": "2026-10-21",
-   "summary": "Become a part of our caring community The Senior Technical Product Owner serves as the voice of the developer community and IT customer within our DevSecOps Engineering team, ensuring backlog priorities trace to initiative goals and program-level security outcomes. This role owns the backlog for DevSecOps Engineering, ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/humana/jobs/sr-technical-security-product-owner-devsecops-engineering?utm_source=api"
-    }
-   ]
   }
  ],
- "updated": "2026-12-20T12:57+00:00"
+ "updated": "2026-12-21T16:27+00:00"
 }
