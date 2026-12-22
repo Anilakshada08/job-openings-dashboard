@@ -995,9 +995,151 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "0 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-22T14:42+00:00",
+   "added": 5,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "6 new in last 24h",
+    "Himalayas": "3 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "3 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "9d24c229c7ef322e",
+   "title": "Technical Program Manager",
+   "company": "RBGlobal",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-22T14:32+00:00",
+   "posted_day": "2026-12-22",
+   "summary": "Job Summary The Technical Program Manager (TPM) oversee the execution of programs within Product Engineering that support Product and Enterprise Objectives. The TPM coordinate with Product Managers, Engineering Leaders (both people and technical leads), and enterprise stakeholders as necessary to understand the scope o",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/rbauction/jobs/technical-program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f17acaaf54194d66",
+   "title": "Immediate Hiring - Lead Scrum Master -Dallas or Tampa- hybrid - CTH",
+   "company": "StradIT",
+   "location": "Tampa, Florida, United States",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 6,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Contract",
+   "workplace": "hybrid",
+   "employment": "contract",
+   "posted": "2026-12-22T14:03+00:00",
+   "posted_day": "2026-12-22",
+   "summary": "Title: Lead Scrum Master Location: Dallas, TX OR Tampa, FL (Hybrid) CTH We are looking for only Visa independent candidates!! The Lead Scrum Master is a key member of a development squad with a well-defined software development life cycle process. The Lead Scrum Master applies a broad technical knowledge of the Agile m",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/oG8Fed5zurqjd5zAR7sfwi/hybrid-immediate-hiring---lead-scrum-master--dallas-or-tampa--hybrid---cth-in-tampa-at-stradit"
+    }
+   ]
+  },
+  {
+   "id": "3659a12561e15be4",
+   "title": "Technical Program Manager",
+   "company": "Domino Data Lab",
+   "location": "Remote (USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-22T07:04+00:00",
+   "posted_day": "2026-12-22",
+   "summary": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app hosting capabilities, and novel governance capabilities providing ",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/170376-technical-program-manager-9"
+    }
+   ]
+  },
+  {
+   "id": "4a0738a176cf3759",
+   "title": "Software Delivery Manager",
+   "company": "AHEAD",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 110,000–150,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-22T06:27+00:00",
+   "posted_day": "2026-12-22",
+   "summary": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD , we prioritize creating a culture of belonging, where all perspectives and voices are repres",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ahead/jobs/software-delivery-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "a8931a276904772b",
+   "title": "Technical Program Manager",
+   "company": "Phaidra",
+   "location": "Remote (Canada, USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-22T02:36+00:00",
+   "posted_day": "2026-12-21",
+   "summary": "About Phaidra Phaidra is building the future of industrial automation. The world today is filled with static, monolithic infrastructure. Factories, power plants, buildings, etc. operate the same they've operated for decades — because the controls programming is hard-coded. Thousands of lines of rules and heuristics tha",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/145850-technical-program-manager-2"
+    }
+   ]
+  },
   {
    "id": "91f175813c15f2bf",
    "title": "Staff Technical Program Manager, IT & Employee Experience",
@@ -21253,345 +21395,7 @@
      "url": "https://jobs.workable.com/view/tVX2UzxugUWf4oJqQWK8i9/full-stack-developer-(java-and-angular-or-react)---ts%2Fsci-w%2F-poly-required-in-chantilly-at-leading-path-consulting"
     }
    ]
-  },
-  {
-   "id": "bdfbb51524d40247",
-   "title": "Director, Product Owner – Digital Online Sales Experience",
-   "company": "Liberty Mutual",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-23T03:01+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Description We are seeking an exceptional Director, Product Owner (DPO) to lead the Digital Online Sales Product Owner team within Direct Distribution, a critical growth engine for Liberty Mutual . This is an exciting opportunity to join Direct Distribution at a pivotal time as we continue to evolve how customers shop ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/liberty-mutual/jobs/director-product-owner-digital-online-sales-experience?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "c612960e571761ce",
-   "title": "VSS Project Manager",
-   "company": "Sylogist",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-23T01:58+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Company Overview At Sylogist , we are purpose-driven to “empower the good our customers do.” We provide SaaS-based software solutions to the non-profit, government, and education sectors, and we take immense pride in the work of our customers and the products we build to support them. Our team is collaborative, enthusi",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/sylogist/jobs/vss-project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "3d6fad13be4a1218",
-   "title": "Sr. Technical Program Manager",
-   "company": "Docusign",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 122,500–235,375",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T23:42+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Company Overview Docusign brings agreements to life. More than 1.8 million customers and more than a billion people in over 180 countries use Docusign solutions to accelerate the process of doing business and simplify people’s lives. With intelligent agreement management, Docusign unleashes business-critical data that ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/docusign/jobs/sr-technical-program-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "0ed5f199602ce67f",
-   "title": "Senior Technical Product and Program Manager",
-   "company": "Publicis Groupe",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 135,375–185,200",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T22:30+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Company description Within Publicis Groupe ’s Intelligent Creativity business, we specialize in bringing creative ideas to life, and to consumers. By combining 100 years of craft excellence with 6,000 experts across 52 locations of the world’s biggest studio network, we leverage the industry’s richest data, through the",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/publicis-groupe/jobs/senior-technical-product-and-program-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "a3197a811c91e710",
-   "title": "Technical Project Manager (Software)",
-   "company": "Bolder Apps",
-   "location": "Tbilisi, Tbilisi, Georgia (Remote)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full-time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T21:47+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "We're hiring a Technical Project Manager to run software projects for US-based clients at Bolder Apps. This role is for people who have managed web and mobile builds at a software agency, consultancy, or dev studio, usually several clients at once. You'll own delivery from kickoff to launch: scoping and estimates with ",
-   "sources": [
-    {
-     "name": "Workable",
-     "url": "https://jobs.workable.com/view/i6grNkxWvHB6f9er5QgRAD/remote-technical-project-manager-(software)-in-tbilisi-at-bolder-apps"
-    }
-   ]
-  },
-  {
-   "id": "98b0751c36f10e76",
-   "title": "Technical Project Manager",
-   "company": "Symmetrio",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 140,000–170,000",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T21:40+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Symmetrio are looking for a full-time Technical Project Manager consultant for our client, a large global hospitality and food services organization. The candidate will serve as the client-side Project Manager, overseeing the third-party vendor responsible for developing and delivering a new web-based application to re",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/symmetrio/jobs/technical-project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "c28c331364b748e1",
-   "title": "Agile Project Manager",
-   "company": "acre security",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 75,000–80,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T21:06+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Position: Agile Project Manager Location: United States (Remote) Compensation: $75,000 - $80,000 annually Move Security Forward with Acre Are you passionate about transforming the future of security? Do you thrive in a collaborative, innovative environment where your contributions drive real impact? If so, Acre Securit",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/acre-security/jobs/agile-project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "5562e1f2da8f5512",
-   "title": "Senior Project Manager",
-   "company": "Valeris",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T21:05+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Valeris is a fully integrated life sciences commercialization partner that provides comprehensive solutions that span the entire healthcare value chain. Formed by the merger of PharmaCord and Mercalis, Valeris ™ revolutionizes the path from life sciences innovation to real-life impact to build a world in which every pa",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/valeris/jobs/senior-project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "d581584ee194cfd7",
-   "title": "Product Owner (Healthcare)",
-   "company": "Sellers Dorsey",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 95,800–130,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T20:48+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "About Sellers Dorsey Sellers Dorsey is a healthcare impact strategy firm focused on improving care access, quality, and outcomes for our nation’s most vulnerable populations. We work with providers, managed care organizations, state entities, and others, to design, implement, fund, and optimize sustainable programs tha",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/sellers-dorsey/jobs/product-owner-healthcare?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "195dc3f3251956b3",
-   "title": "Technical Product Owner – Salesforce Health Cloud & AI-Enabled Agile Delivery",
-   "company": "PRO-spectus",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 115,000–140,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T20:29+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "We are looking for a Product Owner who wants to shape a product, not administer a backlog. In this role you will own what our development team builds and why, for the Salesforce Health Cloud solutions that power a fast-growing patient services business. You will help shape the roadmap alongside our Innovation and Imple",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/pro-spectus/jobs/technical-product-owner-salesforce-health-cloud-ai-enabled-agile-delivery?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "1fac6321e1685370",
-   "title": "Project Manager",
-   "company": "Resolve Tech Solutions, LLC",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Part Time",
-   "workplace": "remote",
-   "employment": "parttime",
-   "posted": "2026-10-22T20:10+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Position Summary RTS is seeking an organized, proactive, and results-driven Project Manager to lead projects from planning through successful completion. The Project Manager will be responsible for coordinating project activities, managing timelines and deliverables, engaging stakeholders, identifying and resolving ris",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/resolve-tech-solutions-llc/jobs/project-manager-8485975590?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "dbdf0bee1eda5ca6",
-   "title": "Staff Technical Program Manager",
-   "company": "Pinterest",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 145,747–300,067",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T19:54+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "About Pinterest : Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest , we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the pro",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/pinterestcareers/jobs/staff-technical-program-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "a257ba04dbd98d95",
-   "title": "Deputy Program Manager / PMO Lead (Senior)",
-   "company": "DecisionPoint Corporation",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-22T19:08+00:00",
-   "posted_day": "2026-10-22",
-   "summary": "Overview DecisionPoint seeks a Deputy Program Manager / PMO Lead to oversee daily Project Management Office operations in support of the USMEPCOM ENLIST program. This senior role supports the Task Order Program Manager by coordinating program schedules, deliverables, risks, issues, action items, reporting activities, t",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/deputy-program-manager-pmo-lead-senior?utm_source=api"
-    }
-   ]
   }
  ],
- "updated": "2026-12-21T16:27+00:00"
+ "updated": "2026-12-22T14:42+00:00"
 }
