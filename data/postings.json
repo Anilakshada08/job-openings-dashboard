@@ -1019,9 +1019,307 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "1 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-24T14:31+00:00",
+   "added": 11,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "8 new in last 24h",
+    "Himalayas": "14 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "1 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "64e196f59aee257b",
+   "title": "Product Owner",
+   "company": "Corpay",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T12:03+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "Your role What you'll be doing About Corpay About Corpay Corpay is a global technology organization that is leading the future of commercial payments with a culture of innovation that drives us to constantly create new and better ways to pay. Our specialized payment solutions help businesses control, simplify, and secu",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/corpay/jobs/product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "248e651f630d94e5",
+   "title": "Technical Program Manager, Design Engineering, NA",
+   "company": "Vantage Data Centers",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 7,
+   "experience_estimated": false,
+   "salary": "USD 130,000–160,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T11:50+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "About Vantage Vantage powers, cools, protects and connects the technology of the world’s well-known hyperscalers, cloud providers and large enterprises. Developing and operating across North America, EMEA and Asia Pacific, Vantage has evolved data center design in innovative ways to deliver dramatic gains in reliabilit",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vantagedatacenters/jobs/technical-program-manager-design-engineering-na?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d681341afa64edeb",
+   "title": "Senior Full Stack Developer",
+   "company": "Expression Networks",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T11:06+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "Expression is seeking a Senior Full Stack Developer to design and build applications that help people work with complex data and workflows. You will work across the user interface, APIs, and back-end services, helping guide technical decisions and partnering with developers, designers, and customer stakeholders to turn",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/expression-networks/jobs/senior-full-stack-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d516aa554298e5e6",
+   "title": "Senior Technical Delivery Manager (Strategic Programs)",
+   "company": "IREN",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T11:03+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "Job Type: Full-Time | Location: Remote - TX | Department: Cloud Operations | Reporting to: Cloud Operations - Technology Strategy and Execution Lead | Work Location Type: #remote IREN is a vertically integrated AI Cloud provider, delivering large-scale data centers and GPU clusters for AI training and inference. IREN ’",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/iren/jobs/senior-technical-delivery-manager-strategic-programs?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "1eed7ba5fdd9f26f",
+   "title": "Program Manager",
+   "company": "Expression Networks",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T10:45+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "Expression is looking for an experienced Program Manager to lead the execution of a federal IT program supporting the National Telecommunications and Information Administration (NTIA). The Program Manager will oversee a cross-functional team delivering software development and sustainment, infrastructure operations, cy",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/expression-networks/jobs/program-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c393df206a7d51f9",
+   "title": "Senior Software Engineer II- Full Stack",
+   "company": "Aledade",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 153,000–207,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T10:06+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "As a Senior Software Engineer II at Aledade , we maintain, improve, and expand our web application and data pipelines. We're looking for engineers who know that writing new code is not always the solution to a problem, but when technological changes are needed they create secure, maintainable, performant, correct, scal",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/aledade/jobs/senior-software-engineer-ii-full-stack?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "b53c11088a5a39e4",
+   "title": "#144505 - Senior Program Manager (Technical, Cross-Functional Software Delivery)",
+   "company": "Lifted (an Upwork Company)",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 8,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-24T07:24+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "This contract Senior Program Manager role is a trusted program partner to Product, Engineering and functional leads, bringing accountability, rigor and objectivity to complex cross-functional initiatives within a marketplace product portfolio. The contractor helps teams prioritize, plan and execute work that advances a",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/144505-senior-program-manager-technical-cross-functional-software-delivery?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "8c29db615614857c",
+   "title": "Software Engineer II- Front End",
+   "company": "Aledade",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "USD 124,000–167,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T05:35+00:00",
+   "posted_day": "2026-12-23",
+   "summary": "As a Software Engineer II at Aledade , we maintain, improve, and expand our web application and data pipelines. We're looking for engineers who know that writing new code is not always the solution to a problem, but when technological changes are needed they create secure, maintainable, performant, correct, scalable, a",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/aledade/jobs/software-engineer-ii-front-end?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "7ca4b40dc63c02fa",
+   "title": "Program Manager",
+   "company": "Neuron7.ai",
+   "location": "Remote (USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T04:00+00:00",
+   "posted_day": "2026-12-23",
+   "summary": "Program Manager US -Remote Note: Applicants must be currently authorized to work in the United States on a full-time basis. We are unable to sponsor or take over sponsorship of employment visas at this time. Neuron7.ai is a fast-growing SaaS company with category-defining AI solutions for customer service, backed by to",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/171033-program-manager-5"
+    }
+   ]
+  },
+  {
+   "id": "62ef2fe0b51ac3fd",
+   "title": "NLM Technical Program Manager - Biomedical & Scientific IT",
+   "company": "Ripple Effect",
+   "location": "Bethesda, Maryland, United States",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "hybrid",
+   "employment": "fulltime",
+   "posted": "2026-12-23T21:16+00:00",
+   "posted_day": "2026-12-23",
+   "summary": "General Information: Job Code: PRO-IT-05M Location: Bethesda, MD (Hybrid / Onsite at NIH NLM/NCBI Campus; Remote Flexibility Subject to Contract Requirements) Employee Type: Exempt, Full-Time Regular Clearance: Ability to obtain and maintain a Federal Public Trust (NACI / Tier 1 or Tier 2) clearance Salary Range: $132,",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/frFWr9rJynjTWYvKVMVurv/hybrid-nlm-technical-program-manager---biomedical-%26-scientific-it-in-bethesda-at-ripple-effect"
+    }
+   ]
+  },
+  {
+   "id": "a91de6a564a3e6c9",
+   "title": "Senior IT Project Manager",
+   "company": "AbbVie",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "junior",
+   "years_min": 2,
+   "experience_estimated": false,
+   "salary": "USD 109,500–208,500",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-23T15:18+00:00",
+   "posted_day": "2026-12-23",
+   "summary": "The Senior IT Project Manager leads large, high-visibility technology projects and programs, translating business and operational requirements into executable plans, deliverables, and outcomes. The role coordinates stakeholders and inputs across teams, manages dependencies and schedules, anticipates risks, and organize",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/abbvie/jobs/senior-it-project-manager?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "729cc3b625db5110",
    "title": "Senior Project Manager - Government",
@@ -2241,6 +2539,10 @@
     {
      "name": "Himalayas",
      "url": "https://himalayas.app/companies/fivetran/jobs/developer-experience-program-manager?utm_source=api"
+    },
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/170907-developer-experience-program-manager"
     }
    ]
   },
@@ -12571,6 +12873,10 @@
     {
      "name": "Himalayas",
      "url": "https://himalayas.app/companies/litify/jobs/enterprise-program-manager-elm?utm_source=api"
+    },
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/171109-enterprise-program-manager-elm"
     }
    ]
   },
@@ -21065,141 +21371,7 @@
      "url": "https://himalayas.app/companies/nortal/jobs/1527-technical-project-manager?utm_source=api"
     }
    ]
-  },
-  {
-   "id": "3b8e54f938b1404a",
-   "title": "Senior Project Manager - SYGMA- US",
-   "company": "Sysco",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "USD 108,500–180,800",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T13:50+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "Company: US3084 The SYGMA Network, Inc. Sales Territory: None Zip Code: 43017 Travel Percentage: 0 Compensation Range: $108,500.00 - $180,800.00 The compensation range provided is in compliance with state specific laws. Factors that may be used to determine your actual rate of pay include your specific skills, years of",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/sysco/jobs/senior-project-manager-sygma-us?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "6e65f751f2c326ee",
-   "title": "Senior Project Manager",
-   "company": "Blue Acorn iCi",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 4,
-   "experience_estimated": false,
-   "salary": "USD 130,000–165,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T12:49+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "Position Overview The Senior Project Manager independently leads complex projects and engagements across multiple workstreams, stakeholder groups, vendors, and delivery dependencies. This role integrates scope, schedule, budget, quality, resources, governance, and change into a coherent delivery approach, using sound j",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/blue-acorn-ici/jobs/senior-project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "a2f6e1192c176548",
-   "title": "Principal Frontend Engineer",
-   "company": "ClickUp",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T08:07+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "At ClickUp , we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring pro",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/156876-principal-frontend-engineer"
-    }
-   ]
-  },
-  {
-   "id": "d7c8252708f42d9f",
-   "title": "Project Manager",
-   "company": "Verra Mobility",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T04:09+00:00",
-   "posted_day": "2026-10-24",
-   "summary": "Position Overview As a Project Manager, you will play a key role in providing world class support to our external clients and internal teams by managing the end-to-end implementation of contracted technical programs and ensuring they are delivered in a timely manner. No challenge will be too big, and no issue will go u",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/151512-project-manager-4"
-    },
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/verra-mobility/jobs/project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "79bcfb41ba228cd5",
-   "title": "Frontend Architect",
-   "company": "TripActions",
-   "location": "Remote (USA)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full-Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-24T20:22+00:00",
-   "posted_day": "2026-10-24",
-   "summary": "About The Job Navan is an all-in-one travel, corporate card, and expense management solution that eliminates the hassles of corporate travel & expense management while giving finance leaders real-time spend visibility and control. The Frontend Architect plays a pivotal role in shaping the future of Navan's frontend inf",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/156863-frontend-architect"
-    }
-   ]
   }
  ],
- "updated": "2026-12-23T14:31+00:00"
+ "updated": "2026-12-24T14:31+00:00"
 }
