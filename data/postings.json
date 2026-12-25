@@ -1031,9 +1031,281 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "1 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-25T14:25+00:00",
+   "added": 10,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "1 new in last 24h",
+    "Himalayas": "14 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "0 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "a89c448f3ca964c4",
+   "title": "Commercial Product Owner",
+   "company": "Corpay",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-25T10:12+00:00",
+   "posted_day": "2026-12-25",
+   "summary": "Your role What you'll be doing About Corpay About Corpay Corpay is a global technology organization that is leading the future of commercial payments with a culture of innovation that drives us to constantly create new and better ways to pay. Our specialized payment solutions help businesses control, simplify, and secu",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/corpay/jobs/commercial-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "fc384c0077152de2",
+   "title": "Principal Technical Program Manager",
+   "company": "Vertex Inc.",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 12,
+   "experience_estimated": false,
+   "salary": "USD 159,600–207,500",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-25T08:44+00:00",
+   "posted_day": "2026-12-25",
+   "summary": "Job Description: The Principal Technical Program Manager is a senior technical leader responsible for the execution of large-scale, complex Value Streams, Agile Release Trains (ARTs), and strategic cross-cutting programs. This role maintains a single integrated plan across Product, Engineering, customer-facing teams, a",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vertex-inc/jobs/principal-technical-program-manager-3644436579?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "7d535ada2f0674a5",
+   "title": "Full Stack Developer",
+   "company": "Prointegrate",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "junior",
+   "years_min": 1,
+   "experience_estimated": false,
+   "salary": "USD 65–120",
+   "job_type": "Contractor",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-25T06:42+00:00",
+   "posted_day": "2026-12-25",
+   "summary": "Job Title: Full Stack Developer Job Type: Contractor Location: Remote Payrate: $65 - $120/hour micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project. In this role, you'll apply your end-to-end development expertise to help train next-generation AI systems. Your work wil",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/prointegrate/jobs/full-stack-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "5c90a3f0dd9f7a29",
+   "title": "Workday Digital Experience Product Owner",
+   "company": "University of Miami",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-25T06:01+00:00",
+   "posted_day": "2026-12-25",
+   "summary": "Current Employees: If you are a current Staff, Faculty or Temporary employee at the University of Miami , please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet. The University of Miami Health System, \"UHealth\",",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/university-of-miami/jobs/workday-digital-experience-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "10adf3d59f9fcd6b",
+   "title": "Front End Developer",
+   "company": "IMAGINEEER LLC",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 125,000–130,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-25T05:23+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "About Imagineeer Imagineeer is a fast-growing SBA 8(a) Small Disadvantaged Business headquartered in Arlington, VA, delivering federal AI modernization across health, defense, homeland security, and transportation. We design, test, and deploy secure, AI-ready systems that move agencies from pilots to production without",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/imagineeer-llc/jobs/front-end-developer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "fd5eb3b7ec588224",
+   "title": "Sr Project Manager, Seller Tools",
+   "company": "Del Oro Consulting",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 10,
+   "experience_estimated": false,
+   "salary": "USD 62–68",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-25T04:54+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "Senior Project Manager, Seller Tools Remote | $62-$68/hr W2 Del Oro Consulting , a national consulting solutions provider with over 20 years of experience supporting global technology leaders, is seeking an experienced Senior Project Manager to partner with executive leadership at a large enterprise technology organiza",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/del-oro-consulting/jobs/sr-project-manager-seller-tools?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "5740df62e5d64b03",
+   "title": "Technical Project Manager - Cybersecurity - US",
+   "company": "IREN",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 115,000–115,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-25T03:52+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "IREN is a vertically integrated AI Cloud provider, delivering large-scale data centres and GPU clusters for AI training and inference. IREN 's platform is underpinned by an expansive portfolio of grid-connected land and power in renewable-rich regions across North America, Europe and APAC. With 100% renewable energy, w",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/iren/jobs/technical-project-manager-cybersecurity-us?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "8c2a9de109262be1",
+   "title": "Product Owner Agents and AI",
+   "company": "Corpay",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T21:45+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "Your role What you'll be doing About Corpay About Corpay Corpay is a global technology organization that is leading the future of commercial payments with a culture of innovation that drives us to constantly create new and better ways to pay. Our specialized payment solutions help businesses control, simplify, and secu",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/corpay/jobs/product-owner-agents-and-ai?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "c7674ae87cd12ef3",
+   "title": "Senior Software Engineer (Billing)",
+   "company": "Bitwarden",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 180,000–215,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T20:11+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "Senior Full Stack Software Engineer (Billing) Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individuals to securely manage and share sensitive information anywhere. Bitwarden makes it easy for all users to extend robust security across their d",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/bitwarden/jobs/senior-software-engineer-billing?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d681fd07662457a0",
+   "title": "Project Manager / Scrum Master",
+   "company": "CACI International Inc",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 3,
+   "experience_estimated": false,
+   "salary": "USD 105,100–231,100",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-24T17:03+00:00",
+   "posted_day": "2026-12-24",
+   "summary": "Job Title: Project Manager / Scrum Master Job Category: Engineering Time Type: Full time Minimum Clearance Required to Start: Public Trust Employee Type: Regular Percentage of Travel Required: None Type of Travel: None The Opportunity: CACI is seeking a seasoned, results-driven Project Manager / Scrum Master to serve a",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/caci-international-inc/jobs/project-manager-scrum-master?utm_source=api"
+    }
+   ]
+  },
   {
    "id": "64e196f59aee257b",
    "title": "Product Owner",
@@ -1941,6 +2213,10 @@
     {
      "name": "Himalayas",
      "url": "https://himalayas.app/companies/mks2-technologies/jobs/business-analyst-scrum-master?utm_source=api"
+    },
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/171392-business-analyst-scrum-master"
     }
    ]
   },
@@ -21059,319 +21335,7 @@
      "url": "https://jobs.workable.com/view/uZpum45VFsfXTPhnG9xcrc/hybrid-technical-project-manager-in-denver-at-sand-cherry-associates"
     }
    ]
-  },
-  {
-   "id": "5f69dd27d1918118",
-   "title": "Manager, Product Ownership",
-   "company": "Humana",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "USD 115,200–158,400",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-26T12:20+00:00",
-   "posted_day": "2026-10-26",
-   "summary": "Become a part of our caring community The Manager, Product Ownership is responsible for conveying product vision and roadmap to an Agile delivery team by defining user stories and prioritizing product backlog. The Manager, Product Ownership works within specific guidelines and procedures; applies advanced technical kno",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/humana/jobs/manager-product-ownership?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "65d6ea3d40190645",
-   "title": "Senior Full Stack Engineer - Web & iOS - USA",
-   "company": "AutoRABIT Holding Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 150,000–170,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-26T09:50+00:00",
-   "posted_day": "2026-10-26",
-   "summary": "Job Role Overview AutoRABIT is hiring Senior Full Stack Engineers with demonstrated experience building both enterprise web applications and native iOS mobile applications. You will help develop a new product that automates the software delivery lifecycle for Salesforce teams. The platform connects customer Salesforce ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/autorabit-holding-inc/jobs/senior-full-stack-engineer-web-ios-usa?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "e4bcc3aadd39ad8a",
-   "title": "Product Owner Volunteer",
-   "company": "OM",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Volunteer",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-26T09:01+00:00",
-   "posted_day": "2026-10-26",
-   "summary": "Operation Mobilization ( OM ) Volunteer Role | Unpaid | Remote | Flexible Schedule Role Overview The Product Owner Volunteer serves as a key link between ministry stakeholders and the Technology Team, helping ensure that application enhancements and technology solutions align with organizational objectives and user nee",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/om/jobs/product-owner-volunteer?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "4ad51e9a2a8440a7",
-   "title": "Front-End AI Engineer: Agentic AI Studio & Agentic AI as a Service Specialist",
-   "company": "Accenture",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 54,400–205,800",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-26T06:22+00:00",
-   "posted_day": "2026-10-26",
-   "summary": "We Are Accenture is helping enterprises reinvent their organizations and businesses with human-centered AI solutions and services to drive breakthrough innovation and lasting competitive advantage. With more than 45,000 AI and data professionals across the company, our AI & Data practice brings together cutting-edge AI",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/accenture/jobs/front-end-ai-engineer-agentic-ai-studio-agentic-ai-as-a-service-specialist?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "a0e0c8d1e43856ab",
-   "title": "Engineering Delivery Manager",
-   "company": "Metasys",
-   "location": "Remote (Anywhere)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "INR 300,000–300,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-26T05:32+00:00",
-   "posted_day": "2026-10-26",
-   "summary": "🚀 We’re Hiring: Engineering Delivery Manager About Company: Metasys is an international technology and consulting company with operations in the USA, Canada, India, and Australia. We build scalable engineering solutions, cloud-native platforms, AI-driven applications, and enterprise systems across diverse industries. O",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/metasys/jobs/engineering-delivery-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "8c344b3069acc0e7",
-   "title": "Senior Technical Project Manager (US Based - Remote)",
-   "company": "SeedTrust",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-10-26T00:59+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "About Orchid and IDRE At Orchid Software Solutions, we build software for the assisted reproduction, healthcare-payments and fintech industries. Our IDRE pod owns the platform that connects VeraTru to the Independent Dispute Resolution (IDR) process under the federal No Surprises Act. When a healthcare provider and an ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/seedtrust/jobs/senior-technical-project-manager-us-based-remote?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "31a1ac1434e06d39",
-   "title": "Principal Project Manager (B2B) - Donut Studios",
-   "company": "New Engen",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "USD 95,000–110,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T18:55+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "WHY DONUT STUDIOS? At New Engen , we help brands grow, not just bigger, but smarter. We’re a digital marketing agency that drives meaningful impact across the entire customer journey by integrating media, creative, analytics, influencer, and retail strategies into performance-driven campaigns. Donut Studios is our in-h",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/new-engen/jobs/principal-project-manager-b2b-donut-studios?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "39631d6bfe85ce85",
-   "title": "Program Manager / Director",
-   "company": "Amyx, Inc.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 10,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T18:13+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "Overview Amyx is seeking a senior Program Manager / Program Director to lead execution of the DHS Countering Weapons of Mass Destruction (CWMD) Advisory & Assistance Services (A&AS) contract. This role is accountable for full lifecycle program management across a complex, multi‑stakeholder federal enterprise environmen",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/amyx-inc/jobs/program-manager-director?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "d322afe8bc846147",
-   "title": "Senior Technical Program Manager",
-   "company": "Motive",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 7,
-   "experience_estimated": false,
-   "salary": "USD 127,000–175,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T17:20+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combined with industry le",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/thinkmotive/jobs/senior-technical-program-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "b1a4b38ec1dfbd67",
-   "title": "Project Manager - ServiceNow",
-   "company": "Bolt Data",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T15:27+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "The Project Manager leads cross-functional teams to deliver ServiceNow and CRM-related initiatives on time and within budget, ensuring client satisfaction through strong planning, communication, and risk management. This role is responsible for driving execution, aligning deliverables to business goals, and managing sc",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/bolt-data/jobs/project-manager-servicenow?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "60af6413a5000ef8",
-   "title": "Senior Full Stack Developer and Product Owner: Real-Time Intelligent Communicati",
-   "company": "Entratus",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T15:16+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "Candidates in the following states are encouraged to apply: Florida, Georgia Company Overview: Join our innovative technology company as we develop cutting-edge solutions for agentic, context-aware intelligent conversations. We specialize in building platforms and products that deliver conversational agents. Job Summar",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/entratus/jobs/senior-full-stack-developer-and-product-owner-real-time-intelligent-communicati?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "7d7425583828aa06",
-   "title": "(1527) Technical Project Manager",
-   "company": "Nortal",
-   "location": "Remote (Antigua and Barbuda, Argentina, Bahamas, Barbados, Belize, Bolivia, Brazil, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-25T14:47+00:00",
-   "posted_day": "2026-10-25",
-   "summary": "Join Nortal for your next big adventure. We are seeking a Technical Project Manager to join our team, grow with us, and teach us a few things along the way. Why join Nortal Say Goodbye to Micromanagement: We champion autonomy, open communication, and respect for diversity as our core values. Outcomes Over Hours: We bel",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/nortal/jobs/1527-technical-project-manager?utm_source=api"
-    }
-   ]
   }
  ],
- "updated": "2026-12-24T14:31+00:00"
+ "updated": "2026-12-25T14:25+00:00"
 }
