@@ -5,18 +5,6 @@
  },
  "runs": [
   {
-   "at": "2026-10-04T15:00+00:00",
-   "added": 1,
-   "sources": {
-    "Remote OK": "0 new in last 24h",
-    "Jobicy": "0 new in last 24h",
-    "Himalayas": "9 new in last 24h",
-    "Remotive": "0 new in last 24h",
-    "The Muse": "0 new in last 24h",
-    "Workable": "3 new in last 24h"
-   }
-  },
-  {
    "at": "2026-10-04T16:40+00:00",
    "added": 32,
    "sources": {
@@ -1091,9 +1079,307 @@
     "The Muse": "unavailable (HTTPError)",
     "Workable": "1 new in last 24h"
    }
+  },
+  {
+   "at": "2026-12-31T14:58+00:00",
+   "added": 11,
+   "sources": {
+    "Remote OK": "0 new in last 24h",
+    "Jobicy": "8 new in last 24h",
+    "Himalayas": "12 new in last 24h",
+    "Remotive": "0 new in last 24h",
+    "The Muse": "unavailable (HTTPError)",
+    "Workable": "10 new in last 24h"
+   }
   }
  ],
  "postings": [
+  {
+   "id": "0db265450a529fda",
+   "title": "Mid / Senior Full-Stack Java Developer",
+   "company": "EUROPEAN DYNAMICS",
+   "location": "Crete, Greece (Remote)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-31T09:46+00:00",
+   "posted_day": "2026-12-31",
+   "summary": "We are looking for a highly motivated Mid / Senior Full-Stack Java Developer with strong experience in the design, development and maintenance of modern web-based applications. You will work across the application stack, primarily using Java, Spring Boot and Angular, and contribute to the delivery of robust, scalable a",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/acyrKh23VwcwkLsJJvn2dJ/remote-mid-%2F-senior-full-stack-java-developer-in-crete-at-european-dynamics"
+    }
+   ]
+  },
+  {
+   "id": "fff926772edf8319",
+   "title": "Agile Coach (Release Train Engineer)",
+   "company": "Guidehouse",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 118,000–196,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-31T06:10+00:00",
+   "posted_day": "2026-12-31",
+   "summary": "Job Family: IT Project Management Travel Required: Up to 10% Clearance Required: Active Secret What You Will Do: Facilitate Agile Release Train (ART) events, including Program Increment (PI) Planning, ART Syncs, and System Demos for the ERP+ Program. Escalate and track program-level impediments, manage risks, and resol",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/guidehouse/jobs/agile-coach-release-train-engineer?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "9b2f2a4c0667eea5",
+   "title": "AI-Native Product Owner",
+   "company": "Reign",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 4,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-31T05:08+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own terms. We set out to build the \"Shopify o",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/reign/jobs/ai-native-product-owner?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "29be5c9244572b47",
+   "title": "Technical Project Manager",
+   "company": "Fluid2Chip",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 115,000–150,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-31T04:17+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "About Fluid2Chip Fluid2Chip is a specialized technical services practice built on decades of data center expertise. We bridge the gap between traditional construction teams and the shift to high-density liquid cooling — delivering expert commissioning, flush-and-fill, fluid chemistry, QA/QC, and system optimization ser",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/fluid2chip/jobs/technical-project-manager?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "52200c1dbdfe04c5",
+   "title": "Product Owner - Digital",
+   "company": "Symetra",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 106,400–177,300",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-31T04:14+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "About the role As a Product Owner – Digital , you will play a key role in delivering digital solutions that enhance the customer experience and drive business outcomes. You will serve as the voice of the customer, translating product objectives into actionable priorities and partnering closely with engineering and cros",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/symetra/jobs/product-owner-digital?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "f7b6d14f6551704f",
+   "title": "Scrum Master",
+   "company": "VivSoft Technologies",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "USD 115,000–125,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-31T03:00+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "Job Title: Scrum Master Location: Remote (United States) Clearance: Ability to obtain a Public Trust clearance Position Type: Full-time Salary: $115,000 - $125,000 per year About VivSoft: VivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vivsoft-technologies/jobs/scrum-master?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "b2b44a63cd3adf4e",
+   "title": "Project Manager - Software Delivery",
+   "company": "VivSoft Technologies",
+   "location": "Remote (United States)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 130,000–145,000",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "contract",
+   "posted": "2026-12-31T02:06+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "Title: Project Manager (Agile / Jira / Software Delivery) Location: Remote Employment Type: Full-time, W2 Clearance: Public Trust Salary Range: $130,000 to $145,000 WHAT YOU'LL WORK ON Join VivSoft as a Capability Delivery Project Manager supporting the Aerospace Readiness Enterprise System (ARES), a Department of the ",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vivsoft-technologies/jobs/project-manager-software-delivery?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "575cf61f30ba56f6",
+   "title": "1221 - Fullstack Developer (.Net & Angular)",
+   "company": "GoFasti",
+   "location": "Remote (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, ",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "mid",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "USD 3,200–3,700",
+   "job_type": "Full Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-30T22:42+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "We Make Remote Work Remarkable • TopTalent from LatAm Hello! We are GoFasti , a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe. We need an English-proficient Fullstack Developer (.Net & Angular) , based in Latin America, av",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/gofasti/jobs/1221-fullstack-developer-net-angular?utm_source=api"
+    }
+   ]
+  },
+  {
+   "id": "d9f10ebc80a1c264",
+   "title": "Senior Software Engineer, Back-End Focus",
+   "company": "Kin Insurance",
+   "location": "Remote (USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "angular"
+   ],
+   "experience": "senior",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-30T21:51+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "Quick Summary Build scalable Ruby and Typescript applications that power Kin’s insurance platform. Solve complex problems, mentor engineers, and ship high-impact features in a fast-moving environment. At this time, we are unable to sponsor employment visas for this role. Who we are Kin makes life simpler, more affordab",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/173604-senior-software-engineer-back-end-focus"
+    }
+   ]
+  },
+  {
+   "id": "9eae7c6fb516c540",
+   "title": "Senior Technical Program Manager",
+   "company": "Signifyd",
+   "location": "Remote (USA)",
+   "location_group": "remote",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "senior",
+   "years_min": 5,
+   "experience_estimated": false,
+   "salary": "",
+   "job_type": "Full-Time",
+   "workplace": "remote",
+   "employment": "fulltime",
+   "posted": "2026-12-30T21:51+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "At Signifyd , we help merchants confidently grow their businesses by building trusted relationships with their customers. Our advanced technology, combined with a team genuinely invested in our clients’ success, creates frictionless shopping experiences, approving more good orders, protecting revenue, and keeping custo",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/173597-senior-technical-program-manager-4"
+    }
+   ]
+  },
+  {
+   "id": "b97dd5c1e1a2801a",
+   "title": "Technical Product Owner - Sector Financiero/Bancario",
+   "company": "Devsu",
+   "location": "Quito, Pichincha, Ecuador",
+   "location_group": "other",
+   "skillsets": [
+    "apmpo"
+   ],
+   "experience": "mid",
+   "years_min": null,
+   "experience_estimated": true,
+   "salary": "",
+   "job_type": "Full-time",
+   "workplace": "onsite",
+   "employment": "fulltime",
+   "posted": "2026-12-30T15:09+00:00",
+   "posted_day": "2026-12-30",
+   "summary": "En Devsu, estamos buscando un Product Owner altamente motivado y experimentado para unirse a nuestro equipo. Esta posición es clave para conectar las expectativas del cliente con el desarrollo del producto, asegurando que se cumplan las necesidades del mercado y del negocio. El Product Owner es un profesional con exper",
+   "sources": [
+    {
+     "name": "Workable",
+     "url": "https://jobs.workable.com/view/ouFfYJRjriu79qfvWuZAbT/hybrid-technical-product-owner---sector-financiero%2Fbancario-in-quito-at-devsu"
+    }
+   ]
+  },
   {
    "id": "69bed4def347923a",
    "title": "Integration IT Project Manager - Veterans Affairs",
@@ -19351,349 +19637,7 @@
      "url": "https://himalayas.app/companies/support-tech-llc/jobs/technical-project-manager-low-voltage-cctv-and-access-control?utm_source=api"
     }
    ]
-  },
-  {
-   "id": "a45de8dbbc526c0c",
-   "title": "UI/Accessibility Expert - Front-End Tech Lead",
-   "company": "COVENTEK, INC.",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Contractor",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-11-01T07:07+00:00",
-   "posted_day": "2026-11-01",
-   "summary": "NOTE: Send your resume to Local to Iowa Candidates only (Remote) Job Description: We require a dedicated Front-End Tech Lead to support and lead the development of Staff MIUI screens within IWD. This is a senior, lead-level role. Complete Description: We require a senior, lead-level role with responsibility for technic",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/coventek-inc/jobs/ui-accessibility-expert-front-end-tech-lead?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "f9fce4227533cd00",
-   "title": "Technical Program Manager, Customer Onboarding",
-   "company": "Veracode",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 110,000–150,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-11-01T05:37+00:00",
-   "posted_day": "2026-11-01",
-   "summary": "Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode ! Veracode is a global leader in Application Risk Management for the AI era. Powered by trillions of lines of code scans and a proprietary AI-generated remediation eng",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/veracode/jobs/technical-program-manager-customer-onboarding?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "c769ace685d17fa5",
-   "title": "Senior Technical Program Manager",
-   "company": "Penguin Ai",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-11-01T05:00+00:00",
-   "posted_day": "2026-11-01",
-   "summary": "Penguin Ai : We're Not Just Building AI, We're Revolutionizing Healthcare! Want to Be Our Technical Program Management Maestro? Who We Are: The Penguin Ai Rebellion! We’re not your average AI company - and we don’t want average teammates. Penguin Ai was founded by healthcare veterans who knew the system needed more tha",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/penguin-ai/jobs/senior-technical-program-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "5e87a2acedc364fa",
-   "title": "Contract Product Owner",
-   "company": "CapTech Consulting",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 3,
-   "experience_estimated": false,
-   "salary": "USD 50–85",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "contract",
-   "posted": "2026-11-01T03:25+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "As a Product Owner with CapTech, your focus will be helping our clients deliver results against some of their most complex business and technology initiatives. The Product Owner role is multi-faceted by the very nature of the service we provide. Success within our diverse range of clients requires the ability to adapt ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/captech-consulting/jobs/contract-product-owner?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "f7aeabd8ed727c69",
-   "title": "Senior Lead Full Stack Developer",
-   "company": "TISTA Science and Technology Corporation",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 85,546–97,875",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-11-01T00:26+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "Overview TISTA Science and Technology is seeking a Senior Lead Full Stack Developer to join our growing team. At TISTA, you’ll do meaningful, mission‑driven work that improves lives alongside teammates you trust and leaders who are transparent and supportive. We invest in your learning and internal mobility so you can ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/tista-science-and-technology-corporation/jobs/senior-lead-full-stack-developer?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "f9d60d63c68fac52",
-   "title": "Software Engineer (Remote - US)",
-   "company": "nLiven",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "angular"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 75,000–115,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-31T22:33+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "At TixTrack, we support our clients by creating superior ticketing solutions for performing arts and cultural institutions through a combination of modern technology, beautifully simple design, and the art of listening. Headquartered in the heart of the Broadway Theatre District, NYC, we are a small, but growing team o",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/nliven/jobs/software-engineer-remote-us?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "0f482da031b00e2a",
-   "title": "Senior Customer Technical Program Manager - AI Datacenter",
-   "company": "NVIDIA",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 8,
-   "experience_estimated": false,
-   "salary": "USD 168,000–322,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-31T22:17+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "We're looking for a Senior Customer Program Manager to lead the charge on technical programs for some of NVIDIA 's most strategic partners to build exceptional customer relationship. As a core member of the Customer Program Management team, you'll work with the world's largest cloud service providers, hyperscalers, and",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/nvidia/jobs/senior-customer-technical-program-manager-ai-datacenter?utm_source=api"
-    },
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/148312-senior-customer-technical-program-manager-ai-datacenter"
-    }
-   ]
-  },
-  {
-   "id": "6dd88a85664b4064",
-   "title": "Project Manager",
-   "company": "Latham, The Pool Company",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": 5,
-   "experience_estimated": false,
-   "salary": "USD 100,000–125,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-31T22:10+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "Make a SPLASH with Latham, The Pool Company ! At Latham, The Pool Company , we don’t just make swimming pools; we create opportunities for backyard dreams to come true. As the leading manufacturer in North America, Australia, and New Zealand, we are committed to delivering innovation, quality, and sustainability in eve",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/latham-the-pool-company/jobs/project-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "8f79e1c69242cfba",
-   "title": "IT Project Manager - As Assigned",
-   "company": "Farmer Mac (Federal Agricultural Mortgage Corporation)",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 120,000–150,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-31T22:03+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "Farmer Mac is seeking an experienced IT Project Manager to lead complex technology projects from initiation through delivery. In addition to managing projects, the successful candidate will serve as Scrum Master for select IT teams and bring strong knowledge of Agile methodologies to help those teams deliver effectivel",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/farmer-mac-federal-agricultural-mortgage-corporation/jobs/it-project-manager-as-assigned?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "7d8a1a2156d18a53",
-   "title": "Senior Information Assurance Analyst / Program Manager",
-   "company": "Lucayan Technology Solutions LLC",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 2,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-31T21:25+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "About Lucayan Technology Solutions LLC At Lucayan Technology Solutions LLC , we deliver secure, innovative solutions in support of national defense and intelligence missions. As a trusted government contracting partner, we provide top-tier intelligence and technology services that safeguard our nation. Our team is miss",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/lucayan-technology-solutions-llc/jobs/senior-information-assurance-analyst-program-manager?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "7008c9b7e3ba9029",
-   "title": "Technical Project Manager - AI Data Services",
-   "company": "RWS Group",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "mid",
-   "years_min": null,
-   "experience_estimated": true,
-   "salary": "USD 70,000–85,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-31T19:24+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "Job Purpose The Technical Project Manager supports the planning, execution, tracking, and delivery of technical projects across multiple teams. This role acts as a central point of coordination between business stakeholders, technical teams, vendors, and project leadership, ensuring projects remain on schedule, within ",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/rws-group/jobs/technical-project-manager-ai-data-services?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "aeb5c83d25798f9d",
-   "title": "Technical Project Manager/ SQL",
-   "company": "Cambium Learning Group",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "junior",
-   "years_min": 1,
-   "experience_estimated": false,
-   "salary": "",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-31T19:13+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "Thank you for sharing your interests! Here at Cambium, we are always looking for passionate, talented people to join the team. If you have searched our current openings and haven’t been able to find a position that fits, we’d still love to hear from you! Please take a look at the below and fill out an application here.",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/cambium-learning-group/jobs/technical-project-manager-sql?utm_source=api"
-    }
-   ]
-  },
-  {
-   "id": "b2d69a088f73dea4",
-   "title": "Senior Digital Project Manager",
-   "company": "Acumenian (now Consertus)",
-   "location": "Remote (United States)",
-   "location_group": "remote",
-   "skillsets": [
-    "apmpo"
-   ],
-   "experience": "senior",
-   "years_min": 6,
-   "experience_estimated": false,
-   "salary": "USD 140,000–180,000",
-   "job_type": "Full Time",
-   "workplace": "remote",
-   "employment": "fulltime",
-   "posted": "2026-10-31T15:56+00:00",
-   "posted_day": "2026-10-31",
-   "summary": "About Us: Consertus is an AI-native global capital program management and advisory firm that combines deep industry expertise with advanced digital capabilities to deliver smarter, faster, and more sustainable outcomes. Headquartered in Miami, Florida, and supported by a team of more than 1,500 professionals, we help c",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/acumenian-now-consertus/jobs/senior-digital-project-manager?utm_source=api"
-    }
-   ]
   }
  ],
- "updated": "2026-12-30T14:48+00:00"
+ "updated": "2026-12-31T14:58+00:00"
 }
